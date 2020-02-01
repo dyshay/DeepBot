@@ -11,32 +11,28 @@ using System.Threading.Tasks;
 
 namespace DeepBot.CLI.Network.Tcp
 {
-    public class TcpClient
+    public class TcpHandler
     {
         private Socket Socket { get; set; }
         private byte[] Buffer { get; set; }
-        public Account Account { get; set; }
+        private short TcpId { get; set; }
         private SemaphoreSlim Semaphore { get; set; }
-        private bool Disposed;
 
         public event Action<string> PacketReceivedEvent;
         public event Action<string> PacketSendEvent;
 
+        private bool Disposed;
+        private Account Account;
 
-        public TcpClient(string apiKey, string accountName, string password)
+        public TcpHandler(Account account, short tcpId)
         {
-            Account = new Account(apiKey, accountName, password);
-            Account.TalkingService.JoinRoom(apiKey);
-            Account.TalkingService.PackageBuild += SendPackage;
+            Account = account;
+            TcpId = tcpId;
         }
 
-        public void SendPackage(string package, bool needResponse = false)
-        //=> SendPacketAsync(package, needResponse).Wait();
-        {
-                Console.WriteLine(package);
-        }
+        public void SendPackage(string package, bool needResponse = false) => SendPacketAsync(package, needResponse).Wait();
 
-        public void Connect(IPAddress ip, int port)
+        public void Connect(string IP, int port)
         {
 
             try
@@ -45,7 +41,8 @@ namespace DeepBot.CLI.Network.Tcp
                 Buffer = new byte[Socket.ReceiveBufferSize];
                 Semaphore = new SemaphoreSlim(1);
                 ///TODO ADD PROXY SOCKS
-                Socket.BeginConnect(ip, port, new AsyncCallback(ConnectCallback), Socket);
+                Socket.BeginConnect(IPAddress.Parse(IP), port, new AsyncCallback(ConnectCallback), Socket);
+                //return Socket;
             }
             catch (Exception ex)
             {
@@ -94,7 +91,7 @@ namespace DeepBot.CLI.Network.Tcp
                 foreach (var packet in datas.Replace("\x0a", string.Empty).Split('\0').Where(x => x != string.Empty))
                 {
                     PacketReceivedEvent?.Invoke(packet);
-                    PackageReceiver.Receive(packet, Account);
+                    PackageReceiver.Receive(packet, Account, TcpId);
                 }
 
                 if (IsConnected())
