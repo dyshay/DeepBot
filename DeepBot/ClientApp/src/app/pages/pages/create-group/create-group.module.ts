@@ -12,6 +12,7 @@ import { CreateGroupRoutingModule } from './create-group-routing.module';
 import { CreateGroupComponent } from './create-group.component';
 import { ColorFadeModule } from '../../../../@vex/pipes/color/color-fade.module';
 import { PageLayoutModule } from '../../../../@vex/components/page-layout/page-layout.module';
+import { TranslateModule } from '@ngx-translate/core';
 
 
 @NgModule({
@@ -34,7 +35,8 @@ import { PageLayoutModule } from '../../../../@vex/components/page-layout/page-l
     ContainerModule,
     ColorFadeModule,
     PageLayoutModule,
-    MatTableModule
+    MatTableModule,
+    TranslateModule
   ],
   schemas: [CUSTOM_ELEMENTS_SCHEMA]
 })
