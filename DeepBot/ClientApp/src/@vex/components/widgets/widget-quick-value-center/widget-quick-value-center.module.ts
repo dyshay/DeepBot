@@ -8,7 +8,6 @@ import { MatTooltipModule } from '@angular/material/tooltip';
 import { MatButtonModule } from '@angular/material/button';
 import { ShareBottomSheetModule } from '../../share-bottom-sheet/share-bottom-sheet.module';
 import { ColorFadeModule } from '../../../pipes/color/color-fade.module';
-import { MatProgressBarModule, MatTabsModule } from '@angular/material';
 
 
 @NgModule({
@@ -21,9 +20,7 @@ import { MatProgressBarModule, MatTabsModule } from '@angular/material';
     MatTooltipModule,
     MatButtonModule,
     ShareBottomSheetModule,
-    ColorFadeModule,
-    MatProgressBarModule,
-    MatTabsModule
+    ColorFadeModule
   ],
   exports: [WidgetQuickValueCenterComponent]
 })
