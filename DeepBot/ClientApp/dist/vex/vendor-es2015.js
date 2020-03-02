@@ -31869,6 +31869,119 @@ HttpClientJsonpModule.decorators = [
 
 /***/ }),
 
+/***/ "./node_modules/@angular/common/locales/fr.js":
+/*!****************************************************!*\
+  !*** ./node_modules/@angular/common/locales/fr.js ***!
+  \****************************************************/
+/*! no static exports found */
+/***/ (function(module, exports, __webpack_require__) {
+
+var __WEBPACK_AMD_DEFINE_FACTORY__, __WEBPACK_AMD_DEFINE_ARRAY__, __WEBPACK_AMD_DEFINE_RESULT__;/**
+ * @license
+ * Copyright Google Inc. All Rights Reserved.
+ *
+ * Use of this source code is governed by an MIT-style license that can be
+ * found in the LICENSE file at https://angular.io/license
+ */
+(function (factory) {
+    if ( true && typeof module.exports === "object") {
+        var v = factory(null, exports);
+        if (v !== undefined) module.exports = v;
+    }
+    else if (true) {
+        !(__WEBPACK_AMD_DEFINE_ARRAY__ = [__webpack_require__, exports], __WEBPACK_AMD_DEFINE_FACTORY__ = (factory),
+				__WEBPACK_AMD_DEFINE_RESULT__ = (typeof __WEBPACK_AMD_DEFINE_FACTORY__ === 'function' ?
+				(__WEBPACK_AMD_DEFINE_FACTORY__.apply(exports, __WEBPACK_AMD_DEFINE_ARRAY__)) : __WEBPACK_AMD_DEFINE_FACTORY__),
+				__WEBPACK_AMD_DEFINE_RESULT__ !== undefined && (module.exports = __WEBPACK_AMD_DEFINE_RESULT__));
+    }
+})(function (require, exports) {
+    "use strict";
+    Object.defineProperty(exports, "__esModule", { value: true });
+    // THIS CODE IS GENERATED - DO NOT MODIFY
+    // See angular/tools/gulp-tasks/cldr/extract.js
+    var u = undefined;
+    function plural(n) {
+        var i = Math.floor(Math.abs(n));
+        if (i === 0 || i === 1)
+            return 1;
+        return 5;
+    }
+    exports.default = [
+        'fr', [['AM', 'PM'], u, u], u,
+        [
+            ['D', 'L', 'M', 'M', 'J', 'V', 'S'], ['dim.', 'lun.', 'mar.', 'mer.', 'jeu.', 'ven.', 'sam.'],
+            ['dimanche', 'lundi', 'mardi', 'mercredi', 'jeudi', 'vendredi', 'samedi'],
+            ['di', 'lu', 'ma', 'me', 'je', 've', 'sa']
+        ],
+        u,
+        [
+            ['J', 'F', 'M', 'A', 'M', 'J', 'J', 'A', 'S', 'O', 'N', 'D'],
+            [
+                'janv.', 'févr.', 'mars', 'avr.', 'mai', 'juin', 'juil.', 'août', 'sept.', 'oct.', 'nov.',
+                'déc.'
+            ],
+            [
+                'janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre',
+                'octobre', 'novembre', 'décembre'
+            ]
+        ],
+        u, [['av. J.-C.', 'ap. J.-C.'], u, ['avant Jésus-Christ', 'après Jésus-Christ']], 1, [6, 0],
+        ['dd/MM/y', 'd MMM y', 'd MMMM y', 'EEEE d MMMM y'],
+        ['HH:mm', 'HH:mm:ss', 'HH:mm:ss z', 'HH:mm:ss zzzz'], ['{1} {0}', '{1} \'à\' {0}', u, u],
+        [',', ' ', ';', '%', '+', '-', 'E', '×', '‰', '∞', 'NaN', ':'],
+        ['#,##0.###', '#,##0 %', '#,##0.00 ¤', '#E0'], '€', 'euro', {
+            'ARS': ['$AR', '$'],
+            'AUD': ['$AU', '$'],
+            'BEF': ['FB'],
+            'BMD': ['$BM', '$'],
+            'BND': ['$BN', '$'],
+            'BSD': ['$BS', '$'],
+            'BZD': ['$BZ', '$'],
+            'CAD': ['$CA', '$'],
+            'CLP': ['$CL', '$'],
+            'CNY': [u, '¥'],
+            'COP': ['$CO', '$'],
+            'CYP': ['£CY'],
+            'EGP': [u, '£E'],
+            'FJD': ['$FJ', '$'],
+            'FKP': ['£FK', '£'],
+            'FRF': ['F'],
+            'GBP': ['£GB', '£'],
+            'GIP': ['£GI', '£'],
+            'HKD': [u, '$'],
+            'IEP': ['£IE'],
+            'ILP': ['£IL'],
+            'ITL': ['₤IT'],
+            'JPY': [u, '¥'],
+            'KMF': [u, 'FC'],
+            'LBP': ['£LB', '£L'],
+            'MTP': ['£MT'],
+            'MXN': ['$MX', '$'],
+            'NAD': ['$NA', '$'],
+            'NIO': [u, '$C'],
+            'NZD': ['$NZ', '$'],
+            'RHD': ['$RH'],
+            'RON': [u, 'L'],
+            'RWF': [u, 'FR'],
+            'SBD': ['$SB', '$'],
+            'SGD': ['$SG', '$'],
+            'SRD': ['$SR', '$'],
+            'TTD': ['$TT', '$'],
+            'TWD': [u, 'NT$'],
+            'USD': ['$US', '$'],
+            'UYU': ['$UY', '$'],
+            'WST': ['WS$'],
+            'XCD': [u, '$'],
+            'XPF': ['FCFP'],
+            'ZMW': [u, 'Kw']
+        },
+        plural
+    ];
+});
+//# sourceMappingURL=data:application/json;base64,eyJ2ZXJzaW9uIjozLCJmaWxlIjoiZnIuanMiLCJzb3VyY2VSb290IjoiIiwic291cmNlcyI6WyIuLi8uLi8uLi8uLi8uLi8uLi9wYWNrYWdlcy9jb21tb24vbG9jYWxlcy9mci50cyJdLCJuYW1lcyI6W10sIm1hcHBpbmdzIjoiQUFBQTs7Ozs7O0dBTUc7Ozs7Ozs7Ozs7OztJQUVILHlDQUF5QztJQUN6QywrQ0FBK0M7SUFFL0MsSUFBTSxDQUFDLEdBQUcsU0FBUyxDQUFDO0lBRXBCLFNBQVMsTUFBTSxDQUFDLENBQVM7UUFDdkIsSUFBSSxDQUFDLEdBQUcsSUFBSSxDQUFDLEtBQUssQ0FBQyxJQUFJLENBQUMsR0FBRyxDQUFDLENBQUMsQ0FBQyxDQUFDLENBQUM7UUFDaEMsSUFBSSxDQUFDLEtBQUssQ0FBQyxJQUFJLENBQUMsS0FBSyxDQUFDO1lBQUUsT0FBTyxDQUFDLENBQUM7UUFDakMsT0FBTyxDQUFDLENBQUM7SUFDWCxDQUFDO0lBRUQsa0JBQWU7UUFDYixJQUFJLEVBQUUsQ0FBQyxDQUFDLElBQUksRUFBRSxJQUFJLENBQUMsRUFBRSxDQUFDLEVBQUUsQ0FBQyxDQUFDLEVBQUUsQ0FBQztRQUM3QjtZQUNFLENBQUMsR0FBRyxFQUFFLEdBQUcsRUFBRSxHQUFHLEVBQUUsR0FBRyxFQUFFLEdBQUcsRUFBRSxHQUFHLEVBQUUsR0FBRyxDQUFDLEVBQUUsQ0FBQyxNQUFNLEVBQUUsTUFBTSxFQUFFLE1BQU0sRUFBRSxNQUFNLEVBQUUsTUFBTSxFQUFFLE1BQU0sRUFBRSxNQUFNLENBQUM7WUFDN0YsQ0FBQyxVQUFVLEVBQUUsT0FBTyxFQUFFLE9BQU8sRUFBRSxVQUFVLEVBQUUsT0FBTyxFQUFFLFVBQVUsRUFBRSxRQUFRLENBQUM7WUFDekUsQ0FBQyxJQUFJLEVBQUUsSUFBSSxFQUFFLElBQUksRUFBRSxJQUFJLEVBQUUsSUFBSSxFQUFFLElBQUksRUFBRSxJQUFJLENBQUM7U0FDM0M7UUFDRCxDQUFDO1FBQ0Q7WUFDRSxDQUFDLEdBQUcsRUFBRSxHQUFHLEVBQUUsR0FBRyxFQUFFLEdBQUcsRUFBRSxHQUFHLEVBQUUsR0FBRyxFQUFFLEdBQUcsRUFBRSxHQUFHLEVBQUUsR0FBRyxFQUFFLEdBQUcsRUFBRSxHQUFHLEVBQUUsR0FBRyxDQUFDO1lBQzVEO2dCQUNFLE9BQU8sRUFBRSxPQUFPLEVBQUUsTUFBTSxFQUFFLE1BQU0sRUFBRSxLQUFLLEVBQUUsTUFBTSxFQUFFLE9BQU8sRUFBRSxNQUFNLEVBQUUsT0FBTyxFQUFFLE1BQU0sRUFBRSxNQUFNO2dCQUN6RixNQUFNO2FBQ1A7WUFDRDtnQkFDRSxTQUFTLEVBQUUsU0FBUyxFQUFFLE1BQU0sRUFBRSxPQUFPLEVBQUUsS0FBSyxFQUFFLE1BQU0sRUFBRSxTQUFTLEVBQUUsTUFBTSxFQUFFLFdBQVc7Z0JBQ3BGLFNBQVMsRUFBRSxVQUFVLEVBQUUsVUFBVTthQUNsQztTQUNGO1FBQ0QsQ0FBQyxFQUFFLENBQUMsQ0FBQyxXQUFXLEVBQUUsV0FBVyxDQUFDLEVBQUUsQ0FBQyxFQUFFLENBQUMsb0JBQW9CLEVBQUUsb0JBQW9CLENBQUMsQ0FBQyxFQUFFLENBQUMsRUFBRSxDQUFDLENBQUMsRUFBRSxDQUFDLENBQUM7UUFDM0YsQ0FBQyxTQUFTLEVBQUUsU0FBUyxFQUFFLFVBQVUsRUFBRSxlQUFlLENBQUM7UUFDbkQsQ0FBQyxPQUFPLEVBQUUsVUFBVSxFQUFFLFlBQVksRUFBRSxlQUFlLENBQUMsRUFBRSxDQUFDLFNBQVMsRUFBRSxlQUFlLEVBQUUsQ0FBQyxFQUFFLENBQUMsQ0FBQztRQUN4RixDQUFDLEdBQUcsRUFBRSxHQUFHLEVBQUUsR0FBRyxFQUFFLEdBQUcsRUFBRSxHQUFHLEVBQUUsR0FBRyxFQUFFLEdBQUcsRUFBRSxHQUFHLEVBQUUsR0FBRyxFQUFFLEdBQUcsRUFBRSxLQUFLLEVBQUUsR0FBRyxDQUFDO1FBQzlELENBQUMsV0FBVyxFQUFFLFNBQVMsRUFBRSxZQUFZLEVBQUUsS0FBSyxDQUFDLEVBQUUsR0FBRyxFQUFFLE1BQU0sRUFBRTtZQUMxRCxLQUFLLEVBQUUsQ0FBQyxLQUFLLEVBQUUsR0FBRyxDQUFDO1lBQ25CLEtBQUssRUFBRSxDQUFDLEtBQUssRUFBRSxHQUFHLENBQUM7WUFDbkIsS0FBSyxFQUFFLENBQUMsSUFBSSxDQUFDO1lBQ2IsS0FBSyxFQUFFLENBQUMsS0FBSyxFQUFFLEdBQUcsQ0FBQztZQUNuQixLQUFLLEVBQUUsQ0FBQyxLQUFLLEVBQUUsR0FBRyxDQUFDO1lBQ25CLEtBQUssRUFBRSxDQUFDLEtBQUssRUFBRSxHQUFHLENBQUM7WUFDbkIsS0FBSyxFQUFFLENBQUMsS0FBSyxFQUFFLEdBQUcsQ0FBQztZQUNuQixLQUFLLEVBQUUsQ0FBQyxLQUFLLEVBQUUsR0FBRyxDQUFDO1lBQ25CLEtBQUssRUFBRSxDQUFDLEtBQUssRUFBRSxHQUFHLENBQUM7WUFDbkIsS0FBSyxFQUFFLENBQUMsQ0FBQyxFQUFFLEdBQUcsQ0FBQztZQUNmLEtBQUssRUFBRSxDQUFDLEtBQUssRUFBRSxHQUFHLENBQUM7WUFDbkIsS0FBSyxFQUFFLENBQUMsS0FBSyxDQUFDO1lBQ2QsS0FBSyxFQUFFLENBQUMsQ0FBQyxFQUFFLElBQUksQ0FBQztZQUNoQixLQUFLLEVBQUUsQ0FBQyxLQUFLLEVBQUUsR0FBRyxDQUFDO1lBQ25CLEtBQUssRUFBRSxDQUFDLEtBQUssRUFBRSxHQUFHLENBQUM7WUFDbkIsS0FBSyxFQUFFLENBQUMsR0FBRyxDQUFDO1lBQ1osS0FBSyxFQUFFLENBQUMsS0FBSyxFQUFFLEdBQUcsQ0FBQztZQUNuQixLQUFLLEVBQUUsQ0FBQyxLQUFLLEVBQUUsR0FBRyxDQUFDO1lBQ25CLEtBQUssRUFBRSxDQUFDLENBQUMsRUFBRSxHQUFHLENBQUM7WUFDZixLQUFLLEVBQUUsQ0FBQyxLQUFLLENBQUM7WUFDZCxLQUFLLEVBQUUsQ0FBQyxLQUFLLENBQUM7WUFDZCxLQUFLLEVBQUUsQ0FBQyxLQUFLLENBQUM7WUFDZCxLQUFLLEVBQUUsQ0FBQyxDQUFDLEVBQUUsR0FBRyxDQUFDO1lBQ2YsS0FBSyxFQUFFLENBQUMsQ0FBQyxFQUFFLElBQUksQ0FBQztZQUNoQixLQUFLLEVBQUUsQ0FBQyxLQUFLLEVBQUUsSUFBSSxDQUFDO1lBQ3BCLEtBQUssRUFBRSxDQUFDLEtBQUssQ0FBQztZQUNkLEtBQUssRUFBRSxDQUFDLEtBQUssRUFBRSxHQUFHLENBQUM7WUFDbkIsS0FBSyxFQUFFLENBQUMsS0FBSyxFQUFFLEdBQUcsQ0FBQztZQUNuQixLQUFLLEVBQUUsQ0FBQyxDQUFDLEVBQUUsSUFBSSxDQUFDO1lBQ2hCLEtBQUssRUFBRSxDQUFDLEtBQUssRUFBRSxHQUFHLENBQUM7WUFDbkIsS0FBSyxFQUFFLENBQUMsS0FBSyxDQUFDO1lBQ2QsS0FBSyxFQUFFLENBQUMsQ0FBQyxFQUFFLEdBQUcsQ0FBQztZQUNmLEtBQUssRUFBRSxDQUFDLENBQUMsRUFBRSxJQUFJLENBQUM7WUFDaEIsS0FBSyxFQUFFLENBQUMsS0FBSyxFQUFFLEdBQUcsQ0FBQztZQUNuQixLQUFLLEVBQUUsQ0FBQyxLQUFLLEVBQUUsR0FBRyxDQUFDO1lBQ25CLEtBQUssRUFBRSxDQUFDLEtBQUssRUFBRSxHQUFHLENBQUM7WUFDbkIsS0FBSyxFQUFFLENBQUMsS0FBSyxFQUFFLEdBQUcsQ0FBQztZQUNuQixLQUFLLEVBQUUsQ0FBQyxDQUFDLEVBQUUsS0FBSyxDQUFDO1lBQ2pCLEtBQUssRUFBRSxDQUFDLEtBQUssRUFBRSxHQUFHLENBQUM7WUFDbkIsS0FBSyxFQUFFLENBQUMsS0FBSyxFQUFFLEdBQUcsQ0FBQztZQUNuQixLQUFLLEVBQUUsQ0FBQyxLQUFLLENBQUM7WUFDZCxLQUFLLEVBQUUsQ0FBQyxDQUFDLEVBQUUsR0FBRyxDQUFDO1lBQ2YsS0FBSyxFQUFFLENBQUMsTUFBTSxDQUFDO1lBQ2YsS0FBSyxFQUFFLENBQUMsQ0FBQyxFQUFFLElBQUksQ0FBQztTQUNqQjtRQUNELE1BQU07S0FDUCxDQUFDIiwic291cmNlc0NvbnRlbnQiOlsiLyoqXG4gKiBAbGljZW5zZVxuICogQ29weXJpZ2h0IEdvb2dsZSBJbmMuIEFsbCBSaWdodHMgUmVzZXJ2ZWQuXG4gKlxuICogVXNlIG9mIHRoaXMgc291cmNlIGNvZGUgaXMgZ292ZXJuZWQgYnkgYW4gTUlULXN0eWxlIGxpY2Vuc2UgdGhhdCBjYW4gYmVcbiAqIGZvdW5kIGluIHRoZSBMSUNFTlNFIGZpbGUgYXQgaHR0cHM6Ly9hbmd1bGFyLmlvL2xpY2Vuc2VcbiAqL1xuXG4vLyBUSElTIENPREUgSVMgR0VORVJBVEVEIC0gRE8gTk9UIE1PRElGWVxuLy8gU2VlIGFuZ3VsYXIvdG9vbHMvZ3VscC10YXNrcy9jbGRyL2V4dHJhY3QuanNcblxuY29uc3QgdSA9IHVuZGVmaW5lZDtcblxuZnVuY3Rpb24gcGx1cmFsKG46IG51bWJlcik6IG51bWJlciB7XG4gIGxldCBpID0gTWF0aC5mbG9vcihNYXRoLmFicyhuKSk7XG4gIGlmIChpID09PSAwIHx8IGkgPT09IDEpIHJldHVybiAxO1xuICByZXR1cm4gNTtcbn1cblxuZXhwb3J0IGRlZmF1bHQgW1xuICAnZnInLCBbWydBTScsICdQTSddLCB1LCB1XSwgdSxcbiAgW1xuICAgIFsnRCcsICdMJywgJ00nLCAnTScsICdKJywgJ1YnLCAnUyddLCBbJ2RpbS4nLCAnbHVuLicsICdtYXIuJywgJ21lci4nLCAnamV1LicsICd2ZW4uJywgJ3NhbS4nXSxcbiAgICBbJ2RpbWFuY2hlJywgJ2x1bmRpJywgJ21hcmRpJywgJ21lcmNyZWRpJywgJ2pldWRpJywgJ3ZlbmRyZWRpJywgJ3NhbWVkaSddLFxuICAgIFsnZGknLCAnbHUnLCAnbWEnLCAnbWUnLCAnamUnLCAndmUnLCAnc2EnXVxuICBdLFxuICB1LFxuICBbXG4gICAgWydKJywgJ0YnLCAnTScsICdBJywgJ00nLCAnSicsICdKJywgJ0EnLCAnUycsICdPJywgJ04nLCAnRCddLFxuICAgIFtcbiAgICAgICdqYW52LicsICdmw6l2ci4nLCAnbWFycycsICdhdnIuJywgJ21haScsICdqdWluJywgJ2p1aWwuJywgJ2Fvw7t0JywgJ3NlcHQuJywgJ29jdC4nLCAnbm92LicsXG4gICAgICAnZMOpYy4nXG4gICAgXSxcbiAgICBbXG4gICAgICAnamFudmllcicsICdmw6l2cmllcicsICdtYXJzJywgJ2F2cmlsJywgJ21haScsICdqdWluJywgJ2p1aWxsZXQnLCAnYW/Du3QnLCAnc2VwdGVtYnJlJyxcbiAgICAgICdvY3RvYnJlJywgJ25vdmVtYnJlJywgJ2TDqWNlbWJyZSdcbiAgICBdXG4gIF0sXG4gIHUsIFtbJ2F2LiBKLi1DLicsICdhcC4gSi4tQy4nXSwgdSwgWydhdmFudCBKw6lzdXMtQ2hyaXN0JywgJ2FwcsOocyBKw6lzdXMtQ2hyaXN0J11dLCAxLCBbNiwgMF0sXG4gIFsnZGQvTU0veScsICdkIE1NTSB5JywgJ2QgTU1NTSB5JywgJ0VFRUUgZCBNTU1NIHknXSxcbiAgWydISDptbScsICdISDptbTpzcycsICdISDptbTpzcyB6JywgJ0hIOm1tOnNzIHp6enonXSwgWyd7MX0gezB9JywgJ3sxfSBcXCfDoFxcJyB7MH0nLCB1LCB1XSxcbiAgWycsJywgJ8KgJywgJzsnLCAnJScsICcrJywgJy0nLCAnRScsICfDlycsICfigLAnLCAn4oieJywgJ05hTicsICc6J10sXG4gIFsnIywjIzAuIyMjJywgJyMsIyMwwqAlJywgJyMsIyMwLjAwwqDCpCcsICcjRTAnXSwgJ+KCrCcsICdldXJvJywge1xuICAgICdBUlMnOiBbJyRBUicsICckJ10sXG4gICAgJ0FVRCc6IFsnJEFVJywgJyQnXSxcbiAgICAnQkVGJzogWydGQiddLFxuICAgICdCTUQnOiBbJyRCTScsICckJ10sXG4gICAgJ0JORCc6IFsnJEJOJywgJyQnXSxcbiAgICAnQlNEJzogWyckQlMnLCAnJCddLFxuICAgICdCWkQnOiBbJyRCWicsICckJ10sXG4gICAgJ0NBRCc6IFsnJENBJywgJyQnXSxcbiAgICAnQ0xQJzogWyckQ0wnLCAnJCddLFxuICAgICdDTlknOiBbdSwgJ8KlJ10sXG4gICAgJ0NPUCc6IFsnJENPJywgJyQnXSxcbiAgICAnQ1lQJzogWyfCo0NZJ10sXG4gICAgJ0VHUCc6IFt1LCAnwqNFJ10sXG4gICAgJ0ZKRCc6IFsnJEZKJywgJyQnXSxcbiAgICAnRktQJzogWyfCo0ZLJywgJ8KjJ10sXG4gICAgJ0ZSRic6IFsnRiddLFxuICAgICdHQlAnOiBbJ8KjR0InLCAnwqMnXSxcbiAgICAnR0lQJzogWyfCo0dJJywgJ8KjJ10sXG4gICAgJ0hLRCc6IFt1LCAnJCddLFxuICAgICdJRVAnOiBbJ8KjSUUnXSxcbiAgICAnSUxQJzogWyfCo0lMJ10sXG4gICAgJ0lUTCc6IFsn4oKkSVQnXSxcbiAgICAnSlBZJzogW3UsICfCpSddLFxuICAgICdLTUYnOiBbdSwgJ0ZDJ10sXG4gICAgJ0xCUCc6IFsnwqNMQicsICfCo0wnXSxcbiAgICAnTVRQJzogWyfCo01UJ10sXG4gICAgJ01YTic6IFsnJE1YJywgJyQnXSxcbiAgICAnTkFEJzogWyckTkEnLCAnJCddLFxuICAgICdOSU8nOiBbdSwgJyRDJ10sXG4gICAgJ05aRCc6IFsnJE5aJywgJyQnXSxcbiAgICAnUkhEJzogWyckUkgnXSxcbiAgICAnUk9OJzogW3UsICdMJ10sXG4gICAgJ1JXRic6IFt1LCAnRlInXSxcbiAgICAnU0JEJzogWyckU0InLCAnJCddLFxuICAgICdTR0QnOiBbJyRTRycsICckJ10sXG4gICAgJ1NSRCc6IFsnJFNSJywgJyQnXSxcbiAgICAnVFREJzogWyckVFQnLCAnJCddLFxuICAgICdUV0QnOiBbdSwgJ05UJCddLFxuICAgICdVU0QnOiBbJyRVUycsICckJ10sXG4gICAgJ1VZVSc6IFsnJFVZJywgJyQnXSxcbiAgICAnV1NUJzogWydXUyQnXSxcbiAgICAnWENEJzogW3UsICckJ10sXG4gICAgJ1hQRic6IFsnRkNGUCddLFxuICAgICdaTVcnOiBbdSwgJ0t3J11cbiAgfSxcbiAgcGx1cmFsXG5dO1xuIl19
+
+/***/ }),
+
 /***/ "./node_modules/@angular/compiler/fesm2015/compiler.js":
 /*!*************************************************************!*\
   !*** ./node_modules/@angular/compiler/fesm2015/compiler.js ***!
@@ -147878,15 +147991,15 @@ var VERSION = "1.1.4";
 
 /***/ }),
 
-/***/ "./node_modules/@iconify/icons-emojione/flag-for-flag-germany.js":
-/*!***********************************************************************!*\
-  !*** ./node_modules/@iconify/icons-emojione/flag-for-flag-germany.js ***!
-  \***********************************************************************/
+/***/ "./node_modules/@iconify/icons-emojione/flag-for-flag-france.js":
+/*!**********************************************************************!*\
+  !*** ./node_modules/@iconify/icons-emojione/flag-for-flag-france.js ***!
+  \**********************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports) {
 
 var data = {
-	"body": "<path d=\"M31.9 2C18.8 2 7.7 10.4 3.6 22h56.6C56.1 10.4 45 2 31.9 2z\" fill=\"#3e4347\"/><path d=\"M31.9 62c13.1 0 24.2-8.3 28.3-20H3.6c4.1 11.7 15.2 20 28.3 20z\" fill=\"#ffe62e\"/><path d=\"M3.6 22c-1.1 3.1-1.7 6.5-1.7 10s.6 6.9 1.7 10h56.6c1.1-3.1 1.7-6.5 1.7-10s-.6-6.9-1.7-10H3.6\" fill=\"#ed4c5c\"/>",
+	"body": "<path d=\"M1.9 32c0 13.1 8.4 24.2 20 28.3V3.7C10.3 7.8 1.9 18.9 1.9 32z\" fill=\"#428bc1\"/><path d=\"M61.9 32c0-13.1-8.3-24.2-20-28.3v56.6c11.7-4.1 20-15.2 20-28.3\" fill=\"#ed4c5c\"/><path d=\"M21.9 60.3c3.1 1.1 6.5 1.7 10 1.7s6.9-.6 10-1.7V3.7C38.8 2.6 35.5 2 31.9 2s-6.9.6-10 1.7v56.6\" fill=\"#fff\"/>",
 	"width": 64,
 	"height": 64
 };
@@ -147896,17 +148009,107 @@ exports.default = data;
 
 /***/ }),
 
-/***/ "./node_modules/@iconify/icons-emojione/flag-for-flag-united-states.js":
-/*!*****************************************************************************!*\
-  !*** ./node_modules/@iconify/icons-emojione/flag-for-flag-united-states.js ***!
-  \*****************************************************************************/
+/***/ "./node_modules/@iconify/icons-emojione/flag-for-flag-spain.js":
+/*!*********************************************************************!*\
+  !*** ./node_modules/@iconify/icons-emojione/flag-for-flag-spain.js ***!
+  \*********************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports) {
 
 var data = {
-	"body": "<path d=\"M48 6.6C43.3 3.7 37.9 2 32 2v4.6h16\" fill=\"#ed4c5c\"/><path d=\"M32 11.2h21.6C51.9 9.5 50 7.9 48 6.6H32v4.6z\" fill=\"#fff\"/><path d=\"M32 15.8h25.3c-1.1-1.7-2.3-3.2-3.6-4.6H32v4.6z\" fill=\"#ed4c5c\"/><path d=\"M32 20.4h27.7c-.7-1.6-1.5-3.2-2.4-4.6H32v4.6\" fill=\"#fff\"/><path d=\"M32 25h29.2c-.4-1.6-.9-3.1-1.5-4.6H32V25z\" fill=\"#ed4c5c\"/><path d=\"M32 29.7h29.9c-.1-1.6-.4-3.1-.7-4.6H32v4.6\" fill=\"#fff\"/><path d=\"M61.9 29.7H32V32H2c0 .8 0 1.5.1 2.3h59.8c.1-.8.1-1.5.1-2.3 0-.8 0-1.6-.1-2.3\" fill=\"#ed4c5c\"/><path d=\"M2.8 38.9h58.4c.4-1.5.6-3 .7-4.6H2.1c.1 1.5.3 3.1.7 4.6\" fill=\"#fff\"/><path d=\"M4.3 43.5h55.4c.6-1.5 1.1-3 1.5-4.6H2.8c.4 1.6.9 3.1 1.5 4.6\" fill=\"#ed4c5c\"/><path d=\"M6.7 48.1h50.6c.9-1.5 1.7-3 2.4-4.6H4.3c.7 1.6 1.5 3.1 2.4 4.6\" fill=\"#fff\"/><path d=\"M10.3 52.7h43.4c1.3-1.4 2.6-3 3.6-4.6H6.7c1 1.7 2.3 3.2 3.6 4.6\" fill=\"#ed4c5c\"/><path d=\"M15.9 57.3h32.2c2.1-1.3 3.9-2.9 5.6-4.6H10.3c1.7 1.8 3.6 3.3 5.6 4.6\" fill=\"#fff\"/><path d=\"M32 62c5.9 0 11.4-1.7 16.1-4.7H15.9c4.7 3 10.2 4.7 16.1 4.7\" fill=\"#ed4c5c\"/><path d=\"M16 6.6c-2.1 1.3-4 2.9-5.7 4.6-1.4 1.4-2.6 3-3.6 4.6-.9 1.5-1.8 3-2.4 4.6-.6 1.5-1.1 3-1.5 4.6-.4 1.5-.6 3-.7 4.6-.1.8-.1 1.6-.1 2.4h30V2c-5.9 0-11.3 1.7-16 4.6\" fill=\"#428bc1\"/><g fill=\"#fff\"><path d=\"M25 3l.5 1.5H27l-1.2 1 .4 1.5-1.2-.9-1.2.9.4-1.5-1.2-1h1.5z\"/><path d=\"M29 9l.5 1.5H31l-1.2 1 .4 1.5-1.2-.9-1.2.9.4-1.5-1.2-1h1.5z\"/><path d=\"M21 9l.5 1.5H23l-1.2 1 .4 1.5-1.2-.9-1.2.9.4-1.5-1.2-1h1.5z\"/><path d=\"M25 15l.5 1.5H27l-1.2 1 .4 1.5-1.2-.9-1.2.9.4-1.5-1.2-1h1.5z\"/><path d=\"M17 15l.5 1.5H19l-1.2 1 .4 1.5-1.2-.9-1.2.9.4-1.5-1.2-1h1.5z\"/><path d=\"M9 15l.5 1.5H11l-1.2 1 .4 1.5-1.2-.9-1.2.9.4-1.5-1.2-1h1.5z\"/><path d=\"M29 21l.5 1.5H31l-1.2 1 .4 1.5-1.2-.9-1.2.9.4-1.5-1.2-1h1.5z\"/><path d=\"M21 21l.5 1.5H23l-1.2 1 .4 1.5-1.2-.9-1.2.9.4-1.5-1.2-1h1.5z\"/><path d=\"M13 21l.5 1.5H15l-1.2 1 .4 1.5-1.2-.9-1.2.9.4-1.5-1.2-1h1.5z\"/><path d=\"M25 27l.5 1.5H27l-1.2 1 .4 1.5-1.2-.9-1.2.9.4-1.5-1.2-1h1.5z\"/><path d=\"M17 27l.5 1.5H19l-1.2 1 .4 1.5-1.2-.9-1.2.9.4-1.5-1.2-1h1.5z\"/><path d=\"M9 27l.5 1.5H11l-1.2 1 .4 1.5-1.2-.9-1.2.9.4-1.5-1.2-1h1.5z\"/><path d=\"M11.8 13l1.2-.9 1.2.9-.5-1.5 1.2-1h-1.5L13 9l-.5 1.5h-1.4l1.2.9-.5 1.6\"/><path d=\"M3.8 25l1.2-.9 1.2.9-.5-1.5 1.2-1H5.5L5 21l-.5 1.5h-1c0 .1-.1.2-.1.3l.8.6-.4 1.6\"/></g>",
+	"body": "<path d=\"M2 32c0 5.9 1.7 11.4 4.6 16h50.7c2.9-4.6 4.6-10.1 4.6-16s-1.7-11.4-4.6-16H6.6C3.7 20.6 2 26.1 2 32z\" fill=\"#ffce31\"/><g fill=\"#ed4c5c\"><path d=\"M57.4 16C52.1 7.6 42.7 2 32 2S11.9 7.6 6.6 16h50.8z\"/><path d=\"M6.6 48c5.3 8.4 14.7 14 25.4 14s20.1-5.6 25.4-14H6.6z\"/></g><g fill=\"#c8b100\"><path d=\"M9.2 28.7h3.2v1.8H9.2z\"/><path d=\"M9.2 41.9h3.3v1.7H9.2z\"/></g><path d=\"M8.9 39.1c-.3.2-.5.4-.5.5 0 .1.1.2.3.3.2.1.4.3.3.5.2-.2.3-.4.3-.6 0-.3-.2-.6-.4-.7\" fill=\"#ed4c5c\"/><path fill=\"#fff\" d=\"M9.7 30.5H12v11.4H9.7z\"/><g fill=\"#ed4c5c\"><path d=\"M14.4 34.7c-.5-.2-1.4-.4-2.4-.4-.3 0-.7 0-1.1.1-1.4.2-2.5.8-2.4 1.2L8 34.5c-.1-.5 1.1-1.1 2.6-1.4.5-.1 1-.1 1.4-.1 1 0 1.9.1 2.4.3v1.4\"/><path d=\"M9.7 36.2c-.6 0-1.1-.2-1.1-.5 0-.2.2-.5.6-.7h.6l-.1 1.2\"/><path d=\"M12 35.3c.4.1.7.2.9.3.1.1-.3.5-.9.8v-1.1\"/><path d=\"M8.2 38.4c-.1-.2.6-.6 1.5-.9.4-.1.7-.3 1.2-.5 1.2-.5 2.2-1.2 2-1.4l.2 1.2c.1.2-.7.8-1.9 1.4-.4.2-1.1.5-1.5.6-.7.2-1.3.6-1.3.7l-.2-1.1\"/></g><g fill=\"#c8b100\"><path d=\"M30.7 28.7h3.2v1.8h-3.2z\"/><path d=\"M30.6 41.9h3.3v1.7h-3.3z\"/></g><path d=\"M34.2 39.1c.3.2.5.4.5.5 0 .1-.1.2-.3.3-.2.2-.4.5-.3.6-.2-.2-.3-.4-.3-.6 0-.4.2-.7.4-.8\" fill=\"#ed4c5c\"/><path fill=\"#fff\" d=\"M31.1 30.5h2.3v11.4h-2.3z\"/><g fill=\"#ed4c5c\"><path d=\"M28.7 34.7c.5-.2 1.4-.4 2.4-.4.3 0 .7 0 1.1.1 1.4.2 2.5.8 2.4 1.2l.5-1.2c.1-.5-1.1-1.1-2.6-1.4h-1.4c-1 0-1.9.1-2.4.3v1.4\"/><path d=\"M33.4 36.2c.6 0 1.1-.2 1.1-.5 0-.2-.2-.5-.6-.7h-.6l.1 1.2\"/><path d=\"M31.1 35.3c-.4.1-.7.2-.9.3-.1.1.3.5.9.8v-1.1\"/><path d=\"M34.9 38.4c.1-.2-.6-.6-1.5-.9-.4-.1-.7-.3-1.2-.5-1.2-.5-2.2-1.2-2-1.4l-.2 1.2c-.1.2.7.8 1.9 1.4.4.2 1.1.5 1.5.6.7.2 1.3.7 1.2.8l.3-1.2\"/><path d=\"M21.5 22.3c1.9 0 5.8.4 7.2 1.8-1.5 3.6-3.9 2.1-7.2 2.1-3.2 0-5.7 1.5-7.2-2.1 1.4-1.4 5.2-1.8 7.2-1.8\"/></g><g fill=\"#c8b100\"><path d=\"M26.4 26.3c-1.2-.7-3-.8-4.9-.8-1.9 0-3.7.2-4.9.8L17 28c1.1.3 2.7.5 4.5.5 1.8 0 3.3-.2 4.5-.5l.4-1.7\"/><path d=\"M28.1 22c-.4-.3-1.2-.6-1.9-.6-.3 0-.6 0-.9.1 0 0-.6-.8-2-.8-.5 0-.9.1-1.3.3v-.1c-.1-.2-.3-.4-.5-.4s-.5.3-.5.5v.1c-.4-.2-.8-.3-1.3-.3-1.4 0-2 .9-2 .8-.3-.1-.6-.1-.9-.1-4.6 0-2.3 3.1-2.3 3.1l.5-.6c-1.1-1.4-.1-2.2 1.9-2.2.3 0 .5 0 .7.1-.7 1 .6 1.9.6 1.9l.3-.5c-.7-.5-.8-2.2 1.2-2.2.5 0 .9.1 1.3.4 0 .1-.1 1.5-.2 1.7l.8.7.8-.7c-.1-.3-.2-1.6-.2-1.7.3-.2.8-.4 1.3-.4 2.1 0 2.1 1.7 1.2 2.2l.3.5s1.1-.9.6-1.9c.2 0 .5-.1.7-.1 2.4 0 2.5 1.8 1.9 2.2l.4.6c-.2 0 .9-1.4-.5-2.6\"/></g><path d=\"M20.9 20.1c0-.3.3-.6.6-.6.4 0 .6.3.6.6s-.3.6-.6.6-.6-.3-.6-.6\" fill=\"#005bbf\"/><path fill=\"#c8b100\" d=\"M21.3 18.4v.3H21v.3h.3v1h-.4V20.3h1.2l.1-.2-.1-.1h-.4v-1h.3v-.3h-.3v-.3z\"/><path d=\"M21.5 28.3c-1.6 0-3-.2-4.1-.5 1.1-.3 2.5-.5 4.1-.5 1.6 0 3 .2 4.1.5-1 .3-2.5.5-4.1.5\" fill=\"#ed4c5c\"/><g fill=\"#fff\"><path d=\"M21.6 45.6c-1.9 0-3.7-.5-5.3-1.2-1.2-.6-1.9-1.7-1.9-3v-4.8h14.4v4.8c0 1.3-.8 2.5-1.9 3-1.6.8-3.4 1.2-5.3 1.2\"/><path d=\"M21.5 28.6h7.2v8h-7.2z\"/></g><path d=\"M21.6 41.4c0 1.9-1.6 3.4-3.6 3.4s-3.6-1.5-3.6-3.4v-4.8h7.2v4.8\" fill=\"#ed4c5c\"/><g fill=\"#c8b100\"><path d=\"M15.9 44.2c.2.1.5.3.9.4v-8.2H16l-.1 7.8\"/><path d=\"M14.3 41.3c0 1 .4 1.8.8 2.2v-7.1h-.8v4.9\"/></g><path d=\"M17.5 44.8h.8v-8.4h-.8v8.4\" fill=\"#c7b500\"/><path d=\"M19.1 44.6c.3-.1.7-.3.9-.4v-7.8h-.8l-.1 8.2\" fill=\"#c8b100\"/><path fill=\"#ed4c5c\" d=\"M14.3 28.6h7.2v8h-7.2z\"/><path d=\"M20.8 43.5c.4-.3.7-1 .8-1.8v-5.2h-.8v7\" fill=\"#c8b100\"/><g fill=\"#ed4c5c\"><path d=\"M28.8 36.6v4.8c0 1.9-1.6 3.4-3.6 3.4s-3.6-1.5-3.6-3.4v-4.8h7.2\"/><path d=\"M26.2 30c.3.6.3 2.1-.6 1.8.2.1.3.8.6 1.2.5.6 1.1.1 1-.6-.2-1.1-.1-1.8.1-2.9 0 .1.5.1.7-.1-.1.3-.2.7 0 .7-.2.3-.7.8-.8 1.1-.1.7 1 2-.2 2.3-.8.2-.3.8 0 1.1 0 0-.4 1.3-.2 1.2-.8.3-.6-.4-.6-.4.4-1.2-.7-1.3-.6-1.5-1-.1.1.9-.8.9-.2 0-.6.2-.6.2-1.1-.1-.5-1.1-.1-1 .3.1.6.6.6-.1 0 0-.5-.8.8-.8-.5 0-.8-.4-1-.9-.2.1-.5.6-1.6.7 0 0-.3-1.1 0-.9.4.2.6.2 1-.2-.2-.3-1.4-.7-1.2-1.4 0-.2.6-.5.6-.5-.1.5.2 1 .8 1 .8.1.5-.2.6-.4.1-.2.7.1.5-.4 0-.1-.7-.2-.5-.5.4-.5 1-.1 1.5.4\"/><path d=\"M21.6 44.6l-.2-.5.2-.6.2.6-.2.5\"/></g><g fill=\"#c8b100\"><path d=\"M16.5 30.3v.5h.2v.4h-.5v1h.3v2.2h-.6v1.1H20v-1.1h-.5v-2.2h.2v-1h-.5v-.4h.3v-.5h-1v.5h.2v.4h-.5V30h.3v-.5h-1.1v.5h.3v1.2h-.5v-.4h.2v-.5z\"/><path d=\"M27.8 42.6v-5h-5.2v5l2.4 1.1h.3l2.5-1.1M25 38v1.7L23.3 38H25m-2.1.1l2 2-2 2v-4m.2 4.4l1.9-1.9v2.8l-1.9-.9m2.2.8v-2.8l1.9 1.9-1.9.9m2.1-1.2l-2-2 2-2v4M25.3 38H27l-1.7 1.7V38\"/></g><path d=\"M19.2 36.5c0-1.5 1-2.6 2.3-2.6s2.3 1.2 2.3 2.6c0 1.4-1 2.6-2.3 2.6s-2.3-1.1-2.3-2.6\" fill=\"#ed4c5c\"/><path d=\"M19.9 36.5c0-1.1.7-1.9 1.6-1.9.9 0 1.6.9 1.6 1.9 0 1.1-.7 1.9-1.6 1.9-.8.1-1.6-.8-1.6-1.9\" fill=\"#005bbf\"/><g fill=\"#c8b100\"><path d=\"M20.8 35.2l-.4 1.1.3.1-.2.4h.6l-.2-.4.3-.1-.4-1.1\"/><path d=\"M22.3 35.2l-.4 1.1.3.1-.2.4h.6l-.1-.4.3-.1-.5-1.1\"/><path d=\"M21.6 36.5l-.5 1.1.3.1-.1.4h.5l-.1-.4.3-.1-.4-1.1\"/></g>",
 	"width": 64,
 	"height": 64
+};
+exports.__esModule = true;
+exports.default = data;
+
+
+/***/ }),
+
+/***/ "./node_modules/@iconify/icons-emojione/flag-for-flag-united-kingdom.js":
+/*!******************************************************************************!*\
+  !*** ./node_modules/@iconify/icons-emojione/flag-for-flag-united-kingdom.js ***!
+  \******************************************************************************/
+/*! no static exports found */
+/***/ (function(module, exports) {
+
+var data = {
+	"body": "<g fill=\"#2a5f9e\"><path d=\"M22 60.3V46.5l-10.3 7.6c2.9 2.7 6.4 4.8 10.3 6.2\"/><path d=\"M42 60.3c3.9-1.4 7.4-3.5 10.3-6.2L42 46.4v13.9\"/><path d=\"M3.7 42c.3 1 .7 1.9 1.2 2.9L8.8 42H3.7\"/><path d=\"M55.2 42l3.9 2.9c.4-.9.8-1.9 1.2-2.9h-5.1\"/></g><g fill=\"#fff\"><path d=\"M23.5 38H2.6c.3 1.4.7 2.7 1.1 4h5.1l-3.9 2.9c.8 1.7 1.7 3.2 2.8 4.7L18 42h4v2l-11.7 8.6 1.4 1.4L22 46.5v13.8c1.3.5 2.6.8 4 1.1V38h-2.5\"/><path d=\"M61.4 38H38v23.4c1.4-.3 2.7-.7 4-1.1V46.5L52.3 54c1.4-1.3 2.6-2.7 3.8-4.2L45.4 42h6.8l6.1 4.5c.3-.5.6-1.1.8-1.6L55.2 42h5.1c.4-1.3.8-2.6 1.1-4\"/></g><g fill=\"#ed4c5c\"><path d=\"M7.7 49.6c.8 1.1 1.6 2.1 2.5 3.1L22 44.1v-2h-4L7.7 49.6\"/><path d=\"M45.5 42l10.7 7.8c.4-.5.7-1 1.1-1.5.1-.1.1-.2.2-.2.3-.5.7-1.1 1-1.6L52.2 42h-6.7\"/></g><g fill=\"#2a5f9e\"><path d=\"M42 3.7v13.8l10.3-7.6C49.4 7.2 45.9 5.1 42 3.7\"/><path d=\"M22 3.7c-3.9 1.4-7.4 3.5-10.3 6.2L22 17.6V3.7\"/><path d=\"M60.3 22c-.3-1-.7-1.9-1.2-2.9L55.2 22h5.1\"/><path d=\"M8.8 22l-3.9-2.9c-.4 1-.8 1.9-1.2 2.9h5.1\"/></g><g fill=\"#fff\"><path d=\"M40.5 26H61.3c-.3-1.4-.7-2.7-1.1-4h-5.1l3.9-2.9c-.8-1.7-1.7-3.2-2.8-4.7L46 22h-4v-2l11.7-8.6-1.4-1.4L42 17.5V3.7c-1.3-.5-2.6-.8-4-1.1V26h2.5\"/><path d=\"M2.6 26H26V2.6c-1.4.3-2.7.7-4 1.1v13.8L11.7 10c-1.4 1.3-2.6 2.7-3.8 4.2L18.6 22h-6.8l-6.1-4.5c-.3.5-.6 1.1-.8 1.6L8.8 22H3.7c-.4 1.3-.8 2.6-1.1 4\"/></g><g fill=\"#ed4c5c\"><path d=\"M56.3 14.4c-.8-1.1-1.6-2.1-2.5-3.1L42 19.9v2h4l10.3-7.5\"/><path d=\"M18.5 22L7.9 14.2c-.4.5-.7 1-1.1 1.5-.1.1-.1.2-.2.2-.3.5-.7 1.1-1 1.6l6.1 4.5h6.8\"/><path d=\"M61.4 26H38V2.6c-1.9-.4-3.9-.6-6-.6s-4.1.2-6 .6V26H2.6c-.4 1.9-.6 3.9-.6 6s.2 4.1.6 6H26v23.4c1.9.4 3.9.6 6 .6s4.1-.2 6-.6V38h23.4c.4-1.9.6-3.9.6-6s-.2-4.1-.6-6\"/></g>",
+	"width": 64,
+	"height": 64
+};
+exports.__esModule = true;
+exports.default = data;
+
+
+/***/ }),
+
+/***/ "./node_modules/@iconify/icons-fa-solid/check-circle.js":
+/*!**************************************************************!*\
+  !*** ./node_modules/@iconify/icons-fa-solid/check-circle.js ***!
+  \**************************************************************/
+/*! no static exports found */
+/***/ (function(module, exports) {
+
+var data = {
+	"body": "<path d=\"M504 256c0 136.967-111.033 248-248 248S8 392.967 8 256 119.033 8 256 8s248 111.033 248 248zM227.314 387.314l184-184c6.248-6.248 6.248-16.379 0-22.627l-22.627-22.627c-6.248-6.249-16.379-6.249-22.628 0L216 308.118l-70.059-70.059c-6.248-6.248-16.379-6.248-22.628 0l-22.627 22.627c-6.248 6.248-6.248 16.379 0 22.627l104 104c6.249 6.249 16.379 6.249 22.628.001z\" fill=\"currentColor\"/>",
+	"width": 512,
+	"height": 512
+};
+exports.__esModule = true;
+exports.default = data;
+
+
+/***/ }),
+
+/***/ "./node_modules/@iconify/icons-fa-solid/exclamation-circle.js":
+/*!********************************************************************!*\
+  !*** ./node_modules/@iconify/icons-fa-solid/exclamation-circle.js ***!
+  \********************************************************************/
+/*! no static exports found */
+/***/ (function(module, exports) {
+
+var data = {
+	"body": "<path d=\"M504 256c0 136.997-111.043 248-248 248S8 392.997 8 256C8 119.083 119.043 8 256 8s248 111.083 248 248zm-248 50c-25.405 0-46 20.595-46 46s20.595 46 46 46 46-20.595 46-46-20.595-46-46-46zm-43.673-165.346l7.418 136c.347 6.364 5.609 11.346 11.982 11.346h48.546c6.373 0 11.635-4.982 11.982-11.346l7.418-136c.375-6.874-5.098-12.654-11.982-12.654h-63.383c-6.884 0-12.356 5.78-11.981 12.654z\" fill=\"currentColor\"/>",
+	"width": 512,
+	"height": 512
+};
+exports.__esModule = true;
+exports.default = data;
+
+
+/***/ }),
+
+/***/ "./node_modules/@iconify/icons-fa-solid/key.js":
+/*!*****************************************************!*\
+  !*** ./node_modules/@iconify/icons-fa-solid/key.js ***!
+  \*****************************************************/
+/*! no static exports found */
+/***/ (function(module, exports) {
+
+var data = {
+	"body": "<path d=\"M512 176.001C512 273.203 433.202 352 336 352c-11.22 0-22.19-1.062-32.827-3.069l-24.012 27.014A23.999 23.999 0 0 1 261.223 384H224v40c0 13.255-10.745 24-24 24h-40v40c0 13.255-10.745 24-24 24H24c-13.255 0-24-10.745-24-24v-78.059c0-6.365 2.529-12.47 7.029-16.971l161.802-161.802C163.108 213.814 160 195.271 160 176 160 78.798 238.797.001 335.999 0 433.488-.001 512 78.511 512 176.001zM336 128c0 26.51 21.49 48 48 48s48-21.49 48-48-21.49-48-48-48-48 21.49-48 48z\" fill=\"currentColor\"/>",
+	"width": 512,
+	"height": 512
+};
+exports.__esModule = true;
+exports.default = data;
+
+
+/***/ }),
+
+/***/ "./node_modules/@iconify/icons-ic/baseline-forum.js":
+/*!**********************************************************!*\
+  !*** ./node_modules/@iconify/icons-ic/baseline-forum.js ***!
+  \**********************************************************/
+/*! no static exports found */
+/***/ (function(module, exports) {
+
+var data = {
+	"body": "<path d=\"M21 6h-2v9H6v2c0 .55.45 1 1 1h11l4 4V7c0-.55-.45-1-1-1zm-4 6V3c0-.55-.45-1-1-1H3c-.55 0-1 .45-1 1v14l4-4h10c.55 0 1-.45 1-1z\" fill=\"currentColor\"/>",
+	"width": 24,
+	"height": 24
 };
 exports.__esModule = true;
 exports.default = data;
@@ -148274,24 +148477,6 @@ exports.default = data;
 
 /***/ }),
 
-/***/ "./node_modules/@iconify/icons-ic/twotone-contacts.js":
-/*!************************************************************!*\
-  !*** ./node_modules/@iconify/icons-ic/twotone-contacts.js ***!
-  \************************************************************/
-/*! no static exports found */
-/***/ (function(module, exports) {
-
-var data = {
-	"body": "<path opacity=\".3\" d=\"M20 6H4v12h16V6zm-8 1a2.5 2.5 0 0 1 0 5 2.5 2.5 0 0 1 0-5zm5 10H7v-1.01C7 13.9 10.31 13 12 13s5 .9 5 2.99V17z\" fill=\"currentColor\"/><path d=\"M4 20h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2zM4 6h16v12H4V6zm0-6h16v2H4zm0 22h16v2H4zm8-10a2.5 2.5 0 0 0 0-5 2.5 2.5 0 0 0 0 5zm0-3.5c.55 0 1 .45 1 1s-.45 1-1 1-1-.45-1-1 .45-1 1-1zm0 4.5c-1.69 0-5 .9-5 2.99V17h10v-1.01C17 13.9 13.69 13 12 13zm-3.19 2.5c.61-.52 2.03-1 3.19-1 1.17 0 2.59.48 3.2 1H8.81z\" fill=\"currentColor\"/>",
-	"width": 24,
-	"height": 24
-};
-exports.__esModule = true;
-exports.default = data;
-
-
-/***/ }),
-
 /***/ "./node_modules/@iconify/icons-ic/twotone-date-range.js":
 /*!**************************************************************!*\
   !*** ./node_modules/@iconify/icons-ic/twotone-date-range.js ***!
@@ -148499,24 +148684,6 @@ exports.default = data;
 
 var data = {
 	"body": "<path opacity=\".3\" d=\"M6.26 9L12 13.47 17.74 9 12 4.53z\" fill=\"currentColor\"/><path d=\"M19.37 12.8l-7.38 5.74-7.37-5.73L3 14.07l9 7 9-7zM12 2L3 9l1.63 1.27L12 16l7.36-5.73L21 9l-9-7zm0 11.47L6.26 9 12 4.53 17.74 9 12 13.47z\" fill=\"currentColor\"/>",
-	"width": 24,
-	"height": 24
-};
-exports.__esModule = true;
-exports.default = data;
-
-
-/***/ }),
-
-/***/ "./node_modules/@iconify/icons-ic/twotone-list-alt.js":
-/*!************************************************************!*\
-  !*** ./node_modules/@iconify/icons-ic/twotone-list-alt.js ***!
-  \************************************************************/
-/*! no static exports found */
-/***/ (function(module, exports) {
-
-var data = {
-	"body": "<path opacity=\".3\" d=\"M5 19h14V5H5v14zm6-12h6v2h-6V7zm0 4h6v2h-6v-2zm0 4h6v2h-6v-2zM7 7h2v2H7V7zm0 4h2v2H7v-2zm0 4h2v2H7v-2z\" fill=\"currentColor\"/><path d=\"M11 7h6v2h-6zm0 4h6v2h-6zm0 4h6v2h-6zM7 7h2v2H7zm0 4h2v2H7zm0 4h2v2H7zM20.1 3H3.9c-.5 0-.9.4-.9.9v16.2c0 .4.4.9.9.9h16.2c.4 0 .9-.5.9-.9V3.9c0-.5-.5-.9-.9-.9zM19 19H5V5h14v14z\" fill=\"currentColor\"/>",
 	"width": 24,
 	"height": 24
 };
@@ -148918,6 +149085,4095 @@ var data = {
 };
 exports.__esModule = true;
 exports.default = data;
+
+
+/***/ }),
+
+/***/ "./node_modules/@ng-select/ng-select/fesm2015/ng-select-ng-select.js":
+/*!***************************************************************************!*\
+  !*** ./node_modules/@ng-select/ng-select/fesm2015/ng-select-ng-select.js ***!
+  \***************************************************************************/
+/*! exports provided: NgSelectComponent, NgSelectConfig, NgSelectModule, SELECTION_MODEL_FACTORY, ɵb, ɵc, ɵd, ɵe, ɵf, ɵg, ɵh, ɵi, ɵj, ɵk, ɵl, ɵm, ɵn, ɵo, ɵp, ɵq, ɵr, ɵs */
+/***/ (function(module, __webpack_exports__, __webpack_require__) {
+
+"use strict";
+__webpack_require__.r(__webpack_exports__);
+/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "NgSelectComponent", function() { return NgSelectComponent; });
+/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "NgSelectConfig", function() { return NgSelectConfig; });
+/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "NgSelectModule", function() { return NgSelectModule; });
+/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "SELECTION_MODEL_FACTORY", function() { return SELECTION_MODEL_FACTORY; });
+/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "ɵb", function() { return DefaultSelectionModelFactory; });
+/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "ɵc", function() { return DefaultSelectionModel; });
+/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "ɵd", function() { return NgDropdownPanelService; });
+/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "ɵe", function() { return NgItemLabelDirective; });
+/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "ɵf", function() { return NgOptionTemplateDirective; });
+/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "ɵg", function() { return NgOptgroupTemplateDirective; });
+/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "ɵh", function() { return NgLabelTemplateDirective; });
+/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "ɵi", function() { return NgMultiLabelTemplateDirective; });
+/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "ɵj", function() { return NgHeaderTemplateDirective; });
+/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "ɵk", function() { return NgFooterTemplateDirective; });
+/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "ɵl", function() { return NgNotFoundTemplateDirective; });
+/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "ɵm", function() { return NgTypeToSearchTemplateDirective; });
+/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "ɵn", function() { return NgLoadingTextTemplateDirective; });
+/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "ɵo", function() { return NgTagTemplateDirective; });
+/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "ɵp", function() { return NgLoadingSpinnerTemplateDirective; });
+/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "ɵq", function() { return NgDropdownPanelComponent; });
+/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "ɵr", function() { return NgOptionComponent; });
+/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "ɵs", function() { return ConsoleService; });
+/* harmony import */ var _angular_core__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! @angular/core */ "./node_modules/@angular/core/fesm2015/core.js");
+/* harmony import */ var _angular_forms__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! @angular/forms */ "./node_modules/@angular/forms/fesm2015/forms.js");
+/* harmony import */ var rxjs_operators__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! rxjs/operators */ "./node_modules/rxjs/_esm2015/operators/index.js");
+/* harmony import */ var rxjs__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! rxjs */ "./node_modules/rxjs/_esm2015/index.js");
+/* harmony import */ var _angular_common__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! @angular/common */ "./node_modules/@angular/common/fesm2015/common.js");
+
+
+
+
+
+
+/**
+ * @fileoverview added by tsickle
+ * @suppress {checkTypes,extraRequire,missingOverride,missingReturn,unusedPrivateMembers,uselessCode} checked by tsc
+ */
+/** @type {?} */
+const unescapedHTMLExp = /[&<>"']/g;
+/** @type {?} */
+const hasUnescapedHTMLExp = RegExp(unescapedHTMLExp.source);
+/** @type {?} */
+const htmlEscapes = {
+    '&': '&amp;',
+    '<': '&lt;',
+    '>': '&gt;',
+    '"': '&quot;',
+    '\'': '&#39;'
+};
+/**
+ * @param {?} string
+ * @return {?}
+ */
+function escapeHTML(string) {
+    return (string && hasUnescapedHTMLExp.test(string)) ?
+        string.replace(unescapedHTMLExp, (/**
+         * @param {?} chr
+         * @return {?}
+         */
+        chr => htmlEscapes[chr])) :
+        string;
+}
+/**
+ * @param {?} value
+ * @return {?}
+ */
+function isDefined(value) {
+    return value !== undefined && value !== null;
+}
+/**
+ * @param {?} value
+ * @return {?}
+ */
+function isObject(value) {
+    return typeof value === 'object' && isDefined(value);
+}
+/**
+ * @param {?} value
+ * @return {?}
+ */
+function isPromise(value) {
+    return value instanceof Promise;
+}
+/**
+ * @param {?} value
+ * @return {?}
+ */
+function isFunction(value) {
+    return value instanceof Function;
+}
+
+/**
+ * @fileoverview added by tsickle
+ * @suppress {checkTypes,extraRequire,missingOverride,missingReturn,unusedPrivateMembers,uselessCode} checked by tsc
+ */
+class NgItemLabelDirective {
+    /**
+     * @param {?} element
+     */
+    constructor(element) {
+        this.element = element;
+        this.escape = true;
+    }
+    /**
+     * @param {?} changes
+     * @return {?}
+     */
+    ngOnChanges(changes) {
+        this.element.nativeElement.innerHTML = this.escape ?
+            escapeHTML(this.ngItemLabel) :
+            this.ngItemLabel;
+    }
+}
+NgItemLabelDirective.decorators = [
+    { type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Directive"], args: [{ selector: '[ngItemLabel]' },] }
+];
+/** @nocollapse */
+NgItemLabelDirective.ctorParameters = () => [
+    { type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["ElementRef"] }
+];
+NgItemLabelDirective.propDecorators = {
+    ngItemLabel: [{ type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Input"] }],
+    escape: [{ type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Input"] }]
+};
+if (false) {}
+class NgOptionTemplateDirective {
+    /**
+     * @param {?} template
+     */
+    constructor(template) {
+        this.template = template;
+    }
+}
+NgOptionTemplateDirective.decorators = [
+    { type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Directive"], args: [{ selector: '[ng-option-tmp]' },] }
+];
+/** @nocollapse */
+NgOptionTemplateDirective.ctorParameters = () => [
+    { type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["TemplateRef"] }
+];
+if (false) {}
+class NgOptgroupTemplateDirective {
+    /**
+     * @param {?} template
+     */
+    constructor(template) {
+        this.template = template;
+    }
+}
+NgOptgroupTemplateDirective.decorators = [
+    { type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Directive"], args: [{ selector: '[ng-optgroup-tmp]' },] }
+];
+/** @nocollapse */
+NgOptgroupTemplateDirective.ctorParameters = () => [
+    { type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["TemplateRef"] }
+];
+if (false) {}
+class NgLabelTemplateDirective {
+    /**
+     * @param {?} template
+     */
+    constructor(template) {
+        this.template = template;
+    }
+}
+NgLabelTemplateDirective.decorators = [
+    { type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Directive"], args: [{ selector: '[ng-label-tmp]' },] }
+];
+/** @nocollapse */
+NgLabelTemplateDirective.ctorParameters = () => [
+    { type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["TemplateRef"] }
+];
+if (false) {}
+class NgMultiLabelTemplateDirective {
+    /**
+     * @param {?} template
+     */
+    constructor(template) {
+        this.template = template;
+    }
+}
+NgMultiLabelTemplateDirective.decorators = [
+    { type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Directive"], args: [{ selector: '[ng-multi-label-tmp]' },] }
+];
+/** @nocollapse */
+NgMultiLabelTemplateDirective.ctorParameters = () => [
+    { type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["TemplateRef"] }
+];
+if (false) {}
+class NgHeaderTemplateDirective {
+    /**
+     * @param {?} template
+     */
+    constructor(template) {
+        this.template = template;
+    }
+}
+NgHeaderTemplateDirective.decorators = [
+    { type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Directive"], args: [{ selector: '[ng-header-tmp]' },] }
+];
+/** @nocollapse */
+NgHeaderTemplateDirective.ctorParameters = () => [
+    { type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["TemplateRef"] }
+];
+if (false) {}
+class NgFooterTemplateDirective {
+    /**
+     * @param {?} template
+     */
+    constructor(template) {
+        this.template = template;
+    }
+}
+NgFooterTemplateDirective.decorators = [
+    { type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Directive"], args: [{ selector: '[ng-footer-tmp]' },] }
+];
+/** @nocollapse */
+NgFooterTemplateDirective.ctorParameters = () => [
+    { type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["TemplateRef"] }
+];
+if (false) {}
+class NgNotFoundTemplateDirective {
+    /**
+     * @param {?} template
+     */
+    constructor(template) {
+        this.template = template;
+    }
+}
+NgNotFoundTemplateDirective.decorators = [
+    { type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Directive"], args: [{ selector: '[ng-notfound-tmp]' },] }
+];
+/** @nocollapse */
+NgNotFoundTemplateDirective.ctorParameters = () => [
+    { type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["TemplateRef"] }
+];
+if (false) {}
+class NgTypeToSearchTemplateDirective {
+    /**
+     * @param {?} template
+     */
+    constructor(template) {
+        this.template = template;
+    }
+}
+NgTypeToSearchTemplateDirective.decorators = [
+    { type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Directive"], args: [{ selector: '[ng-typetosearch-tmp]' },] }
+];
+/** @nocollapse */
+NgTypeToSearchTemplateDirective.ctorParameters = () => [
+    { type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["TemplateRef"] }
+];
+if (false) {}
+class NgLoadingTextTemplateDirective {
+    /**
+     * @param {?} template
+     */
+    constructor(template) {
+        this.template = template;
+    }
+}
+NgLoadingTextTemplateDirective.decorators = [
+    { type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Directive"], args: [{ selector: '[ng-loadingtext-tmp]' },] }
+];
+/** @nocollapse */
+NgLoadingTextTemplateDirective.ctorParameters = () => [
+    { type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["TemplateRef"] }
+];
+if (false) {}
+class NgTagTemplateDirective {
+    /**
+     * @param {?} template
+     */
+    constructor(template) {
+        this.template = template;
+    }
+}
+NgTagTemplateDirective.decorators = [
+    { type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Directive"], args: [{ selector: '[ng-tag-tmp]' },] }
+];
+/** @nocollapse */
+NgTagTemplateDirective.ctorParameters = () => [
+    { type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["TemplateRef"] }
+];
+if (false) {}
+class NgLoadingSpinnerTemplateDirective {
+    /**
+     * @param {?} template
+     */
+    constructor(template) {
+        this.template = template;
+    }
+}
+NgLoadingSpinnerTemplateDirective.decorators = [
+    { type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Directive"], args: [{ selector: '[ng-loadingspinner-tmp]' },] }
+];
+/** @nocollapse */
+NgLoadingSpinnerTemplateDirective.ctorParameters = () => [
+    { type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["TemplateRef"] }
+];
+if (false) {}
+
+/**
+ * @fileoverview added by tsickle
+ * @suppress {checkTypes,extraRequire,missingOverride,missingReturn,unusedPrivateMembers,uselessCode} checked by tsc
+ */
+class ConsoleService {
+    /**
+     * @param {?} message
+     * @return {?}
+     */
+    warn(message) {
+        console.warn(message);
+    }
+}
+ConsoleService.decorators = [
+    { type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Injectable"], args: [{ providedIn: 'root' },] }
+];
+/** @nocollapse */ ConsoleService.ngInjectableDef = Object(_angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵdefineInjectable"])({ factory: function ConsoleService_Factory() { return new ConsoleService(); }, token: ConsoleService, providedIn: "root" });
+
+/**
+ * @fileoverview added by tsickle
+ * @suppress {checkTypes,extraRequire,missingOverride,missingReturn,unusedPrivateMembers,uselessCode} checked by tsc
+ */
+/**
+ * @return {?}
+ */
+function newId() {
+    // First character is an 'a', it's good practice to tag id to begin with a letter
+    return 'axxxxxxxxxxx'.replace(/[x]/g, (/**
+     * @param {?} _
+     * @return {?}
+     */
+    function (_) {
+        // tslint:disable-next-line:no-bitwise
+        /** @type {?} */
+        const val = Math.random() * 16 | 0;
+        return val.toString(16);
+    }));
+}
+
+/**
+ * @fileoverview added by tsickle
+ * @suppress {checkTypes,extraRequire,missingOverride,missingReturn,unusedPrivateMembers,uselessCode} checked by tsc
+ */
+/** @type {?} */
+const diacritics = {
+    '\u24B6': 'A',
+    '\uFF21': 'A',
+    '\u00C0': 'A',
+    '\u00C1': 'A',
+    '\u00C2': 'A',
+    '\u1EA6': 'A',
+    '\u1EA4': 'A',
+    '\u1EAA': 'A',
+    '\u1EA8': 'A',
+    '\u00C3': 'A',
+    '\u0100': 'A',
+    '\u0102': 'A',
+    '\u1EB0': 'A',
+    '\u1EAE': 'A',
+    '\u1EB4': 'A',
+    '\u1EB2': 'A',
+    '\u0226': 'A',
+    '\u01E0': 'A',
+    '\u00C4': 'A',
+    '\u01DE': 'A',
+    '\u1EA2': 'A',
+    '\u00C5': 'A',
+    '\u01FA': 'A',
+    '\u01CD': 'A',
+    '\u0200': 'A',
+    '\u0202': 'A',
+    '\u1EA0': 'A',
+    '\u1EAC': 'A',
+    '\u1EB6': 'A',
+    '\u1E00': 'A',
+    '\u0104': 'A',
+    '\u023A': 'A',
+    '\u2C6F': 'A',
+    '\uA732': 'AA',
+    '\u00C6': 'AE',
+    '\u01FC': 'AE',
+    '\u01E2': 'AE',
+    '\uA734': 'AO',
+    '\uA736': 'AU',
+    '\uA738': 'AV',
+    '\uA73A': 'AV',
+    '\uA73C': 'AY',
+    '\u24B7': 'B',
+    '\uFF22': 'B',
+    '\u1E02': 'B',
+    '\u1E04': 'B',
+    '\u1E06': 'B',
+    '\u0243': 'B',
+    '\u0182': 'B',
+    '\u0181': 'B',
+    '\u24B8': 'C',
+    '\uFF23': 'C',
+    '\u0106': 'C',
+    '\u0108': 'C',
+    '\u010A': 'C',
+    '\u010C': 'C',
+    '\u00C7': 'C',
+    '\u1E08': 'C',
+    '\u0187': 'C',
+    '\u023B': 'C',
+    '\uA73E': 'C',
+    '\u24B9': 'D',
+    '\uFF24': 'D',
+    '\u1E0A': 'D',
+    '\u010E': 'D',
+    '\u1E0C': 'D',
+    '\u1E10': 'D',
+    '\u1E12': 'D',
+    '\u1E0E': 'D',
+    '\u0110': 'D',
+    '\u018B': 'D',
+    '\u018A': 'D',
+    '\u0189': 'D',
+    '\uA779': 'D',
+    '\u01F1': 'DZ',
+    '\u01C4': 'DZ',
+    '\u01F2': 'Dz',
+    '\u01C5': 'Dz',
+    '\u24BA': 'E',
+    '\uFF25': 'E',
+    '\u00C8': 'E',
+    '\u00C9': 'E',
+    '\u00CA': 'E',
+    '\u1EC0': 'E',
+    '\u1EBE': 'E',
+    '\u1EC4': 'E',
+    '\u1EC2': 'E',
+    '\u1EBC': 'E',
+    '\u0112': 'E',
+    '\u1E14': 'E',
+    '\u1E16': 'E',
+    '\u0114': 'E',
+    '\u0116': 'E',
+    '\u00CB': 'E',
+    '\u1EBA': 'E',
+    '\u011A': 'E',
+    '\u0204': 'E',
+    '\u0206': 'E',
+    '\u1EB8': 'E',
+    '\u1EC6': 'E',
+    '\u0228': 'E',
+    '\u1E1C': 'E',
+    '\u0118': 'E',
+    '\u1E18': 'E',
+    '\u1E1A': 'E',
+    '\u0190': 'E',
+    '\u018E': 'E',
+    '\u24BB': 'F',
+    '\uFF26': 'F',
+    '\u1E1E': 'F',
+    '\u0191': 'F',
+    '\uA77B': 'F',
+    '\u24BC': 'G',
+    '\uFF27': 'G',
+    '\u01F4': 'G',
+    '\u011C': 'G',
+    '\u1E20': 'G',
+    '\u011E': 'G',
+    '\u0120': 'G',
+    '\u01E6': 'G',
+    '\u0122': 'G',
+    '\u01E4': 'G',
+    '\u0193': 'G',
+    '\uA7A0': 'G',
+    '\uA77D': 'G',
+    '\uA77E': 'G',
+    '\u24BD': 'H',
+    '\uFF28': 'H',
+    '\u0124': 'H',
+    '\u1E22': 'H',
+    '\u1E26': 'H',
+    '\u021E': 'H',
+    '\u1E24': 'H',
+    '\u1E28': 'H',
+    '\u1E2A': 'H',
+    '\u0126': 'H',
+    '\u2C67': 'H',
+    '\u2C75': 'H',
+    '\uA78D': 'H',
+    '\u24BE': 'I',
+    '\uFF29': 'I',
+    '\u00CC': 'I',
+    '\u00CD': 'I',
+    '\u00CE': 'I',
+    '\u0128': 'I',
+    '\u012A': 'I',
+    '\u012C': 'I',
+    '\u0130': 'I',
+    '\u00CF': 'I',
+    '\u1E2E': 'I',
+    '\u1EC8': 'I',
+    '\u01CF': 'I',
+    '\u0208': 'I',
+    '\u020A': 'I',
+    '\u1ECA': 'I',
+    '\u012E': 'I',
+    '\u1E2C': 'I',
+    '\u0197': 'I',
+    '\u24BF': 'J',
+    '\uFF2A': 'J',
+    '\u0134': 'J',
+    '\u0248': 'J',
+    '\u24C0': 'K',
+    '\uFF2B': 'K',
+    '\u1E30': 'K',
+    '\u01E8': 'K',
+    '\u1E32': 'K',
+    '\u0136': 'K',
+    '\u1E34': 'K',
+    '\u0198': 'K',
+    '\u2C69': 'K',
+    '\uA740': 'K',
+    '\uA742': 'K',
+    '\uA744': 'K',
+    '\uA7A2': 'K',
+    '\u24C1': 'L',
+    '\uFF2C': 'L',
+    '\u013F': 'L',
+    '\u0139': 'L',
+    '\u013D': 'L',
+    '\u1E36': 'L',
+    '\u1E38': 'L',
+    '\u013B': 'L',
+    '\u1E3C': 'L',
+    '\u1E3A': 'L',
+    '\u0141': 'L',
+    '\u023D': 'L',
+    '\u2C62': 'L',
+    '\u2C60': 'L',
+    '\uA748': 'L',
+    '\uA746': 'L',
+    '\uA780': 'L',
+    '\u01C7': 'LJ',
+    '\u01C8': 'Lj',
+    '\u24C2': 'M',
+    '\uFF2D': 'M',
+    '\u1E3E': 'M',
+    '\u1E40': 'M',
+    '\u1E42': 'M',
+    '\u2C6E': 'M',
+    '\u019C': 'M',
+    '\u24C3': 'N',
+    '\uFF2E': 'N',
+    '\u01F8': 'N',
+    '\u0143': 'N',
+    '\u00D1': 'N',
+    '\u1E44': 'N',
+    '\u0147': 'N',
+    '\u1E46': 'N',
+    '\u0145': 'N',
+    '\u1E4A': 'N',
+    '\u1E48': 'N',
+    '\u0220': 'N',
+    '\u019D': 'N',
+    '\uA790': 'N',
+    '\uA7A4': 'N',
+    '\u01CA': 'NJ',
+    '\u01CB': 'Nj',
+    '\u24C4': 'O',
+    '\uFF2F': 'O',
+    '\u00D2': 'O',
+    '\u00D3': 'O',
+    '\u00D4': 'O',
+    '\u1ED2': 'O',
+    '\u1ED0': 'O',
+    '\u1ED6': 'O',
+    '\u1ED4': 'O',
+    '\u00D5': 'O',
+    '\u1E4C': 'O',
+    '\u022C': 'O',
+    '\u1E4E': 'O',
+    '\u014C': 'O',
+    '\u1E50': 'O',
+    '\u1E52': 'O',
+    '\u014E': 'O',
+    '\u022E': 'O',
+    '\u0230': 'O',
+    '\u00D6': 'O',
+    '\u022A': 'O',
+    '\u1ECE': 'O',
+    '\u0150': 'O',
+    '\u01D1': 'O',
+    '\u020C': 'O',
+    '\u020E': 'O',
+    '\u01A0': 'O',
+    '\u1EDC': 'O',
+    '\u1EDA': 'O',
+    '\u1EE0': 'O',
+    '\u1EDE': 'O',
+    '\u1EE2': 'O',
+    '\u1ECC': 'O',
+    '\u1ED8': 'O',
+    '\u01EA': 'O',
+    '\u01EC': 'O',
+    '\u00D8': 'O',
+    '\u01FE': 'O',
+    '\u0186': 'O',
+    '\u019F': 'O',
+    '\uA74A': 'O',
+    '\uA74C': 'O',
+    '\u01A2': 'OI',
+    '\uA74E': 'OO',
+    '\u0222': 'OU',
+    '\u24C5': 'P',
+    '\uFF30': 'P',
+    '\u1E54': 'P',
+    '\u1E56': 'P',
+    '\u01A4': 'P',
+    '\u2C63': 'P',
+    '\uA750': 'P',
+    '\uA752': 'P',
+    '\uA754': 'P',
+    '\u24C6': 'Q',
+    '\uFF31': 'Q',
+    '\uA756': 'Q',
+    '\uA758': 'Q',
+    '\u024A': 'Q',
+    '\u24C7': 'R',
+    '\uFF32': 'R',
+    '\u0154': 'R',
+    '\u1E58': 'R',
+    '\u0158': 'R',
+    '\u0210': 'R',
+    '\u0212': 'R',
+    '\u1E5A': 'R',
+    '\u1E5C': 'R',
+    '\u0156': 'R',
+    '\u1E5E': 'R',
+    '\u024C': 'R',
+    '\u2C64': 'R',
+    '\uA75A': 'R',
+    '\uA7A6': 'R',
+    '\uA782': 'R',
+    '\u24C8': 'S',
+    '\uFF33': 'S',
+    '\u1E9E': 'S',
+    '\u015A': 'S',
+    '\u1E64': 'S',
+    '\u015C': 'S',
+    '\u1E60': 'S',
+    '\u0160': 'S',
+    '\u1E66': 'S',
+    '\u1E62': 'S',
+    '\u1E68': 'S',
+    '\u0218': 'S',
+    '\u015E': 'S',
+    '\u2C7E': 'S',
+    '\uA7A8': 'S',
+    '\uA784': 'S',
+    '\u24C9': 'T',
+    '\uFF34': 'T',
+    '\u1E6A': 'T',
+    '\u0164': 'T',
+    '\u1E6C': 'T',
+    '\u021A': 'T',
+    '\u0162': 'T',
+    '\u1E70': 'T',
+    '\u1E6E': 'T',
+    '\u0166': 'T',
+    '\u01AC': 'T',
+    '\u01AE': 'T',
+    '\u023E': 'T',
+    '\uA786': 'T',
+    '\uA728': 'TZ',
+    '\u24CA': 'U',
+    '\uFF35': 'U',
+    '\u00D9': 'U',
+    '\u00DA': 'U',
+    '\u00DB': 'U',
+    '\u0168': 'U',
+    '\u1E78': 'U',
+    '\u016A': 'U',
+    '\u1E7A': 'U',
+    '\u016C': 'U',
+    '\u00DC': 'U',
+    '\u01DB': 'U',
+    '\u01D7': 'U',
+    '\u01D5': 'U',
+    '\u01D9': 'U',
+    '\u1EE6': 'U',
+    '\u016E': 'U',
+    '\u0170': 'U',
+    '\u01D3': 'U',
+    '\u0214': 'U',
+    '\u0216': 'U',
+    '\u01AF': 'U',
+    '\u1EEA': 'U',
+    '\u1EE8': 'U',
+    '\u1EEE': 'U',
+    '\u1EEC': 'U',
+    '\u1EF0': 'U',
+    '\u1EE4': 'U',
+    '\u1E72': 'U',
+    '\u0172': 'U',
+    '\u1E76': 'U',
+    '\u1E74': 'U',
+    '\u0244': 'U',
+    '\u24CB': 'V',
+    '\uFF36': 'V',
+    '\u1E7C': 'V',
+    '\u1E7E': 'V',
+    '\u01B2': 'V',
+    '\uA75E': 'V',
+    '\u0245': 'V',
+    '\uA760': 'VY',
+    '\u24CC': 'W',
+    '\uFF37': 'W',
+    '\u1E80': 'W',
+    '\u1E82': 'W',
+    '\u0174': 'W',
+    '\u1E86': 'W',
+    '\u1E84': 'W',
+    '\u1E88': 'W',
+    '\u2C72': 'W',
+    '\u24CD': 'X',
+    '\uFF38': 'X',
+    '\u1E8A': 'X',
+    '\u1E8C': 'X',
+    '\u24CE': 'Y',
+    '\uFF39': 'Y',
+    '\u1EF2': 'Y',
+    '\u00DD': 'Y',
+    '\u0176': 'Y',
+    '\u1EF8': 'Y',
+    '\u0232': 'Y',
+    '\u1E8E': 'Y',
+    '\u0178': 'Y',
+    '\u1EF6': 'Y',
+    '\u1EF4': 'Y',
+    '\u01B3': 'Y',
+    '\u024E': 'Y',
+    '\u1EFE': 'Y',
+    '\u24CF': 'Z',
+    '\uFF3A': 'Z',
+    '\u0179': 'Z',
+    '\u1E90': 'Z',
+    '\u017B': 'Z',
+    '\u017D': 'Z',
+    '\u1E92': 'Z',
+    '\u1E94': 'Z',
+    '\u01B5': 'Z',
+    '\u0224': 'Z',
+    '\u2C7F': 'Z',
+    '\u2C6B': 'Z',
+    '\uA762': 'Z',
+    '\u24D0': 'a',
+    '\uFF41': 'a',
+    '\u1E9A': 'a',
+    '\u00E0': 'a',
+    '\u00E1': 'a',
+    '\u00E2': 'a',
+    '\u1EA7': 'a',
+    '\u1EA5': 'a',
+    '\u1EAB': 'a',
+    '\u1EA9': 'a',
+    '\u00E3': 'a',
+    '\u0101': 'a',
+    '\u0103': 'a',
+    '\u1EB1': 'a',
+    '\u1EAF': 'a',
+    '\u1EB5': 'a',
+    '\u1EB3': 'a',
+    '\u0227': 'a',
+    '\u01E1': 'a',
+    '\u00E4': 'a',
+    '\u01DF': 'a',
+    '\u1EA3': 'a',
+    '\u00E5': 'a',
+    '\u01FB': 'a',
+    '\u01CE': 'a',
+    '\u0201': 'a',
+    '\u0203': 'a',
+    '\u1EA1': 'a',
+    '\u1EAD': 'a',
+    '\u1EB7': 'a',
+    '\u1E01': 'a',
+    '\u0105': 'a',
+    '\u2C65': 'a',
+    '\u0250': 'a',
+    '\uA733': 'aa',
+    '\u00E6': 'ae',
+    '\u01FD': 'ae',
+    '\u01E3': 'ae',
+    '\uA735': 'ao',
+    '\uA737': 'au',
+    '\uA739': 'av',
+    '\uA73B': 'av',
+    '\uA73D': 'ay',
+    '\u24D1': 'b',
+    '\uFF42': 'b',
+    '\u1E03': 'b',
+    '\u1E05': 'b',
+    '\u1E07': 'b',
+    '\u0180': 'b',
+    '\u0183': 'b',
+    '\u0253': 'b',
+    '\u24D2': 'c',
+    '\uFF43': 'c',
+    '\u0107': 'c',
+    '\u0109': 'c',
+    '\u010B': 'c',
+    '\u010D': 'c',
+    '\u00E7': 'c',
+    '\u1E09': 'c',
+    '\u0188': 'c',
+    '\u023C': 'c',
+    '\uA73F': 'c',
+    '\u2184': 'c',
+    '\u24D3': 'd',
+    '\uFF44': 'd',
+    '\u1E0B': 'd',
+    '\u010F': 'd',
+    '\u1E0D': 'd',
+    '\u1E11': 'd',
+    '\u1E13': 'd',
+    '\u1E0F': 'd',
+    '\u0111': 'd',
+    '\u018C': 'd',
+    '\u0256': 'd',
+    '\u0257': 'd',
+    '\uA77A': 'd',
+    '\u01F3': 'dz',
+    '\u01C6': 'dz',
+    '\u24D4': 'e',
+    '\uFF45': 'e',
+    '\u00E8': 'e',
+    '\u00E9': 'e',
+    '\u00EA': 'e',
+    '\u1EC1': 'e',
+    '\u1EBF': 'e',
+    '\u1EC5': 'e',
+    '\u1EC3': 'e',
+    '\u1EBD': 'e',
+    '\u0113': 'e',
+    '\u1E15': 'e',
+    '\u1E17': 'e',
+    '\u0115': 'e',
+    '\u0117': 'e',
+    '\u00EB': 'e',
+    '\u1EBB': 'e',
+    '\u011B': 'e',
+    '\u0205': 'e',
+    '\u0207': 'e',
+    '\u1EB9': 'e',
+    '\u1EC7': 'e',
+    '\u0229': 'e',
+    '\u1E1D': 'e',
+    '\u0119': 'e',
+    '\u1E19': 'e',
+    '\u1E1B': 'e',
+    '\u0247': 'e',
+    '\u025B': 'e',
+    '\u01DD': 'e',
+    '\u24D5': 'f',
+    '\uFF46': 'f',
+    '\u1E1F': 'f',
+    '\u0192': 'f',
+    '\uA77C': 'f',
+    '\u24D6': 'g',
+    '\uFF47': 'g',
+    '\u01F5': 'g',
+    '\u011D': 'g',
+    '\u1E21': 'g',
+    '\u011F': 'g',
+    '\u0121': 'g',
+    '\u01E7': 'g',
+    '\u0123': 'g',
+    '\u01E5': 'g',
+    '\u0260': 'g',
+    '\uA7A1': 'g',
+    '\u1D79': 'g',
+    '\uA77F': 'g',
+    '\u24D7': 'h',
+    '\uFF48': 'h',
+    '\u0125': 'h',
+    '\u1E23': 'h',
+    '\u1E27': 'h',
+    '\u021F': 'h',
+    '\u1E25': 'h',
+    '\u1E29': 'h',
+    '\u1E2B': 'h',
+    '\u1E96': 'h',
+    '\u0127': 'h',
+    '\u2C68': 'h',
+    '\u2C76': 'h',
+    '\u0265': 'h',
+    '\u0195': 'hv',
+    '\u24D8': 'i',
+    '\uFF49': 'i',
+    '\u00EC': 'i',
+    '\u00ED': 'i',
+    '\u00EE': 'i',
+    '\u0129': 'i',
+    '\u012B': 'i',
+    '\u012D': 'i',
+    '\u00EF': 'i',
+    '\u1E2F': 'i',
+    '\u1EC9': 'i',
+    '\u01D0': 'i',
+    '\u0209': 'i',
+    '\u020B': 'i',
+    '\u1ECB': 'i',
+    '\u012F': 'i',
+    '\u1E2D': 'i',
+    '\u0268': 'i',
+    '\u0131': 'i',
+    '\u24D9': 'j',
+    '\uFF4A': 'j',
+    '\u0135': 'j',
+    '\u01F0': 'j',
+    '\u0249': 'j',
+    '\u24DA': 'k',
+    '\uFF4B': 'k',
+    '\u1E31': 'k',
+    '\u01E9': 'k',
+    '\u1E33': 'k',
+    '\u0137': 'k',
+    '\u1E35': 'k',
+    '\u0199': 'k',
+    '\u2C6A': 'k',
+    '\uA741': 'k',
+    '\uA743': 'k',
+    '\uA745': 'k',
+    '\uA7A3': 'k',
+    '\u24DB': 'l',
+    '\uFF4C': 'l',
+    '\u0140': 'l',
+    '\u013A': 'l',
+    '\u013E': 'l',
+    '\u1E37': 'l',
+    '\u1E39': 'l',
+    '\u013C': 'l',
+    '\u1E3D': 'l',
+    '\u1E3B': 'l',
+    '\u017F': 'l',
+    '\u0142': 'l',
+    '\u019A': 'l',
+    '\u026B': 'l',
+    '\u2C61': 'l',
+    '\uA749': 'l',
+    '\uA781': 'l',
+    '\uA747': 'l',
+    '\u01C9': 'lj',
+    '\u24DC': 'm',
+    '\uFF4D': 'm',
+    '\u1E3F': 'm',
+    '\u1E41': 'm',
+    '\u1E43': 'm',
+    '\u0271': 'm',
+    '\u026F': 'm',
+    '\u24DD': 'n',
+    '\uFF4E': 'n',
+    '\u01F9': 'n',
+    '\u0144': 'n',
+    '\u00F1': 'n',
+    '\u1E45': 'n',
+    '\u0148': 'n',
+    '\u1E47': 'n',
+    '\u0146': 'n',
+    '\u1E4B': 'n',
+    '\u1E49': 'n',
+    '\u019E': 'n',
+    '\u0272': 'n',
+    '\u0149': 'n',
+    '\uA791': 'n',
+    '\uA7A5': 'n',
+    '\u01CC': 'nj',
+    '\u24DE': 'o',
+    '\uFF4F': 'o',
+    '\u00F2': 'o',
+    '\u00F3': 'o',
+    '\u00F4': 'o',
+    '\u1ED3': 'o',
+    '\u1ED1': 'o',
+    '\u1ED7': 'o',
+    '\u1ED5': 'o',
+    '\u00F5': 'o',
+    '\u1E4D': 'o',
+    '\u022D': 'o',
+    '\u1E4F': 'o',
+    '\u014D': 'o',
+    '\u1E51': 'o',
+    '\u1E53': 'o',
+    '\u014F': 'o',
+    '\u022F': 'o',
+    '\u0231': 'o',
+    '\u00F6': 'o',
+    '\u022B': 'o',
+    '\u1ECF': 'o',
+    '\u0151': 'o',
+    '\u01D2': 'o',
+    '\u020D': 'o',
+    '\u020F': 'o',
+    '\u01A1': 'o',
+    '\u1EDD': 'o',
+    '\u1EDB': 'o',
+    '\u1EE1': 'o',
+    '\u1EDF': 'o',
+    '\u1EE3': 'o',
+    '\u1ECD': 'o',
+    '\u1ED9': 'o',
+    '\u01EB': 'o',
+    '\u01ED': 'o',
+    '\u00F8': 'o',
+    '\u01FF': 'o',
+    '\u0254': 'o',
+    '\uA74B': 'o',
+    '\uA74D': 'o',
+    '\u0275': 'o',
+    '\u01A3': 'oi',
+    '\u0223': 'ou',
+    '\uA74F': 'oo',
+    '\u24DF': 'p',
+    '\uFF50': 'p',
+    '\u1E55': 'p',
+    '\u1E57': 'p',
+    '\u01A5': 'p',
+    '\u1D7D': 'p',
+    '\uA751': 'p',
+    '\uA753': 'p',
+    '\uA755': 'p',
+    '\u24E0': 'q',
+    '\uFF51': 'q',
+    '\u024B': 'q',
+    '\uA757': 'q',
+    '\uA759': 'q',
+    '\u24E1': 'r',
+    '\uFF52': 'r',
+    '\u0155': 'r',
+    '\u1E59': 'r',
+    '\u0159': 'r',
+    '\u0211': 'r',
+    '\u0213': 'r',
+    '\u1E5B': 'r',
+    '\u1E5D': 'r',
+    '\u0157': 'r',
+    '\u1E5F': 'r',
+    '\u024D': 'r',
+    '\u027D': 'r',
+    '\uA75B': 'r',
+    '\uA7A7': 'r',
+    '\uA783': 'r',
+    '\u24E2': 's',
+    '\uFF53': 's',
+    '\u00DF': 's',
+    '\u015B': 's',
+    '\u1E65': 's',
+    '\u015D': 's',
+    '\u1E61': 's',
+    '\u0161': 's',
+    '\u1E67': 's',
+    '\u1E63': 's',
+    '\u1E69': 's',
+    '\u0219': 's',
+    '\u015F': 's',
+    '\u023F': 's',
+    '\uA7A9': 's',
+    '\uA785': 's',
+    '\u1E9B': 's',
+    '\u24E3': 't',
+    '\uFF54': 't',
+    '\u1E6B': 't',
+    '\u1E97': 't',
+    '\u0165': 't',
+    '\u1E6D': 't',
+    '\u021B': 't',
+    '\u0163': 't',
+    '\u1E71': 't',
+    '\u1E6F': 't',
+    '\u0167': 't',
+    '\u01AD': 't',
+    '\u0288': 't',
+    '\u2C66': 't',
+    '\uA787': 't',
+    '\uA729': 'tz',
+    '\u24E4': 'u',
+    '\uFF55': 'u',
+    '\u00F9': 'u',
+    '\u00FA': 'u',
+    '\u00FB': 'u',
+    '\u0169': 'u',
+    '\u1E79': 'u',
+    '\u016B': 'u',
+    '\u1E7B': 'u',
+    '\u016D': 'u',
+    '\u00FC': 'u',
+    '\u01DC': 'u',
+    '\u01D8': 'u',
+    '\u01D6': 'u',
+    '\u01DA': 'u',
+    '\u1EE7': 'u',
+    '\u016F': 'u',
+    '\u0171': 'u',
+    '\u01D4': 'u',
+    '\u0215': 'u',
+    '\u0217': 'u',
+    '\u01B0': 'u',
+    '\u1EEB': 'u',
+    '\u1EE9': 'u',
+    '\u1EEF': 'u',
+    '\u1EED': 'u',
+    '\u1EF1': 'u',
+    '\u1EE5': 'u',
+    '\u1E73': 'u',
+    '\u0173': 'u',
+    '\u1E77': 'u',
+    '\u1E75': 'u',
+    '\u0289': 'u',
+    '\u24E5': 'v',
+    '\uFF56': 'v',
+    '\u1E7D': 'v',
+    '\u1E7F': 'v',
+    '\u028B': 'v',
+    '\uA75F': 'v',
+    '\u028C': 'v',
+    '\uA761': 'vy',
+    '\u24E6': 'w',
+    '\uFF57': 'w',
+    '\u1E81': 'w',
+    '\u1E83': 'w',
+    '\u0175': 'w',
+    '\u1E87': 'w',
+    '\u1E85': 'w',
+    '\u1E98': 'w',
+    '\u1E89': 'w',
+    '\u2C73': 'w',
+    '\u24E7': 'x',
+    '\uFF58': 'x',
+    '\u1E8B': 'x',
+    '\u1E8D': 'x',
+    '\u24E8': 'y',
+    '\uFF59': 'y',
+    '\u1EF3': 'y',
+    '\u00FD': 'y',
+    '\u0177': 'y',
+    '\u1EF9': 'y',
+    '\u0233': 'y',
+    '\u1E8F': 'y',
+    '\u00FF': 'y',
+    '\u1EF7': 'y',
+    '\u1E99': 'y',
+    '\u1EF5': 'y',
+    '\u01B4': 'y',
+    '\u024F': 'y',
+    '\u1EFF': 'y',
+    '\u24E9': 'z',
+    '\uFF5A': 'z',
+    '\u017A': 'z',
+    '\u1E91': 'z',
+    '\u017C': 'z',
+    '\u017E': 'z',
+    '\u1E93': 'z',
+    '\u1E95': 'z',
+    '\u01B6': 'z',
+    '\u0225': 'z',
+    '\u0240': 'z',
+    '\u2C6C': 'z',
+    '\uA763': 'z',
+    '\u0386': '\u0391',
+    '\u0388': '\u0395',
+    '\u0389': '\u0397',
+    '\u038A': '\u0399',
+    '\u03AA': '\u0399',
+    '\u038C': '\u039F',
+    '\u038E': '\u03A5',
+    '\u03AB': '\u03A5',
+    '\u038F': '\u03A9',
+    '\u03AC': '\u03B1',
+    '\u03AD': '\u03B5',
+    '\u03AE': '\u03B7',
+    '\u03AF': '\u03B9',
+    '\u03CA': '\u03B9',
+    '\u0390': '\u03B9',
+    '\u03CC': '\u03BF',
+    '\u03CD': '\u03C5',
+    '\u03CB': '\u03C5',
+    '\u03B0': '\u03C5',
+    '\u03C9': '\u03C9',
+    '\u03C2': '\u03C3'
+};
+/**
+ * @param {?} text
+ * @return {?}
+ */
+function stripSpecialChars(text) {
+    /** @type {?} */
+    const match = (/**
+     * @param {?} a
+     * @return {?}
+     */
+    (a) => {
+        return diacritics[a] || a;
+    });
+    return text.replace(/[^\u0000-\u007E]/g, match);
+}
+
+/**
+ * @fileoverview added by tsickle
+ * @suppress {checkTypes,extraRequire,missingOverride,missingReturn,unusedPrivateMembers,uselessCode} checked by tsc
+ */
+class ItemsList {
+    /**
+     * @param {?} _ngSelect
+     * @param {?} _selectionModel
+     */
+    constructor(_ngSelect, _selectionModel) {
+        this._ngSelect = _ngSelect;
+        this._selectionModel = _selectionModel;
+        this._items = [];
+        this._filteredItems = [];
+        this._markedIndex = -1;
+    }
+    /**
+     * @return {?}
+     */
+    get items() {
+        return this._items;
+    }
+    /**
+     * @return {?}
+     */
+    get filteredItems() {
+        return this._filteredItems;
+    }
+    /**
+     * @return {?}
+     */
+    get markedIndex() {
+        return this._markedIndex;
+    }
+    /**
+     * @return {?}
+     */
+    get selectedItems() {
+        return this._selectionModel.value;
+    }
+    /**
+     * @return {?}
+     */
+    get markedItem() {
+        return this._filteredItems[this._markedIndex];
+    }
+    /**
+     * @return {?}
+     */
+    get noItemsToSelect() {
+        return this._ngSelect.hideSelected && this._items.length === this.selectedItems.length;
+    }
+    /**
+     * @return {?}
+     */
+    get maxItemsSelected() {
+        return this._ngSelect.multiple && this._ngSelect.maxSelectedItems <= this.selectedItems.length;
+    }
+    /**
+     * @return {?}
+     */
+    get lastSelectedItem() {
+        /** @type {?} */
+        let i = this.selectedItems.length - 1;
+        for (; i >= 0; i--) {
+            /** @type {?} */
+            let item = this.selectedItems[i];
+            if (!item.disabled) {
+                return item;
+            }
+        }
+        return null;
+    }
+    /**
+     * @param {?} items
+     * @return {?}
+     */
+    setItems(items) {
+        this._items = items.map((/**
+         * @param {?} item
+         * @param {?} index
+         * @return {?}
+         */
+        (item, index) => this.mapItem(item, index)));
+        if (this._ngSelect.groupBy) {
+            this._groups = this._groupBy(this._items, this._ngSelect.groupBy);
+            this._items = this._flatten(this._groups);
+        }
+        else {
+            this._groups = new Map();
+            this._groups.set(undefined, this._items);
+        }
+        this._filteredItems = [...this._items];
+    }
+    /**
+     * @param {?} item
+     * @return {?}
+     */
+    select(item) {
+        if (item.selected || this.maxItemsSelected) {
+            return;
+        }
+        /** @type {?} */
+        const multiple = this._ngSelect.multiple;
+        if (!multiple) {
+            this.clearSelected();
+        }
+        this._selectionModel.select(item, multiple, this._ngSelect.selectableGroupAsModel);
+        if (this._ngSelect.hideSelected) {
+            this._hideSelected(item);
+        }
+    }
+    /**
+     * @param {?} item
+     * @return {?}
+     */
+    unselect(item) {
+        if (!item.selected) {
+            return;
+        }
+        this._selectionModel.unselect(item, this._ngSelect.multiple);
+        if (this._ngSelect.hideSelected && isDefined(item.index) && this._ngSelect.multiple) {
+            this._showSelected(item);
+        }
+    }
+    /**
+     * @param {?} value
+     * @return {?}
+     */
+    findItem(value) {
+        /** @type {?} */
+        let findBy;
+        if (this._ngSelect.compareWith) {
+            findBy = (/**
+             * @param {?} item
+             * @return {?}
+             */
+            item => this._ngSelect.compareWith(item.value, value));
+        }
+        else if (this._ngSelect.bindValue) {
+            findBy = (/**
+             * @param {?} item
+             * @return {?}
+             */
+            item => !item.children && this.resolveNested(item.value, this._ngSelect.bindValue) === value);
+        }
+        else {
+            findBy = (/**
+             * @param {?} item
+             * @return {?}
+             */
+            item => item.value === value ||
+                !item.children && item.label && item.label === this.resolveNested(value, this._ngSelect.bindLabel));
+        }
+        return this._items.find((/**
+         * @param {?} item
+         * @return {?}
+         */
+        item => findBy(item)));
+    }
+    /**
+     * @param {?} item
+     * @return {?}
+     */
+    addItem(item) {
+        /** @type {?} */
+        const option = this.mapItem(item, this._items.length);
+        this._items.push(option);
+        this._filteredItems.push(option);
+        return option;
+    }
+    /**
+     * @param {?=} keepDisabled
+     * @return {?}
+     */
+    clearSelected(keepDisabled = false) {
+        this._selectionModel.clear(keepDisabled);
+        this._items.forEach((/**
+         * @param {?} item
+         * @return {?}
+         */
+        item => {
+            item.selected = keepDisabled && item.selected && item.disabled;
+            item.marked = false;
+        }));
+        if (this._ngSelect.hideSelected) {
+            this.resetFilteredItems();
+        }
+    }
+    /**
+     * @param {?} term
+     * @return {?}
+     */
+    findByLabel(term) {
+        term = stripSpecialChars(term).toLocaleLowerCase();
+        return this.filteredItems.find((/**
+         * @param {?} item
+         * @return {?}
+         */
+        item => {
+            /** @type {?} */
+            const label = stripSpecialChars(item.label).toLocaleLowerCase();
+            return label.substr(0, term.length) === term;
+        }));
+    }
+    /**
+     * @param {?} term
+     * @return {?}
+     */
+    filter(term) {
+        if (!term) {
+            this.resetFilteredItems();
+            return;
+        }
+        this._filteredItems = [];
+        term = this._ngSelect.searchFn ? term : stripSpecialChars(term).toLocaleLowerCase();
+        /** @type {?} */
+        const match = this._ngSelect.searchFn || this._defaultSearchFn;
+        /** @type {?} */
+        const hideSelected = this._ngSelect.hideSelected;
+        for (const key of Array.from(this._groups.keys())) {
+            /** @type {?} */
+            const matchedItems = [];
+            for (const item of this._groups.get(key)) {
+                if (hideSelected && (item.parent && item.parent.selected || item.selected)) {
+                    continue;
+                }
+                /** @type {?} */
+                const searchItem = this._ngSelect.searchFn ? item.value : item;
+                if (match(term, searchItem)) {
+                    matchedItems.push(item);
+                }
+            }
+            if (matchedItems.length > 0) {
+                const [last] = matchedItems.slice(-1);
+                if (last.parent) {
+                    /** @type {?} */
+                    const head = this._items.find((/**
+                     * @param {?} x
+                     * @return {?}
+                     */
+                    x => x === last.parent));
+                    this._filteredItems.push(head);
+                }
+                this._filteredItems.push(...matchedItems);
+            }
+        }
+    }
+    /**
+     * @return {?}
+     */
+    resetFilteredItems() {
+        if (this._filteredItems.length === this._items.length) {
+            return;
+        }
+        if (this._ngSelect.hideSelected && this.selectedItems.length > 0) {
+            this._filteredItems = this._items.filter((/**
+             * @param {?} x
+             * @return {?}
+             */
+            x => !x.selected));
+        }
+        else {
+            this._filteredItems = this._items;
+        }
+    }
+    /**
+     * @return {?}
+     */
+    unmarkItem() {
+        this._markedIndex = -1;
+    }
+    /**
+     * @return {?}
+     */
+    markNextItem() {
+        this._stepToItem(+1);
+    }
+    /**
+     * @return {?}
+     */
+    markPreviousItem() {
+        this._stepToItem(-1);
+    }
+    /**
+     * @param {?} item
+     * @return {?}
+     */
+    markItem(item) {
+        this._markedIndex = this._filteredItems.indexOf(item);
+    }
+    /**
+     * @param {?=} markDefault
+     * @return {?}
+     */
+    markSelectedOrDefault(markDefault) {
+        if (this._filteredItems.length === 0) {
+            return;
+        }
+        /** @type {?} */
+        const lastMarkedIndex = this._getLastMarkedIndex();
+        if (lastMarkedIndex > -1) {
+            this._markedIndex = lastMarkedIndex;
+        }
+        else {
+            this._markedIndex = markDefault ? this.filteredItems.findIndex((/**
+             * @param {?} x
+             * @return {?}
+             */
+            x => !x.disabled)) : -1;
+        }
+    }
+    /**
+     * @param {?} option
+     * @param {?} key
+     * @return {?}
+     */
+    resolveNested(option, key) {
+        if (!isObject(option)) {
+            return option;
+        }
+        if (key.indexOf('.') === -1) {
+            return option[key];
+        }
+        else {
+            /** @type {?} */
+            let keys = key.split('.');
+            /** @type {?} */
+            let value = option;
+            for (let i = 0, len = keys.length; i < len; ++i) {
+                if (value == null) {
+                    return null;
+                }
+                value = value[keys[i]];
+            }
+            return value;
+        }
+    }
+    /**
+     * @param {?} item
+     * @param {?} index
+     * @return {?}
+     */
+    mapItem(item, index) {
+        /** @type {?} */
+        const label = isDefined(item.$ngOptionLabel) ? item.$ngOptionLabel : this.resolveNested(item, this._ngSelect.bindLabel);
+        /** @type {?} */
+        const value = isDefined(item.$ngOptionValue) ? item.$ngOptionValue : item;
+        return {
+            index: index,
+            label: isDefined(label) ? label.toString() : '',
+            value: value,
+            disabled: item.disabled,
+            htmlId: `${this._ngSelect.dropdownId}-${index}`,
+        };
+    }
+    /**
+     * @return {?}
+     */
+    mapSelectedItems() {
+        /** @type {?} */
+        const multiple = this._ngSelect.multiple;
+        for (const selected of this.selectedItems) {
+            /** @type {?} */
+            const value = this._ngSelect.bindValue ? this.resolveNested(selected.value, this._ngSelect.bindValue) : selected.value;
+            /** @type {?} */
+            const item = isDefined(value) ? this.findItem(value) : null;
+            this._selectionModel.unselect(selected, multiple);
+            this._selectionModel.select(item || selected, multiple, this._ngSelect.selectableGroupAsModel);
+        }
+        if (this._ngSelect.hideSelected) {
+            this._filteredItems = this.filteredItems.filter((/**
+             * @param {?} x
+             * @return {?}
+             */
+            x => this.selectedItems.indexOf(x) === -1));
+        }
+    }
+    /**
+     * @private
+     * @param {?} item
+     * @return {?}
+     */
+    _showSelected(item) {
+        this._filteredItems.push(item);
+        if (item.parent) {
+            /** @type {?} */
+            const parent = item.parent;
+            /** @type {?} */
+            const parentExists = this._filteredItems.find((/**
+             * @param {?} x
+             * @return {?}
+             */
+            x => x === parent));
+            if (!parentExists) {
+                this._filteredItems.push(parent);
+            }
+        }
+        else if (item.children) {
+            for (const child of item.children) {
+                child.selected = false;
+                this._filteredItems.push(child);
+            }
+        }
+        this._filteredItems = [...this._filteredItems.sort((/**
+             * @param {?} a
+             * @param {?} b
+             * @return {?}
+             */
+            (a, b) => (a.index - b.index)))];
+    }
+    /**
+     * @private
+     * @param {?} item
+     * @return {?}
+     */
+    _hideSelected(item) {
+        this._filteredItems = this._filteredItems.filter((/**
+         * @param {?} x
+         * @return {?}
+         */
+        x => x !== item));
+        if (item.parent) {
+            /** @type {?} */
+            const children = item.parent.children;
+            if (children.every((/**
+             * @param {?} x
+             * @return {?}
+             */
+            x => x.selected))) {
+                this._filteredItems = this._filteredItems.filter((/**
+                 * @param {?} x
+                 * @return {?}
+                 */
+                x => x !== item.parent));
+            }
+        }
+        else if (item.children) {
+            this._filteredItems = this.filteredItems.filter((/**
+             * @param {?} x
+             * @return {?}
+             */
+            x => x.parent !== item));
+        }
+    }
+    /**
+     * @private
+     * @param {?} search
+     * @param {?} opt
+     * @return {?}
+     */
+    _defaultSearchFn(search, opt) {
+        /** @type {?} */
+        const label = stripSpecialChars(opt.label).toLocaleLowerCase();
+        return label.indexOf(search) > -1;
+    }
+    /**
+     * @private
+     * @param {?} steps
+     * @return {?}
+     */
+    _getNextItemIndex(steps) {
+        if (steps > 0) {
+            return (this._markedIndex === this._filteredItems.length - 1) ? 0 : (this._markedIndex + 1);
+        }
+        return (this._markedIndex <= 0) ? (this._filteredItems.length - 1) : (this._markedIndex - 1);
+    }
+    /**
+     * @private
+     * @param {?} steps
+     * @return {?}
+     */
+    _stepToItem(steps) {
+        if (this._filteredItems.length === 0 || this._filteredItems.every((/**
+         * @param {?} x
+         * @return {?}
+         */
+        x => x.disabled))) {
+            return;
+        }
+        this._markedIndex = this._getNextItemIndex(steps);
+        if (this.markedItem.disabled) {
+            this._stepToItem(steps);
+        }
+    }
+    /**
+     * @private
+     * @return {?}
+     */
+    _getLastMarkedIndex() {
+        if (this._ngSelect.hideSelected) {
+            return -1;
+        }
+        if (this._markedIndex > -1 && this.markedItem === undefined) {
+            return -1;
+        }
+        /** @type {?} */
+        const selectedIndex = this._filteredItems.indexOf(this.lastSelectedItem);
+        if (this.lastSelectedItem && selectedIndex < 0) {
+            return -1;
+        }
+        return Math.max(this.markedIndex, selectedIndex);
+    }
+    /**
+     * @private
+     * @param {?} items
+     * @param {?} prop
+     * @return {?}
+     */
+    _groupBy(items, prop) {
+        /** @type {?} */
+        const groups = new Map();
+        if (items.length === 0) {
+            return groups;
+        }
+        // Check if items are already grouped by given key.
+        if (Array.isArray(items[0].value[(/** @type {?} */ (prop))])) {
+            for (const item of items) {
+                /** @type {?} */
+                const children = (item.value[(/** @type {?} */ (prop))] || []).map((/**
+                 * @param {?} x
+                 * @param {?} index
+                 * @return {?}
+                 */
+                (x, index) => this.mapItem(x, index)));
+                groups.set(item, children);
+            }
+            return groups;
+        }
+        /** @type {?} */
+        const isFnKey = isFunction(this._ngSelect.groupBy);
+        /** @type {?} */
+        const keyFn = (/**
+         * @param {?} item
+         * @return {?}
+         */
+        (item) => {
+            /** @type {?} */
+            let key = isFnKey ? ((/** @type {?} */ (prop)))(item.value) : item.value[(/** @type {?} */ (prop))];
+            return isDefined(key) ? key : undefined;
+        });
+        // Group items by key.
+        for (const item of items) {
+            /** @type {?} */
+            let key = keyFn(item);
+            /** @type {?} */
+            const group = groups.get(key);
+            if (group) {
+                group.push(item);
+            }
+            else {
+                groups.set(key, [item]);
+            }
+        }
+        return groups;
+    }
+    /**
+     * @private
+     * @param {?} groups
+     * @return {?}
+     */
+    _flatten(groups) {
+        /** @type {?} */
+        const isGroupByFn = isFunction(this._ngSelect.groupBy);
+        /** @type {?} */
+        const items = [];
+        for (const key of Array.from(groups.keys())) {
+            /** @type {?} */
+            let i = items.length;
+            if (key === undefined) {
+                /** @type {?} */
+                const withoutGroup = groups.get(undefined) || [];
+                items.push(...withoutGroup.map((/**
+                 * @param {?} x
+                 * @return {?}
+                 */
+                x => (Object.assign({}, x, { index: i++ })))));
+                continue;
+            }
+            /** @type {?} */
+            const isObjectKey = isObject(key);
+            /** @type {?} */
+            const parent = {
+                label: isObjectKey ? '' : String(key),
+                children: undefined,
+                parent: null,
+                index: i++,
+                disabled: !this._ngSelect.selectableGroup,
+                htmlId: newId(),
+            };
+            /** @type {?} */
+            const groupKey = isGroupByFn ? this._ngSelect.bindLabel : (/** @type {?} */ (this._ngSelect.groupBy));
+            /** @type {?} */
+            const groupValue = this._ngSelect.groupValue || ((/**
+             * @return {?}
+             */
+            () => {
+                if (isObjectKey) {
+                    return ((/** @type {?} */ (key))).value;
+                }
+                return { [groupKey]: key };
+            }));
+            /** @type {?} */
+            const children = groups.get(key).map((/**
+             * @param {?} x
+             * @return {?}
+             */
+            x => {
+                x.parent = parent;
+                x.children = undefined;
+                x.index = i++;
+                return x;
+            }));
+            parent.children = children;
+            parent.value = groupValue(key, children.map((/**
+             * @param {?} x
+             * @return {?}
+             */
+            x => x.value)));
+            items.push(parent);
+            items.push(...children);
+        }
+        return items;
+    }
+}
+if (false) {}
+
+/**
+ * @fileoverview added by tsickle
+ * @suppress {checkTypes,extraRequire,missingOverride,missingReturn,unusedPrivateMembers,uselessCode} checked by tsc
+ */
+/**
+ * @record
+ */
+function NgOption() { }
+if (false) {}
+/** @enum {number} */
+const KeyCode = {
+    Tab: 9,
+    Enter: 13,
+    Esc: 27,
+    Space: 32,
+    ArrowUp: 38,
+    ArrowDown: 40,
+    Backspace: 8,
+};
+KeyCode[KeyCode.Tab] = 'Tab';
+KeyCode[KeyCode.Enter] = 'Enter';
+KeyCode[KeyCode.Esc] = 'Esc';
+KeyCode[KeyCode.Space] = 'Space';
+KeyCode[KeyCode.ArrowUp] = 'ArrowUp';
+KeyCode[KeyCode.ArrowDown] = 'ArrowDown';
+KeyCode[KeyCode.Backspace] = 'Backspace';
+
+/**
+ * @fileoverview added by tsickle
+ * @suppress {checkTypes,extraRequire,missingOverride,missingReturn,unusedPrivateMembers,uselessCode} checked by tsc
+ */
+/**
+ * @record
+ */
+function ItemsRangeResult() { }
+if (false) {}
+/**
+ * @record
+ */
+function PanelDimensions() { }
+if (false) {}
+class NgDropdownPanelService {
+    constructor() {
+        this._dimensions = {
+            itemHeight: 0,
+            panelHeight: 0,
+            itemsPerViewport: 0
+        };
+    }
+    /**
+     * @return {?}
+     */
+    get dimensions() {
+        return this._dimensions;
+    }
+    /**
+     * @param {?} scrollPos
+     * @param {?} itemsLength
+     * @param {?} buffer
+     * @return {?}
+     */
+    calculateItems(scrollPos, itemsLength, buffer) {
+        /** @type {?} */
+        const d = this._dimensions;
+        /** @type {?} */
+        const scrollHeight = d.itemHeight * itemsLength;
+        /** @type {?} */
+        const scrollTop = Math.max(0, scrollPos);
+        /** @type {?} */
+        const indexByScrollTop = scrollTop / scrollHeight * itemsLength;
+        /** @type {?} */
+        let end = Math.min(itemsLength, Math.ceil(indexByScrollTop) + (d.itemsPerViewport + 1));
+        /** @type {?} */
+        const maxStartEnd = end;
+        /** @type {?} */
+        const maxStart = Math.max(0, maxStartEnd - d.itemsPerViewport);
+        /** @type {?} */
+        let start = Math.min(maxStart, Math.floor(indexByScrollTop));
+        /** @type {?} */
+        let topPadding = d.itemHeight * Math.ceil(start) - (d.itemHeight * Math.min(start, buffer));
+        topPadding = !isNaN(topPadding) ? topPadding : 0;
+        start = !isNaN(start) ? start : -1;
+        end = !isNaN(end) ? end : -1;
+        start -= buffer;
+        start = Math.max(0, start);
+        end += buffer;
+        end = Math.min(itemsLength, end);
+        return {
+            topPadding,
+            scrollHeight,
+            start,
+            end
+        };
+    }
+    /**
+     * @param {?} itemHeight
+     * @param {?} panelHeight
+     * @return {?}
+     */
+    setDimensions(itemHeight, panelHeight) {
+        /** @type {?} */
+        const itemsPerViewport = Math.max(1, Math.floor(panelHeight / itemHeight));
+        this._dimensions = {
+            itemHeight,
+            panelHeight,
+            itemsPerViewport
+        };
+    }
+    /**
+     * @param {?} itemTop
+     * @param {?} itemHeight
+     * @param {?} lastScroll
+     * @return {?}
+     */
+    getScrollTo(itemTop, itemHeight, lastScroll) {
+        const { panelHeight } = this.dimensions;
+        /** @type {?} */
+        const itemBottom = itemTop + itemHeight;
+        /** @type {?} */
+        const top = lastScroll;
+        /** @type {?} */
+        const bottom = top + panelHeight;
+        if (panelHeight >= itemBottom && lastScroll === itemTop) {
+            return null;
+        }
+        if (itemBottom > bottom) {
+            return top + itemBottom - bottom;
+        }
+        else if (itemTop <= top) {
+            return itemTop;
+        }
+        return null;
+    }
+}
+if (false) {}
+
+/**
+ * @fileoverview added by tsickle
+ * @suppress {checkTypes,extraRequire,missingOverride,missingReturn,unusedPrivateMembers,uselessCode} checked by tsc
+ */
+/** @type {?} */
+const TOP_CSS_CLASS = 'ng-select-top';
+/** @type {?} */
+const BOTTOM_CSS_CLASS = 'ng-select-bottom';
+/** @type {?} */
+const SCROLL_SCHEDULER = typeof requestAnimationFrame !== 'undefined' ? rxjs__WEBPACK_IMPORTED_MODULE_3__["animationFrameScheduler"] : rxjs__WEBPACK_IMPORTED_MODULE_3__["asapScheduler"];
+class NgDropdownPanelComponent {
+    /**
+     * @param {?} _renderer
+     * @param {?} _zone
+     * @param {?} _panelService
+     * @param {?} _elementRef
+     * @param {?} _document
+     */
+    constructor(_renderer, _zone, _panelService, _elementRef, _document) {
+        this._renderer = _renderer;
+        this._zone = _zone;
+        this._panelService = _panelService;
+        this._document = _document;
+        this.items = [];
+        this.position = 'auto';
+        this.virtualScroll = false;
+        this.filterValue = null;
+        this.update = new _angular_core__WEBPACK_IMPORTED_MODULE_0__["EventEmitter"]();
+        this.scroll = new _angular_core__WEBPACK_IMPORTED_MODULE_0__["EventEmitter"]();
+        this.scrollToEnd = new _angular_core__WEBPACK_IMPORTED_MODULE_0__["EventEmitter"]();
+        this.outsideClick = new _angular_core__WEBPACK_IMPORTED_MODULE_0__["EventEmitter"]();
+        this._destroy$ = new rxjs__WEBPACK_IMPORTED_MODULE_3__["Subject"]();
+        this._scrollToEndFired = false;
+        this._updateScrollHeight = false;
+        this._lastScrollPosition = 0;
+        this._dropdown = _elementRef.nativeElement;
+    }
+    /**
+     * @return {?}
+     */
+    get currentPosition() {
+        return this._currentPosition;
+    }
+    /**
+     * @private
+     * @return {?}
+     */
+    get itemsLength() {
+        return this._itemsLength;
+    }
+    /**
+     * @private
+     * @param {?} value
+     * @return {?}
+     */
+    set itemsLength(value) {
+        if (value !== this._itemsLength) {
+            this._itemsLength = value;
+            this._onItemsLengthChanged();
+        }
+    }
+    /**
+     * @private
+     * @return {?}
+     */
+    get _startOffset() {
+        if (this.markedItem) {
+            const { itemHeight, panelHeight } = this._panelService.dimensions;
+            /** @type {?} */
+            const offset = this.markedItem.index * itemHeight;
+            return panelHeight > offset ? 0 : offset;
+        }
+        return 0;
+    }
+    /**
+     * @param {?} $event
+     * @return {?}
+     */
+    handleMousedown($event) {
+        /** @type {?} */
+        const target = (/** @type {?} */ ($event.target));
+        if (target.tagName === 'INPUT') {
+            return;
+        }
+        $event.preventDefault();
+    }
+    /**
+     * @return {?}
+     */
+    ngOnInit() {
+        this._select = this._dropdown.parentElement;
+        this._virtualPadding = this.paddingElementRef.nativeElement;
+        this._scrollablePanel = this.scrollElementRef.nativeElement;
+        this._contentPanel = this.contentElementRef.nativeElement;
+        this._handleScroll();
+        this._handleOutsideClick();
+        this._appendDropdown();
+    }
+    /**
+     * @param {?} changes
+     * @return {?}
+     */
+    ngOnChanges(changes) {
+        if (changes.items) {
+            /** @type {?} */
+            const change = changes.items;
+            this._onItemsChange(change.currentValue, change.firstChange);
+        }
+    }
+    /**
+     * @return {?}
+     */
+    ngOnDestroy() {
+        this._destroy$.next();
+        this._destroy$.complete();
+        this._destroy$.unsubscribe();
+        if (this.appendTo) {
+            this._renderer.removeChild(this._dropdown.parentNode, this._dropdown);
+        }
+    }
+    /**
+     * @param {?} option
+     * @param {?=} startFromOption
+     * @return {?}
+     */
+    scrollTo(option, startFromOption = false) {
+        if (!option) {
+            return;
+        }
+        /** @type {?} */
+        const index = this.items.indexOf(option);
+        if (index < 0 || index >= this.itemsLength) {
+            return;
+        }
+        /** @type {?} */
+        let scrollTo;
+        if (this.virtualScroll) {
+            /** @type {?} */
+            const itemHeight = this._panelService.dimensions.itemHeight;
+            scrollTo = this._panelService.getScrollTo(index * itemHeight, itemHeight, this._lastScrollPosition);
+        }
+        else {
+            /** @type {?} */
+            const item = this._dropdown.querySelector(`#${option.htmlId}`);
+            /** @type {?} */
+            const lastScroll = startFromOption ? item.offsetTop : this._lastScrollPosition;
+            scrollTo = this._panelService.getScrollTo(item.offsetTop, item.clientHeight, lastScroll);
+        }
+        if (isDefined(scrollTo)) {
+            this._scrollablePanel.scrollTop = scrollTo;
+        }
+    }
+    /**
+     * @return {?}
+     */
+    scrollToTag() {
+        /** @type {?} */
+        const panel = this._scrollablePanel;
+        panel.scrollTop = panel.scrollHeight - panel.clientHeight;
+    }
+    /**
+     * @return {?}
+     */
+    adjustPosition() {
+        /** @type {?} */
+        const parent = this._parent.getBoundingClientRect();
+        /** @type {?} */
+        const select = this._select.getBoundingClientRect();
+        this._setOffset(parent, select);
+    }
+    /**
+     * @private
+     * @return {?}
+     */
+    _handleDropdownPosition() {
+        this._currentPosition = this._calculateCurrentPosition(this._dropdown);
+        if (this._currentPosition === 'top') {
+            this._renderer.addClass(this._dropdown, TOP_CSS_CLASS);
+            this._renderer.removeClass(this._dropdown, BOTTOM_CSS_CLASS);
+            this._renderer.addClass(this._select, TOP_CSS_CLASS);
+            this._renderer.removeClass(this._select, BOTTOM_CSS_CLASS);
+        }
+        else {
+            this._renderer.addClass(this._dropdown, BOTTOM_CSS_CLASS);
+            this._renderer.removeClass(this._dropdown, TOP_CSS_CLASS);
+            this._renderer.addClass(this._select, BOTTOM_CSS_CLASS);
+            this._renderer.removeClass(this._select, TOP_CSS_CLASS);
+        }
+        if (this.appendTo) {
+            this._updatePosition();
+        }
+        this._dropdown.style.opacity = '1';
+    }
+    /**
+     * @private
+     * @return {?}
+     */
+    _handleScroll() {
+        this._zone.runOutsideAngular((/**
+         * @return {?}
+         */
+        () => {
+            Object(rxjs__WEBPACK_IMPORTED_MODULE_3__["fromEvent"])(this.scrollElementRef.nativeElement, 'scroll')
+                .pipe(Object(rxjs_operators__WEBPACK_IMPORTED_MODULE_2__["takeUntil"])(this._destroy$), Object(rxjs_operators__WEBPACK_IMPORTED_MODULE_2__["auditTime"])(0, SCROLL_SCHEDULER))
+                .subscribe((/**
+             * @param {?} e
+             * @return {?}
+             */
+            (e) => this._onContentScrolled(e.target.scrollTop)));
+        }));
+    }
+    /**
+     * @private
+     * @return {?}
+     */
+    _handleOutsideClick() {
+        if (!this._document) {
+            return;
+        }
+        this._zone.runOutsideAngular((/**
+         * @return {?}
+         */
+        () => {
+            Object(rxjs__WEBPACK_IMPORTED_MODULE_3__["merge"])(Object(rxjs__WEBPACK_IMPORTED_MODULE_3__["fromEvent"])(this._document, 'touchstart', { capture: true }), Object(rxjs__WEBPACK_IMPORTED_MODULE_3__["fromEvent"])(this._document, 'mousedown', { capture: true })).pipe(Object(rxjs_operators__WEBPACK_IMPORTED_MODULE_2__["takeUntil"])(this._destroy$))
+                .subscribe((/**
+             * @param {?} $event
+             * @return {?}
+             */
+            $event => this._checkToClose($event)));
+        }));
+    }
+    /**
+     * @private
+     * @param {?} $event
+     * @return {?}
+     */
+    _checkToClose($event) {
+        if (this._select.contains($event.target) || this._dropdown.contains($event.target)) {
+            return;
+        }
+        /** @type {?} */
+        const path = $event.path || ($event.composedPath && $event.composedPath());
+        if ($event.target && $event.target.shadowRoot && path && path[0] && this._select.contains(path[0])) {
+            return;
+        }
+        this._zone.run((/**
+         * @return {?}
+         */
+        () => this.outsideClick.emit()));
+    }
+    /**
+     * @private
+     * @param {?} items
+     * @param {?} firstChange
+     * @return {?}
+     */
+    _onItemsChange(items, firstChange) {
+        this.items = items || [];
+        this._scrollToEndFired = false;
+        this.itemsLength = items.length;
+        if (this.virtualScroll) {
+            this._updateItemsRange(firstChange);
+        }
+        else {
+            this._updateItems(firstChange);
+        }
+    }
+    /**
+     * @private
+     * @param {?} firstChange
+     * @return {?}
+     */
+    _updateItems(firstChange) {
+        this.update.emit(this.items);
+        if (firstChange === false) {
+            return;
+        }
+        this._zone.runOutsideAngular((/**
+         * @return {?}
+         */
+        () => {
+            Promise.resolve().then((/**
+             * @return {?}
+             */
+            () => {
+                /** @type {?} */
+                const panelHeight = this._scrollablePanel.clientHeight;
+                this._panelService.setDimensions(0, panelHeight);
+                this._handleDropdownPosition();
+                this.scrollTo(this.markedItem, firstChange);
+            }));
+        }));
+    }
+    /**
+     * @private
+     * @param {?} firstChange
+     * @return {?}
+     */
+    _updateItemsRange(firstChange) {
+        this._zone.runOutsideAngular((/**
+         * @return {?}
+         */
+        () => {
+            this._measureDimensions().then((/**
+             * @return {?}
+             */
+            () => {
+                if (firstChange) {
+                    this._renderItemsRange(this._startOffset);
+                    this._handleDropdownPosition();
+                }
+                else {
+                    this._renderItemsRange();
+                }
+            }));
+        }));
+    }
+    /**
+     * @private
+     * @param {?} scrollTop
+     * @return {?}
+     */
+    _onContentScrolled(scrollTop) {
+        if (this.virtualScroll) {
+            this._renderItemsRange(scrollTop);
+        }
+        this._lastScrollPosition = scrollTop;
+        this._fireScrollToEnd(scrollTop);
+    }
+    /**
+     * @private
+     * @param {?} height
+     * @return {?}
+     */
+    _updateVirtualHeight(height) {
+        if (this._updateScrollHeight) {
+            this._virtualPadding.style.height = `${height}px`;
+            this._updateScrollHeight = false;
+        }
+    }
+    /**
+     * @private
+     * @return {?}
+     */
+    _onItemsLengthChanged() {
+        this._updateScrollHeight = true;
+    }
+    /**
+     * @private
+     * @param {?=} scrollTop
+     * @return {?}
+     */
+    _renderItemsRange(scrollTop = null) {
+        if (scrollTop && this._lastScrollPosition === scrollTop) {
+            return;
+        }
+        scrollTop = scrollTop || this._scrollablePanel.scrollTop;
+        /** @type {?} */
+        const range = this._panelService.calculateItems(scrollTop, this.itemsLength, this.bufferAmount);
+        this._updateVirtualHeight(range.scrollHeight);
+        this._contentPanel.style.transform = `translateY(${range.topPadding}px)`;
+        this._zone.run((/**
+         * @return {?}
+         */
+        () => {
+            this.update.emit(this.items.slice(range.start, range.end));
+            this.scroll.emit({ start: range.start, end: range.end });
+        }));
+        if (isDefined(scrollTop) && this._lastScrollPosition === 0) {
+            this._scrollablePanel.scrollTop = scrollTop;
+            this._lastScrollPosition = scrollTop;
+        }
+    }
+    /**
+     * @private
+     * @return {?}
+     */
+    _measureDimensions() {
+        if (this._panelService.dimensions.itemHeight > 0 || this.itemsLength === 0) {
+            return Promise.resolve(this._panelService.dimensions);
+        }
+        const [first] = this.items;
+        this.update.emit([first]);
+        return Promise.resolve().then((/**
+         * @return {?}
+         */
+        () => {
+            /** @type {?} */
+            const option = this._dropdown.querySelector(`#${first.htmlId}`);
+            /** @type {?} */
+            const optionHeight = option.clientHeight;
+            this._virtualPadding.style.height = `${optionHeight * this.itemsLength}px`;
+            /** @type {?} */
+            const panelHeight = this._scrollablePanel.clientHeight;
+            this._panelService.setDimensions(optionHeight, panelHeight);
+            return this._panelService.dimensions;
+        }));
+    }
+    /**
+     * @private
+     * @param {?} scrollTop
+     * @return {?}
+     */
+    _fireScrollToEnd(scrollTop) {
+        if (this._scrollToEndFired || scrollTop === 0) {
+            return;
+        }
+        /** @type {?} */
+        const padding = this.virtualScroll ?
+            this._virtualPadding :
+            this._contentPanel;
+        if (scrollTop + this._dropdown.clientHeight >= padding.clientHeight) {
+            this._zone.run((/**
+             * @return {?}
+             */
+            () => this.scrollToEnd.emit()));
+            this._scrollToEndFired = true;
+        }
+    }
+    /**
+     * @private
+     * @param {?} dropdownEl
+     * @return {?}
+     */
+    _calculateCurrentPosition(dropdownEl) {
+        if (this.position !== 'auto') {
+            return this.position;
+        }
+        /** @type {?} */
+        const selectRect = this._select.getBoundingClientRect();
+        /** @type {?} */
+        const scrollTop = document.documentElement.scrollTop || document.body.scrollTop;
+        /** @type {?} */
+        const offsetTop = selectRect.top + window.pageYOffset;
+        /** @type {?} */
+        const height = selectRect.height;
+        /** @type {?} */
+        const dropdownHeight = dropdownEl.getBoundingClientRect().height;
+        if (offsetTop + height + dropdownHeight > scrollTop + document.documentElement.clientHeight) {
+            return 'top';
+        }
+        else {
+            return 'bottom';
+        }
+    }
+    /**
+     * @private
+     * @return {?}
+     */
+    _appendDropdown() {
+        if (!this.appendTo) {
+            return;
+        }
+        this._parent = document.querySelector(this.appendTo);
+        if (!parent) {
+            throw new Error(`appendTo selector ${this.appendTo} did not found any parent element`);
+        }
+        this._parent.appendChild(this._dropdown);
+    }
+    /**
+     * @private
+     * @return {?}
+     */
+    _updatePosition() {
+        /** @type {?} */
+        const select = this._select.getBoundingClientRect();
+        /** @type {?} */
+        const parent = this._parent.getBoundingClientRect();
+        /** @type {?} */
+        const offsetLeft = select.left - parent.left;
+        this._setOffset(parent, select);
+        this._dropdown.style.left = offsetLeft + 'px';
+        this._dropdown.style.width = select.width + 'px';
+        this._dropdown.style.minWidth = select.width + 'px';
+    }
+    /**
+     * @private
+     * @param {?} parent
+     * @param {?} select
+     * @return {?}
+     */
+    _setOffset(parent, select) {
+        /** @type {?} */
+        const delta = select.height;
+        if (this._currentPosition === 'top') {
+            /** @type {?} */
+            const offsetBottom = parent.bottom - select.bottom;
+            this._dropdown.style.bottom = offsetBottom + delta + 'px';
+            this._dropdown.style.top = 'auto';
+        }
+        else if (this._currentPosition === 'bottom') {
+            /** @type {?} */
+            const offsetTop = select.top - parent.top;
+            this._dropdown.style.top = offsetTop + delta + 'px';
+            this._dropdown.style.bottom = 'auto';
+        }
+    }
+}
+NgDropdownPanelComponent.decorators = [
+    { type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Component"], args: [{
+                changeDetection: _angular_core__WEBPACK_IMPORTED_MODULE_0__["ChangeDetectionStrategy"].OnPush,
+                encapsulation: _angular_core__WEBPACK_IMPORTED_MODULE_0__["ViewEncapsulation"].None,
+                selector: 'ng-dropdown-panel',
+                template: `
+        <div *ngIf="headerTemplate" class="ng-dropdown-header">
+            <ng-container [ngTemplateOutlet]="headerTemplate" [ngTemplateOutletContext]="{ searchTerm: filterValue }"></ng-container>
+        </div>
+        <div #scroll class="ng-dropdown-panel-items scroll-host">
+            <div #padding [class.total-padding]="virtualScroll"></div>
+            <div #content [class.scrollable-content]="virtualScroll && items.length">
+                <ng-content></ng-content>
+            </div>
+        </div>
+        <div *ngIf="footerTemplate" class="ng-dropdown-footer">
+            <ng-container [ngTemplateOutlet]="footerTemplate" [ngTemplateOutletContext]="{ searchTerm: filterValue }"></ng-container>
+        </div>
+    `
+            }] }
+];
+/** @nocollapse */
+NgDropdownPanelComponent.ctorParameters = () => [
+    { type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Renderer2"] },
+    { type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["NgZone"] },
+    { type: NgDropdownPanelService },
+    { type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["ElementRef"] },
+    { type: undefined, decorators: [{ type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Optional"] }, { type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Inject"], args: [_angular_common__WEBPACK_IMPORTED_MODULE_4__["DOCUMENT"],] }] }
+];
+NgDropdownPanelComponent.propDecorators = {
+    items: [{ type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Input"] }],
+    markedItem: [{ type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Input"] }],
+    position: [{ type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Input"] }],
+    appendTo: [{ type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Input"] }],
+    bufferAmount: [{ type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Input"] }],
+    virtualScroll: [{ type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Input"] }],
+    headerTemplate: [{ type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Input"] }],
+    footerTemplate: [{ type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Input"] }],
+    filterValue: [{ type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Input"] }],
+    update: [{ type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Output"] }],
+    scroll: [{ type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Output"] }],
+    scrollToEnd: [{ type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Output"] }],
+    outsideClick: [{ type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Output"] }],
+    contentElementRef: [{ type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["ViewChild"], args: ['content', { read: _angular_core__WEBPACK_IMPORTED_MODULE_0__["ElementRef"], static: true },] }],
+    scrollElementRef: [{ type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["ViewChild"], args: ['scroll', { read: _angular_core__WEBPACK_IMPORTED_MODULE_0__["ElementRef"], static: true },] }],
+    paddingElementRef: [{ type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["ViewChild"], args: ['padding', { read: _angular_core__WEBPACK_IMPORTED_MODULE_0__["ElementRef"], static: true },] }],
+    handleMousedown: [{ type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["HostListener"], args: ['mousedown', ['$event'],] }]
+};
+if (false) {}
+
+/**
+ * @fileoverview added by tsickle
+ * @suppress {checkTypes,extraRequire,missingOverride,missingReturn,unusedPrivateMembers,uselessCode} checked by tsc
+ */
+class NgOptionComponent {
+    /**
+     * @param {?} elementRef
+     */
+    constructor(elementRef) {
+        this.elementRef = elementRef;
+        this.stateChange$ = new rxjs__WEBPACK_IMPORTED_MODULE_3__["Subject"]();
+        this._disabled = false;
+    }
+    /**
+     * @return {?}
+     */
+    get disabled() { return this._disabled; }
+    /**
+     * @param {?} value
+     * @return {?}
+     */
+    set disabled(value) { this._disabled = this._isDisabled(value); }
+    /**
+     * @return {?}
+     */
+    get label() {
+        return (this.elementRef.nativeElement.textContent || '').trim();
+    }
+    /**
+     * @param {?} changes
+     * @return {?}
+     */
+    ngOnChanges(changes) {
+        if (changes.disabled) {
+            this.stateChange$.next({
+                value: this.value,
+                disabled: this._disabled
+            });
+        }
+    }
+    /**
+     * @return {?}
+     */
+    ngAfterViewChecked() {
+        if (this.label !== this._previousLabel) {
+            this._previousLabel = this.label;
+            this.stateChange$.next({
+                value: this.value,
+                disabled: this._disabled,
+                label: this.elementRef.nativeElement.innerHTML
+            });
+        }
+    }
+    /**
+     * @return {?}
+     */
+    ngOnDestroy() {
+        this.stateChange$.complete();
+    }
+    /**
+     * @private
+     * @param {?} value
+     * @return {?}
+     */
+    _isDisabled(value) {
+        return value != null && `${value}` !== 'false';
+    }
+}
+NgOptionComponent.decorators = [
+    { type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Component"], args: [{
+                selector: 'ng-option',
+                changeDetection: _angular_core__WEBPACK_IMPORTED_MODULE_0__["ChangeDetectionStrategy"].OnPush,
+                template: `<ng-content></ng-content>`
+            }] }
+];
+/** @nocollapse */
+NgOptionComponent.ctorParameters = () => [
+    { type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["ElementRef"] }
+];
+NgOptionComponent.propDecorators = {
+    value: [{ type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Input"] }],
+    disabled: [{ type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Input"] }]
+};
+if (false) {}
+
+/**
+ * @fileoverview added by tsickle
+ * @suppress {checkTypes,extraRequire,missingOverride,missingReturn,unusedPrivateMembers,uselessCode} checked by tsc
+ */
+class NgSelectConfig {
+    constructor() {
+        this.notFoundText = 'No items found';
+        this.typeToSearchText = 'Type to search';
+        this.addTagText = 'Add item';
+        this.loadingText = 'Loading...';
+        this.clearAllText = 'Clear all';
+        this.disableVirtualScroll = true;
+        this.openOnEnter = true;
+        this.appearance = 'underline';
+    }
+}
+NgSelectConfig.decorators = [
+    { type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Injectable"], args: [{ providedIn: 'root' },] }
+];
+/** @nocollapse */ NgSelectConfig.ngInjectableDef = Object(_angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵdefineInjectable"])({ factory: function NgSelectConfig_Factory() { return new NgSelectConfig(); }, token: NgSelectConfig, providedIn: "root" });
+if (false) {}
+
+/**
+ * @fileoverview added by tsickle
+ * @suppress {checkTypes,extraRequire,missingOverride,missingReturn,unusedPrivateMembers,uselessCode} checked by tsc
+ */
+/** @type {?} */
+const SELECTION_MODEL_FACTORY = new _angular_core__WEBPACK_IMPORTED_MODULE_0__["InjectionToken"]('ng-select-selection-model');
+class NgSelectComponent {
+    /**
+     * @param {?} classes
+     * @param {?} autoFocus
+     * @param {?} config
+     * @param {?} newSelectionModel
+     * @param {?} _elementRef
+     * @param {?} _cd
+     * @param {?} _console
+     */
+    constructor(classes, autoFocus, config, newSelectionModel, _elementRef, _cd, _console) {
+        this.classes = classes;
+        this.autoFocus = autoFocus;
+        this._cd = _cd;
+        this._console = _console;
+        this.markFirst = true;
+        this.dropdownPosition = 'auto';
+        this.loading = false;
+        this.closeOnSelect = true;
+        this.hideSelected = false;
+        this.selectOnTab = false;
+        this.bufferAmount = 4;
+        this.selectableGroup = false;
+        this.selectableGroupAsModel = true;
+        this.searchFn = null;
+        this.trackByFn = null;
+        this.clearOnBackspace = true;
+        this.labelForId = null;
+        this.inputAttrs = {};
+        this.readonly = false;
+        this.searchWhileComposing = true;
+        this.minTermLength = 0;
+        this.keyDownFn = (/**
+         * @param {?} _
+         * @return {?}
+         */
+        (_) => true);
+        this.multiple = false;
+        this.addTag = false;
+        this.searchable = true;
+        this.clearable = true;
+        this.isOpen = false;
+        // output events
+        this.blurEvent = new _angular_core__WEBPACK_IMPORTED_MODULE_0__["EventEmitter"]();
+        this.focusEvent = new _angular_core__WEBPACK_IMPORTED_MODULE_0__["EventEmitter"]();
+        this.changeEvent = new _angular_core__WEBPACK_IMPORTED_MODULE_0__["EventEmitter"]();
+        this.openEvent = new _angular_core__WEBPACK_IMPORTED_MODULE_0__["EventEmitter"]();
+        this.closeEvent = new _angular_core__WEBPACK_IMPORTED_MODULE_0__["EventEmitter"]();
+        this.searchEvent = new _angular_core__WEBPACK_IMPORTED_MODULE_0__["EventEmitter"]();
+        this.clearEvent = new _angular_core__WEBPACK_IMPORTED_MODULE_0__["EventEmitter"]();
+        this.addEvent = new _angular_core__WEBPACK_IMPORTED_MODULE_0__["EventEmitter"]();
+        this.removeEvent = new _angular_core__WEBPACK_IMPORTED_MODULE_0__["EventEmitter"]();
+        this.scroll = new _angular_core__WEBPACK_IMPORTED_MODULE_0__["EventEmitter"]();
+        this.scrollToEnd = new _angular_core__WEBPACK_IMPORTED_MODULE_0__["EventEmitter"]();
+        this.viewPortItems = [];
+        this.searchTerm = null;
+        this.dropdownId = newId();
+        this.escapeHTML = true;
+        this._items = [];
+        this._defaultLabel = 'label';
+        this._pressedKeys = [];
+        this._isComposing = false;
+        this._destroy$ = new rxjs__WEBPACK_IMPORTED_MODULE_3__["Subject"]();
+        this._keyPress$ = new rxjs__WEBPACK_IMPORTED_MODULE_3__["Subject"]();
+        this._onChange = (/**
+         * @param {?} _
+         * @return {?}
+         */
+        (_) => { });
+        this._onTouched = (/**
+         * @return {?}
+         */
+        () => { });
+        this.clearItem = (/**
+         * @param {?} item
+         * @return {?}
+         */
+        (item) => {
+            /** @type {?} */
+            const option = this.selectedItems.find((/**
+             * @param {?} x
+             * @return {?}
+             */
+            x => x.value === item));
+            this.unselect(option);
+        });
+        this.trackByOption = (/**
+         * @param {?} _
+         * @param {?} item
+         * @return {?}
+         */
+        (_, item) => {
+            if (this.trackByFn) {
+                return this.trackByFn(item.value);
+            }
+            return item;
+        });
+        this._mergeGlobalConfig(config);
+        this.itemsList = new ItemsList(this, newSelectionModel());
+        this.element = _elementRef.nativeElement;
+    }
+    /**
+     * @return {?}
+     */
+    get items() { return this._items; }
+    ;
+    /**
+     * @param {?} value
+     * @return {?}
+     */
+    set items(value) {
+        this._itemsAreUsed = true;
+        this._items = value;
+    }
+    ;
+    /**
+     * @return {?}
+     */
+    get compareWith() { return this._compareWith; }
+    /**
+     * @param {?} fn
+     * @return {?}
+     */
+    set compareWith(fn) {
+        if (!isFunction(fn)) {
+            throw Error('`compareWith` must be a function.');
+        }
+        this._compareWith = fn;
+    }
+    /**
+     * @return {?}
+     */
+    get clearSearchOnAdd() { return isDefined(this._clearSearchOnAdd) ? this._clearSearchOnAdd : this.closeOnSelect; }
+    ;
+    /**
+     * @param {?} value
+     * @return {?}
+     */
+    set clearSearchOnAdd(value) {
+        this._clearSearchOnAdd = value;
+    }
+    ;
+    /**
+     * @return {?}
+     */
+    get disabled() { return this.readonly || this._disabled; }
+    ;
+    /**
+     * @return {?}
+     */
+    get filtered() { return (!!this.searchTerm && this.searchable || this._isComposing); }
+    ;
+    /**
+     * @return {?}
+     */
+    get selectedItems() {
+        return this.itemsList.selectedItems;
+    }
+    /**
+     * @return {?}
+     */
+    get selectedValues() {
+        return this.selectedItems.map((/**
+         * @param {?} x
+         * @return {?}
+         */
+        x => x.value));
+    }
+    /**
+     * @return {?}
+     */
+    get hasValue() {
+        return this.selectedItems.length > 0;
+    }
+    /**
+     * @return {?}
+     */
+    get currentPanelPosition() {
+        if (this.dropdownPanel) {
+            return this.dropdownPanel.currentPosition;
+        }
+        return undefined;
+    }
+    /**
+     * @return {?}
+     */
+    ngOnInit() {
+        this._handleKeyPresses();
+        this._setInputAttributes();
+    }
+    /**
+     * @param {?} changes
+     * @return {?}
+     */
+    ngOnChanges(changes) {
+        if (changes.multiple) {
+            this.itemsList.clearSelected();
+        }
+        if (changes.items) {
+            this._setItems(changes.items.currentValue || []);
+        }
+        if (changes.isOpen) {
+            this._manualOpen = isDefined(changes.isOpen.currentValue);
+        }
+    }
+    /**
+     * @return {?}
+     */
+    ngAfterViewInit() {
+        if (!this._itemsAreUsed) {
+            this.escapeHTML = false;
+            this._setItemsFromNgOptions();
+        }
+        if (isDefined(this.autoFocus)) {
+            this.focus();
+        }
+    }
+    /**
+     * @return {?}
+     */
+    ngOnDestroy() {
+        this._destroy$.next();
+        this._destroy$.complete();
+    }
+    /**
+     * @param {?} $event
+     * @return {?}
+     */
+    handleKeyDown($event) {
+        /** @type {?} */
+        const keyCode = KeyCode[$event.which];
+        if (keyCode) {
+            if (this.keyDownFn($event) === false) {
+                return;
+            }
+            this.handleKeyCode($event);
+        }
+        else if ($event.key && $event.key.length === 1) {
+            this._keyPress$.next($event.key.toLocaleLowerCase());
+        }
+    }
+    /**
+     * @param {?} $event
+     * @return {?}
+     */
+    handleKeyCode($event) {
+        switch ($event.which) {
+            case KeyCode.ArrowDown:
+                this._handleArrowDown($event);
+                break;
+            case KeyCode.ArrowUp:
+                this._handleArrowUp($event);
+                break;
+            case KeyCode.Space:
+                this._handleSpace($event);
+                break;
+            case KeyCode.Enter:
+                this._handleEnter($event);
+                break;
+            case KeyCode.Tab:
+                this._handleTab($event);
+                break;
+            case KeyCode.Esc:
+                this.close();
+                $event.preventDefault();
+                break;
+            case KeyCode.Backspace:
+                this._handleBackspace();
+                break;
+        }
+    }
+    /**
+     * @param {?} $event
+     * @return {?}
+     */
+    handleMousedown($event) {
+        /** @type {?} */
+        const target = (/** @type {?} */ ($event.target));
+        if (target.tagName !== 'INPUT') {
+            $event.preventDefault();
+        }
+        if (target.classList.contains('ng-clear-wrapper')) {
+            this.handleClearClick();
+            return;
+        }
+        if (target.classList.contains('ng-arrow-wrapper')) {
+            this.handleArrowClick();
+            return;
+        }
+        if (target.classList.contains('ng-value-icon')) {
+            return;
+        }
+        if (!this.focused) {
+            this.focus();
+        }
+        if (this.searchable) {
+            this.open();
+        }
+        else {
+            this.toggle();
+        }
+    }
+    /**
+     * @return {?}
+     */
+    handleArrowClick() {
+        if (this.isOpen) {
+            this.close();
+        }
+        else {
+            this.open();
+        }
+    }
+    /**
+     * @return {?}
+     */
+    handleClearClick() {
+        if (this.hasValue) {
+            this.itemsList.clearSelected(true);
+            this._updateNgModel();
+        }
+        this._clearSearch();
+        this.focus();
+        this.clearEvent.emit();
+        this._onSelectionChanged();
+    }
+    /**
+     * @return {?}
+     */
+    clearModel() {
+        if (!this.clearable) {
+            return;
+        }
+        this.itemsList.clearSelected();
+        this._updateNgModel();
+    }
+    /**
+     * @param {?} value
+     * @return {?}
+     */
+    writeValue(value) {
+        this.itemsList.clearSelected();
+        this._handleWriteValue(value);
+        this._cd.markForCheck();
+    }
+    /**
+     * @param {?} fn
+     * @return {?}
+     */
+    registerOnChange(fn) {
+        this._onChange = fn;
+    }
+    /**
+     * @param {?} fn
+     * @return {?}
+     */
+    registerOnTouched(fn) {
+        this._onTouched = fn;
+    }
+    /**
+     * @param {?} state
+     * @return {?}
+     */
+    setDisabledState(state) {
+        this._disabled = state;
+        this._cd.markForCheck();
+    }
+    /**
+     * @return {?}
+     */
+    toggle() {
+        if (!this.isOpen) {
+            this.open();
+        }
+        else {
+            this.close();
+        }
+    }
+    /**
+     * @return {?}
+     */
+    open() {
+        if (this.disabled || this.isOpen || this.itemsList.maxItemsSelected || this._manualOpen) {
+            return;
+        }
+        if (!this._isTypeahead && !this.addTag && this.itemsList.noItemsToSelect) {
+            return;
+        }
+        this.isOpen = true;
+        this.itemsList.markSelectedOrDefault(this.markFirst);
+        this.openEvent.emit();
+        if (!this.searchTerm) {
+            this.focus();
+        }
+        this.detectChanges();
+    }
+    /**
+     * @return {?}
+     */
+    close() {
+        if (!this.isOpen || this._manualOpen) {
+            return;
+        }
+        this.isOpen = false;
+        this._clearSearch();
+        this.itemsList.unmarkItem();
+        this._onTouched();
+        this.closeEvent.emit();
+        this._cd.markForCheck();
+    }
+    /**
+     * @param {?} item
+     * @return {?}
+     */
+    toggleItem(item) {
+        if (!item || item.disabled || this.disabled) {
+            return;
+        }
+        if (this.multiple && item.selected) {
+            this.unselect(item);
+        }
+        else {
+            this.select(item);
+        }
+        this._onSelectionChanged();
+    }
+    /**
+     * @param {?} item
+     * @return {?}
+     */
+    select(item) {
+        if (!item.selected) {
+            this.itemsList.select(item);
+            if (this.clearSearchOnAdd) {
+                this._clearSearch();
+            }
+            this._updateNgModel();
+            if (this.multiple) {
+                this.addEvent.emit(item.value);
+            }
+        }
+        if (this.closeOnSelect || this.itemsList.noItemsToSelect) {
+            this.close();
+        }
+    }
+    /**
+     * @return {?}
+     */
+    focus() {
+        this.searchInput.nativeElement.focus();
+    }
+    /**
+     * @return {?}
+     */
+    blur() {
+        this.searchInput.nativeElement.blur();
+    }
+    /**
+     * @param {?} item
+     * @return {?}
+     */
+    unselect(item) {
+        if (!item) {
+            return;
+        }
+        this.itemsList.unselect(item);
+        this.focus();
+        this._updateNgModel();
+        this.removeEvent.emit(item);
+    }
+    /**
+     * @return {?}
+     */
+    selectTag() {
+        /** @type {?} */
+        let tag;
+        if (isFunction(this.addTag)) {
+            tag = ((/** @type {?} */ (this.addTag)))(this.searchTerm);
+        }
+        else {
+            tag = this._primitive ? this.searchTerm : { [this.bindLabel]: this.searchTerm };
+        }
+        /** @type {?} */
+        const handleTag = (/**
+         * @param {?} item
+         * @return {?}
+         */
+        (item) => this._isTypeahead || !this.isOpen ? this.itemsList.mapItem(item, null) : this.itemsList.addItem(item));
+        if (isPromise(tag)) {
+            tag.then((/**
+             * @param {?} item
+             * @return {?}
+             */
+            item => this.select(handleTag(item)))).catch((/**
+             * @return {?}
+             */
+            () => { }));
+        }
+        else if (tag) {
+            this.select(handleTag(tag));
+        }
+    }
+    /**
+     * @return {?}
+     */
+    showClear() {
+        return this.clearable && (this.hasValue || this.searchTerm) && !this.disabled;
+    }
+    /**
+     * @return {?}
+     */
+    get showAddTag() {
+        if (!this._validTerm) {
+            return false;
+        }
+        /** @type {?} */
+        const term = this.searchTerm.toLowerCase().trim();
+        return this.addTag &&
+            (!this.itemsList.filteredItems.some((/**
+             * @param {?} x
+             * @return {?}
+             */
+            x => x.label.toLowerCase() === term)) &&
+                (!this.hideSelected && this.isOpen || !this.selectedItems.some((/**
+                 * @param {?} x
+                 * @return {?}
+                 */
+                x => x.label.toLowerCase() === term)))) &&
+            !this.loading;
+    }
+    /**
+     * @return {?}
+     */
+    showNoItemsFound() {
+        /** @type {?} */
+        const empty = this.itemsList.filteredItems.length === 0;
+        return ((empty && !this._isTypeahead && !this.loading) ||
+            (empty && this._isTypeahead && this._validTerm && !this.loading)) &&
+            !this.showAddTag;
+    }
+    /**
+     * @return {?}
+     */
+    showTypeToSearch() {
+        /** @type {?} */
+        const empty = this.itemsList.filteredItems.length === 0;
+        return empty && this._isTypeahead && !this._validTerm && !this.loading;
+    }
+    /**
+     * @return {?}
+     */
+    onCompositionStart() {
+        this._isComposing = true;
+    }
+    /**
+     * @param {?} term
+     * @return {?}
+     */
+    onCompositionEnd(term) {
+        this._isComposing = false;
+        if (this.searchWhileComposing) {
+            return;
+        }
+        this.filter(term);
+    }
+    /**
+     * @param {?} term
+     * @return {?}
+     */
+    filter(term) {
+        if (this._isComposing && !this.searchWhileComposing) {
+            return;
+        }
+        this.searchTerm = term;
+        if (this._isTypeahead && (this._validTerm || this.minTermLength === 0)) {
+            this.typeahead.next(term);
+        }
+        if (!this._isTypeahead) {
+            this.itemsList.filter(this.searchTerm);
+            if (this.isOpen) {
+                this.itemsList.markSelectedOrDefault(this.markFirst);
+            }
+        }
+        this.searchEvent.emit({ term, items: this.itemsList.filteredItems.map((/**
+             * @param {?} x
+             * @return {?}
+             */
+            x => x.value)) });
+        this.open();
+    }
+    /**
+     * @param {?} $event
+     * @return {?}
+     */
+    onInputFocus($event) {
+        if (this.focused) {
+            return;
+        }
+        this.element.classList.add('ng-select-focused');
+        this.focusEvent.emit($event);
+        this.focused = true;
+    }
+    /**
+     * @param {?} $event
+     * @return {?}
+     */
+    onInputBlur($event) {
+        this.element.classList.remove('ng-select-focused');
+        this.blurEvent.emit($event);
+        if (!this.isOpen && !this.disabled) {
+            this._onTouched();
+        }
+        this.focused = false;
+    }
+    /**
+     * @param {?} item
+     * @return {?}
+     */
+    onItemHover(item) {
+        if (item.disabled) {
+            return;
+        }
+        this.itemsList.markItem(item);
+    }
+    /**
+     * @return {?}
+     */
+    detectChanges() {
+        if (!((/** @type {?} */ (this._cd))).destroyed) {
+            this._cd.detectChanges();
+        }
+    }
+    /**
+     * @private
+     * @param {?} items
+     * @return {?}
+     */
+    _setItems(items) {
+        /** @type {?} */
+        const firstItem = items[0];
+        this.bindLabel = this.bindLabel || this._defaultLabel;
+        this._primitive = isDefined(firstItem) ? !isObject(firstItem) : this._primitive || this.bindLabel === this._defaultLabel;
+        this.itemsList.setItems(items);
+        if (items.length > 0 && this.hasValue) {
+            this.itemsList.mapSelectedItems();
+        }
+        if (this.isOpen && isDefined(this.searchTerm) && !this._isTypeahead) {
+            this.itemsList.filter(this.searchTerm);
+        }
+        if (this._isTypeahead || this.isOpen) {
+            this.itemsList.markSelectedOrDefault(this.markFirst);
+        }
+    }
+    /**
+     * @private
+     * @return {?}
+     */
+    _setItemsFromNgOptions() {
+        /** @type {?} */
+        const mapNgOptions = (/**
+         * @param {?} options
+         * @return {?}
+         */
+        (options) => {
+            this.items = options.map((/**
+             * @param {?} option
+             * @return {?}
+             */
+            option => ({
+                $ngOptionValue: option.value,
+                $ngOptionLabel: option.elementRef.nativeElement.innerHTML,
+                disabled: option.disabled
+            })));
+            this.itemsList.setItems(this.items);
+            if (this.hasValue) {
+                this.itemsList.mapSelectedItems();
+            }
+            this.detectChanges();
+        });
+        /** @type {?} */
+        const handleOptionChange = (/**
+         * @return {?}
+         */
+        () => {
+            /** @type {?} */
+            const changedOrDestroyed = Object(rxjs__WEBPACK_IMPORTED_MODULE_3__["merge"])(this.ngOptions.changes, this._destroy$);
+            Object(rxjs__WEBPACK_IMPORTED_MODULE_3__["merge"])(...this.ngOptions.map((/**
+             * @param {?} option
+             * @return {?}
+             */
+            option => option.stateChange$)))
+                .pipe(Object(rxjs_operators__WEBPACK_IMPORTED_MODULE_2__["takeUntil"])(changedOrDestroyed))
+                .subscribe((/**
+             * @param {?} option
+             * @return {?}
+             */
+            option => {
+                /** @type {?} */
+                const item = this.itemsList.findItem(option.value);
+                item.disabled = option.disabled;
+                item.label = option.label || item.label;
+                this._cd.detectChanges();
+            }));
+        });
+        this.ngOptions.changes
+            .pipe(Object(rxjs_operators__WEBPACK_IMPORTED_MODULE_2__["startWith"])(this.ngOptions), Object(rxjs_operators__WEBPACK_IMPORTED_MODULE_2__["takeUntil"])(this._destroy$))
+            .subscribe((/**
+         * @param {?} options
+         * @return {?}
+         */
+        options => {
+            this.bindLabel = this._defaultLabel;
+            mapNgOptions(options);
+            handleOptionChange();
+        }));
+    }
+    /**
+     * @private
+     * @param {?} value
+     * @return {?}
+     */
+    _isValidWriteValue(value) {
+        if (!isDefined(value) || (this.multiple && value === '') || Array.isArray(value) && value.length === 0) {
+            return false;
+        }
+        /** @type {?} */
+        const validateBinding = (/**
+         * @param {?} item
+         * @return {?}
+         */
+        (item) => {
+            if (!isDefined(this.compareWith) && isObject(item) && this.bindValue) {
+                this._console.warn(`Binding object(${JSON.stringify(item)}) with bindValue is not allowed.`);
+                return false;
+            }
+            return true;
+        });
+        if (this.multiple) {
+            if (!Array.isArray(value)) {
+                this._console.warn('Multiple select ngModel should be array.');
+                return false;
+            }
+            return value.every((/**
+             * @param {?} item
+             * @return {?}
+             */
+            item => validateBinding(item)));
+        }
+        else {
+            return validateBinding(value);
+        }
+    }
+    /**
+     * @private
+     * @param {?} ngModel
+     * @return {?}
+     */
+    _handleWriteValue(ngModel) {
+        if (!this._isValidWriteValue(ngModel)) {
+            return;
+        }
+        /** @type {?} */
+        const select = (/**
+         * @param {?} val
+         * @return {?}
+         */
+        (val) => {
+            /** @type {?} */
+            let item = this.itemsList.findItem(val);
+            if (item) {
+                this.itemsList.select(item);
+            }
+            else {
+                /** @type {?} */
+                const isValObject = isObject(val);
+                /** @type {?} */
+                const isPrimitive = !isValObject && !this.bindValue;
+                if ((isValObject || isPrimitive)) {
+                    this.itemsList.select(this.itemsList.mapItem(val, null));
+                }
+                else if (this.bindValue) {
+                    item = {
+                        [this.bindLabel]: null,
+                        [this.bindValue]: val
+                    };
+                    this.itemsList.select(this.itemsList.mapItem(item, null));
+                }
+            }
+        });
+        if (this.multiple) {
+            ((/** @type {?} */ (ngModel))).forEach((/**
+             * @param {?} item
+             * @return {?}
+             */
+            item => select(item)));
+        }
+        else {
+            select(ngModel);
+        }
+    }
+    /**
+     * @private
+     * @return {?}
+     */
+    _handleKeyPresses() {
+        if (this.searchable) {
+            return;
+        }
+        this._keyPress$
+            .pipe(Object(rxjs_operators__WEBPACK_IMPORTED_MODULE_2__["takeUntil"])(this._destroy$), Object(rxjs_operators__WEBPACK_IMPORTED_MODULE_2__["tap"])((/**
+         * @param {?} letter
+         * @return {?}
+         */
+        letter => this._pressedKeys.push(letter))), Object(rxjs_operators__WEBPACK_IMPORTED_MODULE_2__["debounceTime"])(200), Object(rxjs_operators__WEBPACK_IMPORTED_MODULE_2__["filter"])((/**
+         * @return {?}
+         */
+        () => this._pressedKeys.length > 0)), Object(rxjs_operators__WEBPACK_IMPORTED_MODULE_2__["map"])((/**
+         * @return {?}
+         */
+        () => this._pressedKeys.join(''))))
+            .subscribe((/**
+         * @param {?} term
+         * @return {?}
+         */
+        term => {
+            /** @type {?} */
+            const item = this.itemsList.findByLabel(term);
+            if (item) {
+                if (this.isOpen) {
+                    this.itemsList.markItem(item);
+                    this._cd.markForCheck();
+                }
+                else {
+                    this.select(item);
+                }
+            }
+            this._pressedKeys = [];
+        }));
+    }
+    /**
+     * @private
+     * @return {?}
+     */
+    _setInputAttributes() {
+        /** @type {?} */
+        const input = this.searchInput.nativeElement;
+        /** @type {?} */
+        const attributes = Object.assign({ type: 'text', autocorrect: 'off', autocapitalize: 'off', autocomplete: this.labelForId ? 'off' : this.dropdownId }, this.inputAttrs);
+        for (const key of Object.keys(attributes)) {
+            input.setAttribute(key, attributes[key]);
+        }
+    }
+    /**
+     * @private
+     * @return {?}
+     */
+    _updateNgModel() {
+        /** @type {?} */
+        const model = [];
+        for (const item of this.selectedItems) {
+            if (this.bindValue) {
+                /** @type {?} */
+                let value = null;
+                if (item.children) {
+                    /** @type {?} */
+                    const groupKey = this.groupValue ? this.bindValue : (/** @type {?} */ (this.groupBy));
+                    value = item.value[groupKey || (/** @type {?} */ (this.groupBy))];
+                }
+                else {
+                    value = this.itemsList.resolveNested(item.value, this.bindValue);
+                }
+                model.push(value);
+            }
+            else {
+                model.push(item.value);
+            }
+        }
+        /** @type {?} */
+        const selected = this.selectedItems.map((/**
+         * @param {?} x
+         * @return {?}
+         */
+        x => x.value));
+        if (this.multiple) {
+            this._onChange(model);
+            this.changeEvent.emit(selected);
+        }
+        else {
+            this._onChange(isDefined(model[0]) ? model[0] : null);
+            this.changeEvent.emit(selected[0]);
+        }
+        this._cd.markForCheck();
+    }
+    /**
+     * @private
+     * @return {?}
+     */
+    _clearSearch() {
+        if (!this.searchTerm) {
+            return;
+        }
+        this._changeSearch(null);
+        this.itemsList.resetFilteredItems();
+    }
+    /**
+     * @private
+     * @param {?} searchTerm
+     * @return {?}
+     */
+    _changeSearch(searchTerm) {
+        this.searchTerm = searchTerm;
+        if (this._isTypeahead) {
+            this.typeahead.next(searchTerm);
+        }
+    }
+    /**
+     * @private
+     * @return {?}
+     */
+    _scrollToMarked() {
+        if (!this.isOpen || !this.dropdownPanel) {
+            return;
+        }
+        this.dropdownPanel.scrollTo(this.itemsList.markedItem);
+    }
+    /**
+     * @private
+     * @return {?}
+     */
+    _scrollToTag() {
+        if (!this.isOpen || !this.dropdownPanel) {
+            return;
+        }
+        this.dropdownPanel.scrollToTag();
+    }
+    /**
+     * @private
+     * @return {?}
+     */
+    _onSelectionChanged() {
+        if (this.isOpen && this.multiple && this.appendTo) {
+            // Make sure items are rendered.
+            this._cd.detectChanges();
+            this.dropdownPanel.adjustPosition();
+        }
+    }
+    /**
+     * @private
+     * @param {?} $event
+     * @return {?}
+     */
+    _handleTab($event) {
+        if (this.isOpen === false && !this.addTag) {
+            return;
+        }
+        if (this.selectOnTab) {
+            if (this.itemsList.markedItem) {
+                this.toggleItem(this.itemsList.markedItem);
+                $event.preventDefault();
+            }
+            else if (this.showAddTag) {
+                this.selectTag();
+                $event.preventDefault();
+            }
+            else {
+                this.close();
+            }
+        }
+        else {
+            this.close();
+        }
+    }
+    /**
+     * @private
+     * @param {?} $event
+     * @return {?}
+     */
+    _handleEnter($event) {
+        if (this.isOpen || this._manualOpen) {
+            if (this.itemsList.markedItem) {
+                this.toggleItem(this.itemsList.markedItem);
+            }
+            else if (this.showAddTag) {
+                this.selectTag();
+            }
+        }
+        else if (this.openOnEnter) {
+            this.open();
+        }
+        else {
+            return;
+        }
+        $event.preventDefault();
+    }
+    /**
+     * @private
+     * @param {?} $event
+     * @return {?}
+     */
+    _handleSpace($event) {
+        if (this.isOpen || this._manualOpen) {
+            return;
+        }
+        this.open();
+        $event.preventDefault();
+    }
+    /**
+     * @private
+     * @param {?} $event
+     * @return {?}
+     */
+    _handleArrowDown($event) {
+        if (this._nextItemIsTag(+1)) {
+            this.itemsList.unmarkItem();
+            this._scrollToTag();
+        }
+        else {
+            this.itemsList.markNextItem();
+            this._scrollToMarked();
+        }
+        this.open();
+        $event.preventDefault();
+    }
+    /**
+     * @private
+     * @param {?} $event
+     * @return {?}
+     */
+    _handleArrowUp($event) {
+        if (!this.isOpen) {
+            return;
+        }
+        if (this._nextItemIsTag(-1)) {
+            this.itemsList.unmarkItem();
+            this._scrollToTag();
+        }
+        else {
+            this.itemsList.markPreviousItem();
+            this._scrollToMarked();
+        }
+        $event.preventDefault();
+    }
+    /**
+     * @private
+     * @param {?} nextStep
+     * @return {?}
+     */
+    _nextItemIsTag(nextStep) {
+        /** @type {?} */
+        const nextIndex = this.itemsList.markedIndex + nextStep;
+        return this.addTag && this.searchTerm
+            && this.itemsList.markedItem
+            && (nextIndex < 0 || nextIndex === this.itemsList.filteredItems.length);
+    }
+    /**
+     * @private
+     * @return {?}
+     */
+    _handleBackspace() {
+        if (this.searchTerm || !this.clearable || !this.clearOnBackspace || !this.hasValue) {
+            return;
+        }
+        if (this.multiple) {
+            this.unselect(this.itemsList.lastSelectedItem);
+        }
+        else {
+            this.clearModel();
+        }
+    }
+    /**
+     * @private
+     * @return {?}
+     */
+    get _isTypeahead() {
+        return this.typeahead && this.typeahead.observers.length > 0;
+    }
+    /**
+     * @private
+     * @return {?}
+     */
+    get _validTerm() {
+        /** @type {?} */
+        const term = this.searchTerm && this.searchTerm.trim();
+        return term && term.length >= this.minTermLength;
+    }
+    /**
+     * @private
+     * @param {?} config
+     * @return {?}
+     */
+    _mergeGlobalConfig(config) {
+        this.placeholder = this.placeholder || config.placeholder;
+        this.notFoundText = this.notFoundText || config.notFoundText;
+        this.typeToSearchText = this.typeToSearchText || config.typeToSearchText;
+        this.addTagText = this.addTagText || config.addTagText;
+        this.loadingText = this.loadingText || config.loadingText;
+        this.clearAllText = this.clearAllText || config.clearAllText;
+        this.virtualScroll = isDefined(this.virtualScroll)
+            ? this.virtualScroll
+            : isDefined(config.disableVirtualScroll) ? !config.disableVirtualScroll : false;
+        this.openOnEnter = isDefined(this.openOnEnter) ? this.openOnEnter : config.openOnEnter;
+        this.appendTo = this.appendTo || config.appendTo;
+        this.bindValue = this.bindValue || config.bindValue;
+        this.appearance = this.appearance || config.appearance;
+    }
+}
+NgSelectComponent.decorators = [
+    { type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Component"], args: [{
+                selector: 'ng-select',
+                template: "<div\n    (mousedown)=\"handleMousedown($event)\"\n    [class.ng-appearance-outline]=\"appearance === 'outline'\"\n    [class.ng-has-value]=\"hasValue\"\n    class=\"ng-select-container\">\n\n    <div class=\"ng-value-container\">\n        <div class=\"ng-placeholder\">{{placeholder}}</div>\n\n        <ng-container *ngIf=\"!multiLabelTemplate && selectedItems.length > 0\">\n            <div [class.ng-value-disabled]=\"item.disabled\" class=\"ng-value\" *ngFor=\"let item of selectedItems; trackBy: trackByOption\">\n                <ng-template #defaultLabelTemplate>\n                    <span class=\"ng-value-icon left\" (click)=\"unselect(item);\" aria-hidden=\"true\">\u00D7</span>\n                    <span class=\"ng-value-label\" [ngItemLabel]=\"item.label\" [escape]=\"escapeHTML\"></span>\n                </ng-template>\n\n                <ng-template\n                    [ngTemplateOutlet]=\"labelTemplate || defaultLabelTemplate\"\n                    [ngTemplateOutletContext]=\"{ item: item.value, clear: clearItem, label: item.label }\">\n                </ng-template>\n            </div>\n        </ng-container>\n\n        <ng-template *ngIf=\"multiLabelTemplate && selectedValues.length > 0\"\n                [ngTemplateOutlet]=\"multiLabelTemplate\"\n                [ngTemplateOutletContext]=\"{ items: selectedValues, clear: clearItem }\">\n        </ng-template>\n\n        <div class=\"ng-input\">\n            <input #searchInput\n                   [attr.id]=\"labelForId\"\n                   [attr.tabindex]=\"tabIndex\"\n                   [readOnly]=\"!searchable || itemsList.maxItemsSelected\"\n                   [disabled]=\"disabled\"\n                   [value]=\"searchTerm ? searchTerm : ''\"\n                   (input)=\"filter(searchInput.value)\"\n                   (compositionstart)=\"onCompositionStart()\"\n                   (compositionend)=\"onCompositionEnd(searchInput.value)\"\n                   (focus)=\"onInputFocus($event)\"\n                   (blur)=\"onInputBlur($event)\"\n                   (change)=\"$event.stopPropagation()\"\n                   role=\"combobox\"\n                   [attr.aria-expanded]=\"isOpen\"\n                   [attr.aria-owns]=\"isOpen ? dropdownId : null\"\n                   [attr.aria-activedescendant]=\"isOpen ? itemsList?.markedItem?.htmlId : null\">\n        </div>\n    </div>\n\n    <ng-container *ngIf=\"loading\">\n        <ng-template #defaultLoadingSpinnerTemplate>\n            <div class=\"ng-spinner-loader\"></div>\n        </ng-template>\n\n        <ng-template\n            [ngTemplateOutlet]=\"loadingSpinnerTemplate || defaultLoadingSpinnerTemplate\">\n        </ng-template>\n    </ng-container>\n\n    <span *ngIf=\"showClear()\" class=\"ng-clear-wrapper\" title=\"{{clearAllText}}\">\n        <span class=\"ng-clear\" aria-hidden=\"true\">\u00D7</span>\n    </span>\n\n    <span class=\"ng-arrow-wrapper\">\n        <span class=\"ng-arrow\"></span>\n    </span>\n</div>\n\n<ng-dropdown-panel *ngIf=\"isOpen\"\n                   class=\"ng-dropdown-panel\"\n                   [virtualScroll]=\"virtualScroll\"\n                   [bufferAmount]=\"bufferAmount\"\n                   [appendTo]=\"appendTo\"\n                   [position]=\"dropdownPosition\"\n                   [headerTemplate]=\"headerTemplate\"\n                   [footerTemplate]=\"footerTemplate\"\n                   [filterValue]=\"searchTerm\"\n                   [items]=\"itemsList.filteredItems\"\n                   [markedItem]=\"itemsList.markedItem\"\n                   (update)=\"viewPortItems = $event\"\n                   (scroll)=\"scroll.emit($event)\"\n                   (scrollToEnd)=\"scrollToEnd.emit($event)\"\n                   (outsideClick)=\"close()\"\n                   [class.ng-select-multiple]=\"multiple\"\n                   [ngClass]=\"appendTo ? classes : null\"\n                   [id]=\"dropdownId\">\n\n    <ng-container>\n        <div class=\"ng-option\" [attr.role]=\"item.children ? 'group' : 'option'\" (click)=\"toggleItem(item)\" (mouseover)=\"onItemHover(item)\"\n                *ngFor=\"let item of viewPortItems; trackBy: trackByOption\"\n                [class.ng-option-disabled]=\"item.disabled\"\n                [class.ng-option-selected]=\"item.selected\"\n                [class.ng-optgroup]=\"item.children\"\n                [class.ng-option]=\"!item.children\"\n                [class.ng-option-child]=\"!!item.parent\"\n                [class.ng-option-marked]=\"item === itemsList.markedItem\"\n                [attr.aria-selected]=\"item.selected\"\n                [attr.id]=\"item?.htmlId\">\n\n            <ng-template #defaultOptionTemplate>\n                <span class=\"ng-option-label\" [ngItemLabel]=\"item.label\" [escape]=\"escapeHTML\"></span>\n            </ng-template>\n\n            <ng-template\n                [ngTemplateOutlet]=\"item.children ? (optgroupTemplate || defaultOptionTemplate) : (optionTemplate || defaultOptionTemplate)\"\n                [ngTemplateOutletContext]=\"{ item: item.value, item$:item, index: item.index, searchTerm: searchTerm }\">\n            </ng-template>\n        </div>\n\n        <div class=\"ng-option\" [class.ng-option-marked]=\"!itemsList.markedItem\" (mouseover)=\"itemsList.unmarkItem()\" role=\"option\" (click)=\"selectTag()\" *ngIf=\"showAddTag\">\n            <ng-template #defaultTagTemplate>\n                <span><span class=\"ng-tag-label\">{{addTagText}}</span>\"{{searchTerm}}\"</span>\n            </ng-template>\n\n            <ng-template\n                [ngTemplateOutlet]=\"tagTemplate || defaultTagTemplate\"\n                [ngTemplateOutletContext]=\"{ searchTerm: searchTerm }\">\n            </ng-template>\n        </div>\n    </ng-container>\n\n    <ng-container *ngIf=\"showNoItemsFound()\">\n        <ng-template #defaultNotFoundTemplate>\n            <div class=\"ng-option ng-option-disabled\">{{notFoundText}}</div>\n        </ng-template>\n\n        <ng-template\n            [ngTemplateOutlet]=\"notFoundTemplate || defaultNotFoundTemplate\"\n            [ngTemplateOutletContext]=\"{ searchTerm: searchTerm }\">\n        </ng-template>\n    </ng-container>\n\n    <ng-container *ngIf=\"showTypeToSearch()\">\n        <ng-template #defaultTypeToSearchTemplate>\n            <div class=\"ng-option ng-option-disabled\">{{typeToSearchText}}</div>\n        </ng-template>\n\n        <ng-template\n            [ngTemplateOutlet]=\"typeToSearchTemplate || defaultTypeToSearchTemplate\">\n        </ng-template>\n    </ng-container>\n\n    <ng-container *ngIf=\"loading && itemsList.filteredItems.length === 0\">\n        <ng-template #defaultLoadingTextTemplate>\n            <div class=\"ng-option ng-option-disabled\">{{loadingText}}</div>\n        </ng-template>\n\n        <ng-template\n            [ngTemplateOutlet]=\"loadingTextTemplate || defaultLoadingTextTemplate\"\n            [ngTemplateOutletContext]=\"{ searchTerm: searchTerm }\">\n        </ng-template>\n    </ng-container>\n\n</ng-dropdown-panel>\n",
+                providers: [{
+                        provide: _angular_forms__WEBPACK_IMPORTED_MODULE_1__["NG_VALUE_ACCESSOR"],
+                        useExisting: Object(_angular_core__WEBPACK_IMPORTED_MODULE_0__["forwardRef"])((/**
+                         * @return {?}
+                         */
+                        () => NgSelectComponent)),
+                        multi: true
+                    }, NgDropdownPanelService],
+                encapsulation: _angular_core__WEBPACK_IMPORTED_MODULE_0__["ViewEncapsulation"].None,
+                changeDetection: _angular_core__WEBPACK_IMPORTED_MODULE_0__["ChangeDetectionStrategy"].OnPush,
+                host: {
+                    'role': 'listbox',
+                    'class': 'ng-select',
+                    '[class.ng-select-single]': '!multiple',
+                },
+                styles: [".ng-select{position:relative;display:block;box-sizing:border-box}.ng-select div,.ng-select input,.ng-select span{box-sizing:border-box}.ng-select [hidden]{display:none}.ng-select.ng-select-searchable .ng-select-container .ng-value-container .ng-input{opacity:1}.ng-select.ng-select-opened .ng-select-container{z-index:1001}.ng-select.ng-select-disabled .ng-select-container .ng-value-container .ng-placeholder,.ng-select.ng-select-disabled .ng-select-container .ng-value-container .ng-value{-webkit-user-select:none;-moz-user-select:none;-ms-user-select:none;user-select:none;cursor:default}.ng-select.ng-select-disabled .ng-arrow-wrapper{cursor:default}.ng-select.ng-select-filtered .ng-placeholder{display:none}.ng-select .ng-select-container{cursor:default;display:-webkit-box;display:flex;outline:0;overflow:hidden;position:relative;width:100%}.ng-select .ng-select-container .ng-value-container{display:-webkit-box;display:flex;-webkit-box-flex:1;flex:1}.ng-select .ng-select-container .ng-value-container .ng-input{opacity:0}.ng-select .ng-select-container .ng-value-container .ng-input>input{box-sizing:content-box;background:none;border:0;box-shadow:none;outline:0;cursor:default;width:100%}.ng-select .ng-select-container .ng-value-container .ng-input>input::-ms-clear{display:none}.ng-select .ng-select-container .ng-value-container .ng-input>input[readonly]{-webkit-user-select:none;-moz-user-select:none;-ms-user-select:none;user-select:none;width:0;padding:0}.ng-select.ng-select-single.ng-select-filtered .ng-select-container .ng-value-container .ng-value{visibility:hidden}.ng-select.ng-select-single .ng-select-container .ng-value-container,.ng-select.ng-select-single .ng-select-container .ng-value-container .ng-value{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.ng-select.ng-select-single .ng-select-container .ng-value-container .ng-value .ng-value-icon{display:none}.ng-select.ng-select-single .ng-select-container .ng-value-container .ng-input{position:absolute;left:0;width:100%}.ng-select.ng-select-multiple.ng-select-disabled>.ng-select-container .ng-value-container .ng-value .ng-value-icon{display:none}.ng-select.ng-select-multiple .ng-select-container .ng-value-container{flex-wrap:wrap}.ng-select.ng-select-multiple .ng-select-container .ng-value-container .ng-value{white-space:nowrap}.ng-select.ng-select-multiple .ng-select-container .ng-value-container .ng-value.ng-value-disabled .ng-value-icon{display:none}.ng-select.ng-select-multiple .ng-select-container .ng-value-container .ng-value .ng-value-icon{cursor:pointer}.ng-select.ng-select-multiple .ng-select-container .ng-value-container .ng-input{-webkit-box-flex:1;flex:1;z-index:2}.ng-select.ng-select-multiple .ng-select-container .ng-value-container .ng-placeholder{position:absolute;z-index:1}.ng-select .ng-clear-wrapper{cursor:pointer;position:relative;width:17px;-webkit-user-select:none;-moz-user-select:none;-ms-user-select:none;user-select:none}.ng-select .ng-clear-wrapper .ng-clear{display:inline-block;font-size:18px;line-height:1;pointer-events:none}.ng-select .ng-spinner-loader{border-radius:50%;width:17px;height:17px;margin-right:5px;font-size:10px;position:relative;text-indent:-9999em;border-top:2px solid rgba(66,66,66,.2);border-right:2px solid rgba(66,66,66,.2);border-bottom:2px solid rgba(66,66,66,.2);border-left:2px solid #424242;-webkit-transform:translateZ(0);transform:translateZ(0);-webkit-animation:.8s linear infinite load8;animation:.8s linear infinite load8}.ng-select .ng-spinner-loader:after{border-radius:50%;width:17px;height:17px}@-webkit-keyframes load8{0%{-webkit-transform:rotate(0);transform:rotate(0)}100%{-webkit-transform:rotate(360deg);transform:rotate(360deg)}}@keyframes load8{0%{-webkit-transform:rotate(0);transform:rotate(0)}100%{-webkit-transform:rotate(360deg);transform:rotate(360deg)}}.ng-select .ng-arrow-wrapper{cursor:pointer;position:relative;text-align:center;-webkit-user-select:none;-moz-user-select:none;-ms-user-select:none;user-select:none}.ng-select .ng-arrow-wrapper .ng-arrow{pointer-events:none;display:inline-block;height:0;width:0;position:relative}.ng-dropdown-panel{box-sizing:border-box;position:absolute;opacity:0;width:100%;z-index:1050;-webkit-overflow-scrolling:touch}.ng-dropdown-panel .ng-dropdown-panel-items{display:block;height:auto;box-sizing:border-box;max-height:240px;overflow-y:auto}.ng-dropdown-panel .ng-dropdown-panel-items .ng-optgroup{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.ng-dropdown-panel .ng-dropdown-panel-items .ng-option{box-sizing:border-box;cursor:pointer;display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.ng-dropdown-panel .ng-dropdown-panel-items .ng-option .highlighted{font-weight:700;text-decoration:underline}.ng-dropdown-panel .ng-dropdown-panel-items .ng-option.disabled{cursor:default}.ng-dropdown-panel .scroll-host{overflow:hidden;overflow-y:auto;position:relative;display:block;-webkit-overflow-scrolling:touch}.ng-dropdown-panel .scrollable-content{top:0;left:0;width:100%;height:100%;position:absolute}.ng-dropdown-panel .total-padding{width:1px;opacity:0}"]
+            }] }
+];
+/** @nocollapse */
+NgSelectComponent.ctorParameters = () => [
+    { type: String, decorators: [{ type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Attribute"], args: ['class',] }] },
+    { type: undefined, decorators: [{ type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Attribute"], args: ['autofocus',] }] },
+    { type: NgSelectConfig },
+    { type: undefined, decorators: [{ type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Inject"], args: [SELECTION_MODEL_FACTORY,] }] },
+    { type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["ElementRef"] },
+    { type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["ChangeDetectorRef"] },
+    { type: ConsoleService }
+];
+NgSelectComponent.propDecorators = {
+    bindLabel: [{ type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Input"] }],
+    bindValue: [{ type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Input"] }],
+    markFirst: [{ type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Input"] }],
+    placeholder: [{ type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Input"] }],
+    notFoundText: [{ type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Input"] }],
+    typeToSearchText: [{ type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Input"] }],
+    addTagText: [{ type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Input"] }],
+    loadingText: [{ type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Input"] }],
+    clearAllText: [{ type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Input"] }],
+    appearance: [{ type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Input"] }],
+    dropdownPosition: [{ type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Input"] }],
+    appendTo: [{ type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Input"] }],
+    loading: [{ type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Input"] }],
+    closeOnSelect: [{ type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Input"] }],
+    hideSelected: [{ type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Input"] }],
+    selectOnTab: [{ type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Input"] }],
+    openOnEnter: [{ type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Input"] }],
+    maxSelectedItems: [{ type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Input"] }],
+    groupBy: [{ type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Input"] }],
+    groupValue: [{ type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Input"] }],
+    bufferAmount: [{ type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Input"] }],
+    virtualScroll: [{ type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Input"] }],
+    selectableGroup: [{ type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Input"] }],
+    selectableGroupAsModel: [{ type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Input"] }],
+    searchFn: [{ type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Input"] }],
+    trackByFn: [{ type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Input"] }],
+    clearOnBackspace: [{ type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Input"] }],
+    labelForId: [{ type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Input"] }],
+    inputAttrs: [{ type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Input"] }],
+    tabIndex: [{ type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Input"] }],
+    readonly: [{ type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Input"] }],
+    searchWhileComposing: [{ type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Input"] }],
+    minTermLength: [{ type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Input"] }],
+    keyDownFn: [{ type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Input"] }],
+    typeahead: [{ type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Input"] }, { type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["HostBinding"], args: ['class.ng-select-typeahead',] }],
+    multiple: [{ type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Input"] }, { type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["HostBinding"], args: ['class.ng-select-multiple',] }],
+    addTag: [{ type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Input"] }, { type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["HostBinding"], args: ['class.ng-select-taggable',] }],
+    searchable: [{ type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Input"] }, { type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["HostBinding"], args: ['class.ng-select-searchable',] }],
+    clearable: [{ type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Input"] }, { type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["HostBinding"], args: ['class.ng-select-clearable',] }],
+    isOpen: [{ type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Input"] }, { type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["HostBinding"], args: ['class.ng-select-opened',] }],
+    items: [{ type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Input"] }],
+    compareWith: [{ type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Input"] }],
+    clearSearchOnAdd: [{ type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Input"] }],
+    blurEvent: [{ type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Output"], args: ['blur',] }],
+    focusEvent: [{ type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Output"], args: ['focus',] }],
+    changeEvent: [{ type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Output"], args: ['change',] }],
+    openEvent: [{ type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Output"], args: ['open',] }],
+    closeEvent: [{ type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Output"], args: ['close',] }],
+    searchEvent: [{ type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Output"], args: ['search',] }],
+    clearEvent: [{ type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Output"], args: ['clear',] }],
+    addEvent: [{ type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Output"], args: ['add',] }],
+    removeEvent: [{ type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Output"], args: ['remove',] }],
+    scroll: [{ type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Output"], args: ['scroll',] }],
+    scrollToEnd: [{ type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Output"], args: ['scrollToEnd',] }],
+    optionTemplate: [{ type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["ContentChild"], args: [NgOptionTemplateDirective, { read: _angular_core__WEBPACK_IMPORTED_MODULE_0__["TemplateRef"], static: false },] }],
+    optgroupTemplate: [{ type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["ContentChild"], args: [NgOptgroupTemplateDirective, { read: _angular_core__WEBPACK_IMPORTED_MODULE_0__["TemplateRef"], static: false },] }],
+    labelTemplate: [{ type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["ContentChild"], args: [NgLabelTemplateDirective, { read: _angular_core__WEBPACK_IMPORTED_MODULE_0__["TemplateRef"], static: false },] }],
+    multiLabelTemplate: [{ type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["ContentChild"], args: [NgMultiLabelTemplateDirective, { read: _angular_core__WEBPACK_IMPORTED_MODULE_0__["TemplateRef"], static: false },] }],
+    headerTemplate: [{ type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["ContentChild"], args: [NgHeaderTemplateDirective, { read: _angular_core__WEBPACK_IMPORTED_MODULE_0__["TemplateRef"], static: false },] }],
+    footerTemplate: [{ type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["ContentChild"], args: [NgFooterTemplateDirective, { read: _angular_core__WEBPACK_IMPORTED_MODULE_0__["TemplateRef"], static: false },] }],
+    notFoundTemplate: [{ type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["ContentChild"], args: [NgNotFoundTemplateDirective, { read: _angular_core__WEBPACK_IMPORTED_MODULE_0__["TemplateRef"], static: false },] }],
+    typeToSearchTemplate: [{ type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["ContentChild"], args: [NgTypeToSearchTemplateDirective, { read: _angular_core__WEBPACK_IMPORTED_MODULE_0__["TemplateRef"], static: false },] }],
+    loadingTextTemplate: [{ type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["ContentChild"], args: [NgLoadingTextTemplateDirective, { read: _angular_core__WEBPACK_IMPORTED_MODULE_0__["TemplateRef"], static: false },] }],
+    tagTemplate: [{ type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["ContentChild"], args: [NgTagTemplateDirective, { read: _angular_core__WEBPACK_IMPORTED_MODULE_0__["TemplateRef"], static: false },] }],
+    loadingSpinnerTemplate: [{ type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["ContentChild"], args: [NgLoadingSpinnerTemplateDirective, { read: _angular_core__WEBPACK_IMPORTED_MODULE_0__["TemplateRef"], static: false },] }],
+    dropdownPanel: [{ type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["ViewChild"], args: [Object(_angular_core__WEBPACK_IMPORTED_MODULE_0__["forwardRef"])((/**
+                 * @return {?}
+                 */
+                () => NgDropdownPanelComponent)), { static: false },] }],
+    searchInput: [{ type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["ViewChild"], args: ['searchInput', { static: true },] }],
+    ngOptions: [{ type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["ContentChildren"], args: [NgOptionComponent, { descendants: true },] }],
+    disabled: [{ type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["HostBinding"], args: ['class.ng-select-disabled',] }],
+    filtered: [{ type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["HostBinding"], args: ['class.ng-select-filtered',] }],
+    handleKeyDown: [{ type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["HostListener"], args: ['keydown', ['$event'],] }]
+};
+if (false) {}
+
+/**
+ * @fileoverview added by tsickle
+ * @suppress {checkTypes,extraRequire,missingOverride,missingReturn,unusedPrivateMembers,uselessCode} checked by tsc
+ */
+/**
+ * @return {?}
+ */
+function DefaultSelectionModelFactory() {
+    return new DefaultSelectionModel();
+}
+/**
+ * @record
+ */
+function SelectionModel() { }
+if (false) {}
+class DefaultSelectionModel {
+    constructor() {
+        this._selected = [];
+    }
+    /**
+     * @return {?}
+     */
+    get value() {
+        return this._selected;
+    }
+    /**
+     * @param {?} item
+     * @param {?} multiple
+     * @param {?} groupAsModel
+     * @return {?}
+     */
+    select(item, multiple, groupAsModel) {
+        item.selected = true;
+        if (!item.children || (!multiple && groupAsModel)) {
+            this._selected.push(item);
+        }
+        if (multiple) {
+            if (item.parent) {
+                /** @type {?} */
+                const childrenCount = item.parent.children.length;
+                /** @type {?} */
+                const selectedCount = item.parent.children.filter((/**
+                 * @param {?} x
+                 * @return {?}
+                 */
+                x => x.selected)).length;
+                item.parent.selected = childrenCount === selectedCount;
+            }
+            else if (item.children) {
+                this._setChildrenSelectedState(item.children, true);
+                this._removeChildren(item);
+                if (groupAsModel && this._activeChildren(item)) {
+                    this._selected = [...this._selected.filter((/**
+                         * @param {?} x
+                         * @return {?}
+                         */
+                        x => x.parent !== item)), item];
+                }
+                else {
+                    this._selected = [...this._selected, ...item.children.filter((/**
+                         * @param {?} x
+                         * @return {?}
+                         */
+                        x => !x.disabled))];
+                }
+            }
+        }
+    }
+    /**
+     * @param {?} item
+     * @param {?} multiple
+     * @return {?}
+     */
+    unselect(item, multiple) {
+        this._selected = this._selected.filter((/**
+         * @param {?} x
+         * @return {?}
+         */
+        x => x !== item));
+        item.selected = false;
+        if (multiple) {
+            if (item.parent && item.parent.selected) {
+                /** @type {?} */
+                const children = item.parent.children;
+                this._removeParent(item.parent);
+                this._removeChildren(item.parent);
+                this._selected.push(...children.filter((/**
+                 * @param {?} x
+                 * @return {?}
+                 */
+                x => x !== item && !x.disabled)));
+                item.parent.selected = false;
+            }
+            else if (item.children) {
+                this._setChildrenSelectedState(item.children, false);
+                this._removeChildren(item);
+            }
+        }
+    }
+    /**
+     * @param {?} keepDisabled
+     * @return {?}
+     */
+    clear(keepDisabled) {
+        this._selected = keepDisabled ? this._selected.filter((/**
+         * @param {?} x
+         * @return {?}
+         */
+        x => x.disabled)) : [];
+    }
+    /**
+     * @private
+     * @param {?} children
+     * @param {?} selected
+     * @return {?}
+     */
+    _setChildrenSelectedState(children, selected) {
+        for (const child of children) {
+            if (child.disabled) {
+                continue;
+            }
+            child.selected = selected;
+        }
+        ;
+    }
+    /**
+     * @private
+     * @param {?} parent
+     * @return {?}
+     */
+    _removeChildren(parent) {
+        this._selected = [
+            ...this._selected.filter((/**
+             * @param {?} x
+             * @return {?}
+             */
+            x => x.parent !== parent)),
+            ...parent.children.filter((/**
+             * @param {?} x
+             * @return {?}
+             */
+            x => x.parent === parent && x.disabled && x.selected))
+        ];
+    }
+    /**
+     * @private
+     * @param {?} parent
+     * @return {?}
+     */
+    _removeParent(parent) {
+        this._selected = this._selected.filter((/**
+         * @param {?} x
+         * @return {?}
+         */
+        x => x !== parent));
+    }
+    /**
+     * @private
+     * @param {?} item
+     * @return {?}
+     */
+    _activeChildren(item) {
+        return item.children.every((/**
+         * @param {?} x
+         * @return {?}
+         */
+        x => !x.disabled || x.selected));
+    }
+}
+if (false) {}
+
+/**
+ * @fileoverview added by tsickle
+ * @suppress {checkTypes,extraRequire,missingOverride,missingReturn,unusedPrivateMembers,uselessCode} checked by tsc
+ */
+const ɵ0 = DefaultSelectionModelFactory;
+class NgSelectModule {
+}
+NgSelectModule.decorators = [
+    { type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["NgModule"], args: [{
+                declarations: [
+                    NgDropdownPanelComponent,
+                    NgOptionComponent,
+                    NgSelectComponent,
+                    NgOptgroupTemplateDirective,
+                    NgOptionTemplateDirective,
+                    NgLabelTemplateDirective,
+                    NgMultiLabelTemplateDirective,
+                    NgHeaderTemplateDirective,
+                    NgFooterTemplateDirective,
+                    NgNotFoundTemplateDirective,
+                    NgTypeToSearchTemplateDirective,
+                    NgLoadingTextTemplateDirective,
+                    NgTagTemplateDirective,
+                    NgLoadingSpinnerTemplateDirective,
+                    NgItemLabelDirective
+                ],
+                imports: [
+                    _angular_common__WEBPACK_IMPORTED_MODULE_4__["CommonModule"]
+                ],
+                exports: [
+                    NgSelectComponent,
+                    NgOptionComponent,
+                    NgOptgroupTemplateDirective,
+                    NgOptionTemplateDirective,
+                    NgLabelTemplateDirective,
+                    NgMultiLabelTemplateDirective,
+                    NgHeaderTemplateDirective,
+                    NgFooterTemplateDirective,
+                    NgNotFoundTemplateDirective,
+                    NgTypeToSearchTemplateDirective,
+                    NgLoadingTextTemplateDirective,
+                    NgTagTemplateDirective,
+                    NgLoadingSpinnerTemplateDirective
+                ],
+                providers: [
+                    { provide: SELECTION_MODEL_FACTORY, useValue: ɵ0 }
+                ]
+            },] }
+];
+
+/**
+ * @fileoverview added by tsickle
+ * @suppress {checkTypes,extraRequire,missingOverride,missingReturn,unusedPrivateMembers,uselessCode} checked by tsc
+ */
+
+/**
+ * @fileoverview added by tsickle
+ * @suppress {checkTypes,extraRequire,missingOverride,missingReturn,unusedPrivateMembers,uselessCode} checked by tsc
+ */
+
+
+//# sourceMappingURL=ng-select-ng-select.js.map
 
 
 /***/ }),
@@ -153990,6 +158246,1526 @@ LoadingBarRouterModule.ctorParameters = () => [
 
 
 //# sourceMappingURL=ngx-loading-bar-router.js.map
+
+/***/ }),
+
+/***/ "./node_modules/@ngx-translate/core/fesm2015/ngx-translate-core.js":
+/*!*************************************************************************!*\
+  !*** ./node_modules/@ngx-translate/core/fesm2015/ngx-translate-core.js ***!
+  \*************************************************************************/
+/*! exports provided: DEFAULT_LANGUAGE, FakeMissingTranslationHandler, MissingTranslationHandler, TranslateCompiler, TranslateDefaultParser, TranslateDirective, TranslateFakeCompiler, TranslateFakeLoader, TranslateLoader, TranslateModule, TranslateParser, TranslatePipe, TranslateService, TranslateStore, USE_DEFAULT_LANG, USE_EXTEND, USE_STORE */
+/***/ (function(module, __webpack_exports__, __webpack_require__) {
+
+"use strict";
+__webpack_require__.r(__webpack_exports__);
+/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "DEFAULT_LANGUAGE", function() { return DEFAULT_LANGUAGE; });
+/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "FakeMissingTranslationHandler", function() { return FakeMissingTranslationHandler; });
+/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "MissingTranslationHandler", function() { return MissingTranslationHandler; });
+/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "TranslateCompiler", function() { return TranslateCompiler; });
+/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "TranslateDefaultParser", function() { return TranslateDefaultParser; });
+/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "TranslateDirective", function() { return TranslateDirective; });
+/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "TranslateFakeCompiler", function() { return TranslateFakeCompiler; });
+/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "TranslateFakeLoader", function() { return TranslateFakeLoader; });
+/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "TranslateLoader", function() { return TranslateLoader; });
+/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "TranslateModule", function() { return TranslateModule; });
+/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "TranslateParser", function() { return TranslateParser; });
+/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "TranslatePipe", function() { return TranslatePipe; });
+/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "TranslateService", function() { return TranslateService; });
+/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "TranslateStore", function() { return TranslateStore; });
+/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "USE_DEFAULT_LANG", function() { return USE_DEFAULT_LANG; });
+/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "USE_EXTEND", function() { return USE_EXTEND; });
+/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "USE_STORE", function() { return USE_STORE; });
+/* harmony import */ var _angular_core__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! @angular/core */ "./node_modules/@angular/core/fesm2015/core.js");
+/* harmony import */ var rxjs__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! rxjs */ "./node_modules/rxjs/_esm2015/index.js");
+/* harmony import */ var rxjs_operators__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! rxjs/operators */ "./node_modules/rxjs/_esm2015/operators/index.js");
+
+
+
+
+/**
+ * @fileoverview added by tsickle
+ * @suppress {checkTypes,extraRequire,missingOverride,missingReturn,unusedPrivateMembers,uselessCode} checked by tsc
+ */
+/**
+ * @abstract
+ */
+class TranslateLoader {
+}
+if (false) {}
+/**
+ * This loader is just a placeholder that does nothing, in case you don't need a loader at all
+ */
+class TranslateFakeLoader extends TranslateLoader {
+    /**
+     * @param {?} lang
+     * @return {?}
+     */
+    getTranslation(lang) {
+        return Object(rxjs__WEBPACK_IMPORTED_MODULE_1__["of"])({});
+    }
+}
+TranslateFakeLoader.decorators = [
+    { type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Injectable"] }
+];
+
+/**
+ * @fileoverview added by tsickle
+ * @suppress {checkTypes,extraRequire,missingOverride,missingReturn,unusedPrivateMembers,uselessCode} checked by tsc
+ */
+/**
+ * @record
+ */
+function MissingTranslationHandlerParams() { }
+if (false) {}
+/**
+ * @abstract
+ */
+class MissingTranslationHandler {
+}
+if (false) {}
+/**
+ * This handler is just a placeholder that does nothing, in case you don't need a missing translation handler at all
+ */
+class FakeMissingTranslationHandler {
+    /**
+     * @param {?} params
+     * @return {?}
+     */
+    handle(params) {
+        return params.key;
+    }
+}
+FakeMissingTranslationHandler.decorators = [
+    { type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Injectable"] }
+];
+
+/**
+ * @fileoverview added by tsickle
+ * @suppress {checkTypes,extraRequire,missingOverride,missingReturn,unusedPrivateMembers,uselessCode} checked by tsc
+ */
+/* tslint:disable */
+/**
+ * Determines if two objects or two values are equivalent.
+ *
+ * Two objects or values are considered equivalent if at least one of the following is true:
+ *
+ * * Both objects or values pass `===` comparison.
+ * * Both objects or values are of the same type and all of their properties are equal by
+ *   comparing them with `equals`.
+ *
+ * @param {?} o1 Object or value to compare.
+ * @param {?} o2 Object or value to compare.
+ * @return {?} true if arguments are equal.
+ */
+function equals(o1, o2) {
+    if (o1 === o2)
+        return true;
+    if (o1 === null || o2 === null)
+        return false;
+    if (o1 !== o1 && o2 !== o2)
+        return true; // NaN === NaN
+    // NaN === NaN
+    /** @type {?} */
+    let t1 = typeof o1;
+    /** @type {?} */
+    let t2 = typeof o2;
+    /** @type {?} */
+    let length;
+    /** @type {?} */
+    let key;
+    /** @type {?} */
+    let keySet;
+    if (t1 == t2 && t1 == 'object') {
+        if (Array.isArray(o1)) {
+            if (!Array.isArray(o2))
+                return false;
+            if ((length = o1.length) == o2.length) {
+                for (key = 0; key < length; key++) {
+                    if (!equals(o1[key], o2[key]))
+                        return false;
+                }
+                return true;
+            }
+        }
+        else {
+            if (Array.isArray(o2)) {
+                return false;
+            }
+            keySet = Object.create(null);
+            for (key in o1) {
+                if (!equals(o1[key], o2[key])) {
+                    return false;
+                }
+                keySet[key] = true;
+            }
+            for (key in o2) {
+                if (!(key in keySet) && typeof o2[key] !== 'undefined') {
+                    return false;
+                }
+            }
+            return true;
+        }
+    }
+    return false;
+}
+/* tslint:enable */
+/**
+ * @param {?} value
+ * @return {?}
+ */
+function isDefined(value) {
+    return typeof value !== 'undefined' && value !== null;
+}
+/**
+ * @param {?} item
+ * @return {?}
+ */
+function isObject(item) {
+    return (item && typeof item === 'object' && !Array.isArray(item));
+}
+/**
+ * @param {?} target
+ * @param {?} source
+ * @return {?}
+ */
+function mergeDeep(target, source) {
+    /** @type {?} */
+    let output = Object.assign({}, target);
+    if (isObject(target) && isObject(source)) {
+        Object.keys(source).forEach((/**
+         * @param {?} key
+         * @return {?}
+         */
+        (key) => {
+            if (isObject(source[key])) {
+                if (!(key in target)) {
+                    Object.assign(output, { [key]: source[key] });
+                }
+                else {
+                    output[key] = mergeDeep(target[key], source[key]);
+                }
+            }
+            else {
+                Object.assign(output, { [key]: source[key] });
+            }
+        }));
+    }
+    return output;
+}
+
+/**
+ * @fileoverview added by tsickle
+ * @suppress {checkTypes,extraRequire,missingOverride,missingReturn,unusedPrivateMembers,uselessCode} checked by tsc
+ */
+/**
+ * @abstract
+ */
+class TranslateParser {
+}
+if (false) {}
+class TranslateDefaultParser extends TranslateParser {
+    constructor() {
+        super(...arguments);
+        this.templateMatcher = /{{\s?([^{}\s]*)\s?}}/g;
+    }
+    /**
+     * @param {?} expr
+     * @param {?=} params
+     * @return {?}
+     */
+    interpolate(expr, params) {
+        /** @type {?} */
+        let result;
+        if (typeof expr === 'string') {
+            result = this.interpolateString(expr, params);
+        }
+        else if (typeof expr === 'function') {
+            result = this.interpolateFunction(expr, params);
+        }
+        else {
+            // this should not happen, but an unrelated TranslateService test depends on it
+            result = (/** @type {?} */ (expr));
+        }
+        return result;
+    }
+    /**
+     * @param {?} target
+     * @param {?} key
+     * @return {?}
+     */
+    getValue(target, key) {
+        /** @type {?} */
+        let keys = typeof key === 'string' ? key.split('.') : [key];
+        key = '';
+        do {
+            key += keys.shift();
+            if (isDefined(target) && isDefined(target[key]) && (typeof target[key] === 'object' || !keys.length)) {
+                target = target[key];
+                key = '';
+            }
+            else if (!keys.length) {
+                target = undefined;
+            }
+            else {
+                key += '.';
+            }
+        } while (keys.length);
+        return target;
+    }
+    /**
+     * @private
+     * @param {?} fn
+     * @param {?=} params
+     * @return {?}
+     */
+    interpolateFunction(fn, params) {
+        return fn(params);
+    }
+    /**
+     * @private
+     * @param {?} expr
+     * @param {?=} params
+     * @return {?}
+     */
+    interpolateString(expr, params) {
+        if (!params) {
+            return expr;
+        }
+        return expr.replace(this.templateMatcher, (/**
+         * @param {?} substring
+         * @param {?} b
+         * @return {?}
+         */
+        (substring, b) => {
+            /** @type {?} */
+            let r = this.getValue(params, b);
+            return isDefined(r) ? r : substring;
+        }));
+    }
+}
+TranslateDefaultParser.decorators = [
+    { type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Injectable"] }
+];
+if (false) {}
+
+/**
+ * @fileoverview added by tsickle
+ * @suppress {checkTypes,extraRequire,missingOverride,missingReturn,unusedPrivateMembers,uselessCode} checked by tsc
+ */
+/**
+ * @abstract
+ */
+class TranslateCompiler {
+}
+if (false) {}
+/**
+ * This compiler is just a placeholder that does nothing, in case you don't need a compiler at all
+ */
+class TranslateFakeCompiler extends TranslateCompiler {
+    /**
+     * @param {?} value
+     * @param {?} lang
+     * @return {?}
+     */
+    compile(value, lang) {
+        return value;
+    }
+    /**
+     * @param {?} translations
+     * @param {?} lang
+     * @return {?}
+     */
+    compileTranslations(translations, lang) {
+        return translations;
+    }
+}
+TranslateFakeCompiler.decorators = [
+    { type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Injectable"] }
+];
+
+/**
+ * @fileoverview added by tsickle
+ * @suppress {checkTypes,extraRequire,missingOverride,missingReturn,unusedPrivateMembers,uselessCode} checked by tsc
+ */
+class TranslateStore {
+    constructor() {
+        /**
+         * The lang currently used
+         */
+        this.currentLang = this.defaultLang;
+        /**
+         * a list of translations per lang
+         */
+        this.translations = {};
+        /**
+         * an array of langs
+         */
+        this.langs = [];
+        /**
+         * An EventEmitter to listen to translation change events
+         * onTranslationChange.subscribe((params: TranslationChangeEvent) => {
+         *     // do something
+         * });
+         */
+        this.onTranslationChange = new _angular_core__WEBPACK_IMPORTED_MODULE_0__["EventEmitter"]();
+        /**
+         * An EventEmitter to listen to lang change events
+         * onLangChange.subscribe((params: LangChangeEvent) => {
+         *     // do something
+         * });
+         */
+        this.onLangChange = new _angular_core__WEBPACK_IMPORTED_MODULE_0__["EventEmitter"]();
+        /**
+         * An EventEmitter to listen to default lang change events
+         * onDefaultLangChange.subscribe((params: DefaultLangChangeEvent) => {
+         *     // do something
+         * });
+         */
+        this.onDefaultLangChange = new _angular_core__WEBPACK_IMPORTED_MODULE_0__["EventEmitter"]();
+    }
+}
+if (false) {}
+
+/**
+ * @fileoverview added by tsickle
+ * @suppress {checkTypes,extraRequire,missingOverride,missingReturn,unusedPrivateMembers,uselessCode} checked by tsc
+ */
+/** @type {?} */
+const USE_STORE = new _angular_core__WEBPACK_IMPORTED_MODULE_0__["InjectionToken"]('USE_STORE');
+/** @type {?} */
+const USE_DEFAULT_LANG = new _angular_core__WEBPACK_IMPORTED_MODULE_0__["InjectionToken"]('USE_DEFAULT_LANG');
+/** @type {?} */
+const DEFAULT_LANGUAGE = new _angular_core__WEBPACK_IMPORTED_MODULE_0__["InjectionToken"]('DEFAULT_LANGUAGE');
+/** @type {?} */
+const USE_EXTEND = new _angular_core__WEBPACK_IMPORTED_MODULE_0__["InjectionToken"]('USE_EXTEND');
+/**
+ * @record
+ */
+function TranslationChangeEvent() { }
+if (false) {}
+/**
+ * @record
+ */
+function LangChangeEvent() { }
+if (false) {}
+/**
+ * @record
+ */
+function DefaultLangChangeEvent() { }
+if (false) {}
+class TranslateService {
+    /**
+     *
+     * @param {?} store an instance of the store (that is supposed to be unique)
+     * @param {?} currentLoader An instance of the loader currently used
+     * @param {?} compiler An instance of the compiler currently used
+     * @param {?} parser An instance of the parser currently used
+     * @param {?} missingTranslationHandler A handler for missing translations.
+     * @param {?=} useDefaultLang whether we should use default language translation when current language translation is missing.
+     * @param {?=} isolate whether this service should use the store or not
+     * @param {?=} extend To make a child module extend (and use) translations from parent modules.
+     * @param {?=} defaultLanguage Set the default language using configuration
+     */
+    constructor(store, currentLoader, compiler, parser, missingTranslationHandler, useDefaultLang = true, isolate = false, extend = false, defaultLanguage) {
+        this.store = store;
+        this.currentLoader = currentLoader;
+        this.compiler = compiler;
+        this.parser = parser;
+        this.missingTranslationHandler = missingTranslationHandler;
+        this.useDefaultLang = useDefaultLang;
+        this.isolate = isolate;
+        this.extend = extend;
+        this.pending = false;
+        this._onTranslationChange = new _angular_core__WEBPACK_IMPORTED_MODULE_0__["EventEmitter"]();
+        this._onLangChange = new _angular_core__WEBPACK_IMPORTED_MODULE_0__["EventEmitter"]();
+        this._onDefaultLangChange = new _angular_core__WEBPACK_IMPORTED_MODULE_0__["EventEmitter"]();
+        this._langs = [];
+        this._translations = {};
+        this._translationRequests = {};
+        /** set the default language from configuration */
+        if (defaultLanguage) {
+            this.setDefaultLang(defaultLanguage);
+        }
+    }
+    /**
+     * An EventEmitter to listen to translation change events
+     * onTranslationChange.subscribe((params: TranslationChangeEvent) => {
+     *     // do something
+     * });
+     * @return {?}
+     */
+    get onTranslationChange() {
+        return this.isolate ? this._onTranslationChange : this.store.onTranslationChange;
+    }
+    /**
+     * An EventEmitter to listen to lang change events
+     * onLangChange.subscribe((params: LangChangeEvent) => {
+     *     // do something
+     * });
+     * @return {?}
+     */
+    get onLangChange() {
+        return this.isolate ? this._onLangChange : this.store.onLangChange;
+    }
+    /**
+     * An EventEmitter to listen to default lang change events
+     * onDefaultLangChange.subscribe((params: DefaultLangChangeEvent) => {
+     *     // do something
+     * });
+     * @return {?}
+     */
+    get onDefaultLangChange() {
+        return this.isolate ? this._onDefaultLangChange : this.store.onDefaultLangChange;
+    }
+    /**
+     * The default lang to fallback when translations are missing on the current lang
+     * @return {?}
+     */
+    get defaultLang() {
+        return this.isolate ? this._defaultLang : this.store.defaultLang;
+    }
+    /**
+     * @param {?} defaultLang
+     * @return {?}
+     */
+    set defaultLang(defaultLang) {
+        if (this.isolate) {
+            this._defaultLang = defaultLang;
+        }
+        else {
+            this.store.defaultLang = defaultLang;
+        }
+    }
+    /**
+     * The lang currently used
+     * @return {?}
+     */
+    get currentLang() {
+        return this.isolate ? this._currentLang : this.store.currentLang;
+    }
+    /**
+     * @param {?} currentLang
+     * @return {?}
+     */
+    set currentLang(currentLang) {
+        if (this.isolate) {
+            this._currentLang = currentLang;
+        }
+        else {
+            this.store.currentLang = currentLang;
+        }
+    }
+    /**
+     * an array of langs
+     * @return {?}
+     */
+    get langs() {
+        return this.isolate ? this._langs : this.store.langs;
+    }
+    /**
+     * @param {?} langs
+     * @return {?}
+     */
+    set langs(langs) {
+        if (this.isolate) {
+            this._langs = langs;
+        }
+        else {
+            this.store.langs = langs;
+        }
+    }
+    /**
+     * a list of translations per lang
+     * @return {?}
+     */
+    get translations() {
+        return this.isolate ? this._translations : this.store.translations;
+    }
+    /**
+     * @param {?} translations
+     * @return {?}
+     */
+    set translations(translations) {
+        if (this.isolate) {
+            this._translations = translations;
+        }
+        else {
+            this.store.translations = translations;
+        }
+    }
+    /**
+     * Sets the default language to use as a fallback
+     * @param {?} lang
+     * @return {?}
+     */
+    setDefaultLang(lang) {
+        if (lang === this.defaultLang) {
+            return;
+        }
+        /** @type {?} */
+        let pending = this.retrieveTranslations(lang);
+        if (typeof pending !== "undefined") {
+            // on init set the defaultLang immediately
+            if (this.defaultLang == null) {
+                this.defaultLang = lang;
+            }
+            pending.pipe(Object(rxjs_operators__WEBPACK_IMPORTED_MODULE_2__["take"])(1))
+                .subscribe((/**
+             * @param {?} res
+             * @return {?}
+             */
+            (res) => {
+                this.changeDefaultLang(lang);
+            }));
+        }
+        else { // we already have this language
+            this.changeDefaultLang(lang);
+        }
+    }
+    /**
+     * Gets the default language used
+     * @return {?}
+     */
+    getDefaultLang() {
+        return this.defaultLang;
+    }
+    /**
+     * Changes the lang currently used
+     * @param {?} lang
+     * @return {?}
+     */
+    use(lang) {
+        // don't change the language if the language given is already selected
+        if (lang === this.currentLang) {
+            return Object(rxjs__WEBPACK_IMPORTED_MODULE_1__["of"])(this.translations[lang]);
+        }
+        /** @type {?} */
+        let pending = this.retrieveTranslations(lang);
+        if (typeof pending !== "undefined") {
+            // on init set the currentLang immediately
+            if (!this.currentLang) {
+                this.currentLang = lang;
+            }
+            pending.pipe(Object(rxjs_operators__WEBPACK_IMPORTED_MODULE_2__["take"])(1))
+                .subscribe((/**
+             * @param {?} res
+             * @return {?}
+             */
+            (res) => {
+                this.changeLang(lang);
+            }));
+            return pending;
+        }
+        else { // we have this language, return an Observable
+            this.changeLang(lang);
+            return Object(rxjs__WEBPACK_IMPORTED_MODULE_1__["of"])(this.translations[lang]);
+        }
+    }
+    /**
+     * Retrieves the given translations
+     * @private
+     * @param {?} lang
+     * @return {?}
+     */
+    retrieveTranslations(lang) {
+        /** @type {?} */
+        let pending;
+        // if this language is unavailable or extend is true, ask for it
+        if (typeof this.translations[lang] === "undefined" || this.extend) {
+            this._translationRequests[lang] = this._translationRequests[lang] || this.getTranslation(lang);
+            pending = this._translationRequests[lang];
+        }
+        return pending;
+    }
+    /**
+     * Gets an object of translations for a given language with the current loader
+     * and passes it through the compiler
+     * @param {?} lang
+     * @return {?}
+     */
+    getTranslation(lang) {
+        this.pending = true;
+        /** @type {?} */
+        const loadingTranslations = this.currentLoader.getTranslation(lang).pipe(Object(rxjs_operators__WEBPACK_IMPORTED_MODULE_2__["shareReplay"])(1), Object(rxjs_operators__WEBPACK_IMPORTED_MODULE_2__["take"])(1));
+        this.loadingTranslations = loadingTranslations.pipe(Object(rxjs_operators__WEBPACK_IMPORTED_MODULE_2__["map"])((/**
+         * @param {?} res
+         * @return {?}
+         */
+        (res) => this.compiler.compileTranslations(res, lang))), Object(rxjs_operators__WEBPACK_IMPORTED_MODULE_2__["shareReplay"])(1), Object(rxjs_operators__WEBPACK_IMPORTED_MODULE_2__["take"])(1));
+        this.loadingTranslations
+            .subscribe({
+            next: (/**
+             * @param {?} res
+             * @return {?}
+             */
+            (res) => {
+                this.translations[lang] = this.extend && this.translations[lang] ? Object.assign(Object.assign({}, res), this.translations[lang]) : res;
+                this.updateLangs();
+                this.pending = false;
+            }),
+            error: (/**
+             * @param {?} err
+             * @return {?}
+             */
+            (err) => {
+                this.pending = false;
+            })
+        });
+        return loadingTranslations;
+    }
+    /**
+     * Manually sets an object of translations for a given language
+     * after passing it through the compiler
+     * @param {?} lang
+     * @param {?} translations
+     * @param {?=} shouldMerge
+     * @return {?}
+     */
+    setTranslation(lang, translations, shouldMerge = false) {
+        translations = this.compiler.compileTranslations(translations, lang);
+        if ((shouldMerge || this.extend) && this.translations[lang]) {
+            this.translations[lang] = mergeDeep(this.translations[lang], translations);
+        }
+        else {
+            this.translations[lang] = translations;
+        }
+        this.updateLangs();
+        this.onTranslationChange.emit({ lang: lang, translations: this.translations[lang] });
+    }
+    /**
+     * Returns an array of currently available langs
+     * @return {?}
+     */
+    getLangs() {
+        return this.langs;
+    }
+    /**
+     * Add available langs
+     * @param {?} langs
+     * @return {?}
+     */
+    addLangs(langs) {
+        langs.forEach((/**
+         * @param {?} lang
+         * @return {?}
+         */
+        (lang) => {
+            if (this.langs.indexOf(lang) === -1) {
+                this.langs.push(lang);
+            }
+        }));
+    }
+    /**
+     * Update the list of available langs
+     * @private
+     * @return {?}
+     */
+    updateLangs() {
+        this.addLangs(Object.keys(this.translations));
+    }
+    /**
+     * Returns the parsed result of the translations
+     * @param {?} translations
+     * @param {?} key
+     * @param {?=} interpolateParams
+     * @return {?}
+     */
+    getParsedResult(translations, key, interpolateParams) {
+        /** @type {?} */
+        let res;
+        if (key instanceof Array) {
+            /** @type {?} */
+            let result = {};
+            /** @type {?} */
+            let observables = false;
+            for (let k of key) {
+                result[k] = this.getParsedResult(translations, k, interpolateParams);
+                if (Object(rxjs__WEBPACK_IMPORTED_MODULE_1__["isObservable"])(result[k])) {
+                    observables = true;
+                }
+            }
+            if (observables) {
+                /** @type {?} */
+                const sources = key.map((/**
+                 * @param {?} k
+                 * @return {?}
+                 */
+                k => Object(rxjs__WEBPACK_IMPORTED_MODULE_1__["isObservable"])(result[k]) ? result[k] : Object(rxjs__WEBPACK_IMPORTED_MODULE_1__["of"])((/** @type {?} */ (result[k])))));
+                return Object(rxjs__WEBPACK_IMPORTED_MODULE_1__["forkJoin"])(sources).pipe(Object(rxjs_operators__WEBPACK_IMPORTED_MODULE_2__["map"])((/**
+                 * @param {?} arr
+                 * @return {?}
+                 */
+                (arr) => {
+                    /** @type {?} */
+                    let obj = {};
+                    arr.forEach((/**
+                     * @param {?} value
+                     * @param {?} index
+                     * @return {?}
+                     */
+                    (value, index) => {
+                        obj[key[index]] = value;
+                    }));
+                    return obj;
+                })));
+            }
+            return result;
+        }
+        if (translations) {
+            res = this.parser.interpolate(this.parser.getValue(translations, key), interpolateParams);
+        }
+        if (typeof res === "undefined" && this.defaultLang != null && this.defaultLang !== this.currentLang && this.useDefaultLang) {
+            res = this.parser.interpolate(this.parser.getValue(this.translations[this.defaultLang], key), interpolateParams);
+        }
+        if (typeof res === "undefined") {
+            /** @type {?} */
+            let params = { key, translateService: this };
+            if (typeof interpolateParams !== 'undefined') {
+                params.interpolateParams = interpolateParams;
+            }
+            res = this.missingTranslationHandler.handle(params);
+        }
+        return typeof res !== "undefined" ? res : key;
+    }
+    /**
+     * Gets the translated value of a key (or an array of keys)
+     * @param {?} key
+     * @param {?=} interpolateParams
+     * @return {?} the translated key, or an object of translated keys
+     */
+    get(key, interpolateParams) {
+        if (!isDefined(key) || !key.length) {
+            throw new Error(`Parameter "key" required`);
+        }
+        // check if we are loading a new translation to use
+        if (this.pending) {
+            return this.loadingTranslations.pipe(Object(rxjs_operators__WEBPACK_IMPORTED_MODULE_2__["concatMap"])((/**
+             * @param {?} res
+             * @return {?}
+             */
+            (res) => {
+                res = this.getParsedResult(res, key, interpolateParams);
+                return Object(rxjs__WEBPACK_IMPORTED_MODULE_1__["isObservable"])(res) ? res : Object(rxjs__WEBPACK_IMPORTED_MODULE_1__["of"])(res);
+            })));
+        }
+        else {
+            /** @type {?} */
+            let res = this.getParsedResult(this.translations[this.currentLang], key, interpolateParams);
+            return Object(rxjs__WEBPACK_IMPORTED_MODULE_1__["isObservable"])(res) ? res : Object(rxjs__WEBPACK_IMPORTED_MODULE_1__["of"])(res);
+        }
+    }
+    /**
+     * Returns a stream of translated values of a key (or an array of keys) which updates
+     * whenever the translation changes.
+     * @param {?} key
+     * @param {?=} interpolateParams
+     * @return {?} A stream of the translated key, or an object of translated keys
+     */
+    getStreamOnTranslationChange(key, interpolateParams) {
+        if (!isDefined(key) || !key.length) {
+            throw new Error(`Parameter "key" required`);
+        }
+        return Object(rxjs__WEBPACK_IMPORTED_MODULE_1__["concat"])(Object(rxjs__WEBPACK_IMPORTED_MODULE_1__["defer"])((/**
+         * @return {?}
+         */
+        () => this.get(key, interpolateParams))), this.onTranslationChange.pipe(Object(rxjs_operators__WEBPACK_IMPORTED_MODULE_2__["switchMap"])((/**
+         * @param {?} event
+         * @return {?}
+         */
+        (event) => {
+            /** @type {?} */
+            const res = this.getParsedResult(event.translations, key, interpolateParams);
+            if (typeof res.subscribe === 'function') {
+                return res;
+            }
+            else {
+                return Object(rxjs__WEBPACK_IMPORTED_MODULE_1__["of"])(res);
+            }
+        }))));
+    }
+    /**
+     * Returns a stream of translated values of a key (or an array of keys) which updates
+     * whenever the language changes.
+     * @param {?} key
+     * @param {?=} interpolateParams
+     * @return {?} A stream of the translated key, or an object of translated keys
+     */
+    stream(key, interpolateParams) {
+        if (!isDefined(key) || !key.length) {
+            throw new Error(`Parameter "key" required`);
+        }
+        return Object(rxjs__WEBPACK_IMPORTED_MODULE_1__["concat"])(Object(rxjs__WEBPACK_IMPORTED_MODULE_1__["defer"])((/**
+         * @return {?}
+         */
+        () => this.get(key, interpolateParams))), this.onLangChange.pipe(Object(rxjs_operators__WEBPACK_IMPORTED_MODULE_2__["switchMap"])((/**
+         * @param {?} event
+         * @return {?}
+         */
+        (event) => {
+            /** @type {?} */
+            const res = this.getParsedResult(event.translations, key, interpolateParams);
+            return Object(rxjs__WEBPACK_IMPORTED_MODULE_1__["isObservable"])(res) ? res : Object(rxjs__WEBPACK_IMPORTED_MODULE_1__["of"])(res);
+        }))));
+    }
+    /**
+     * Returns a translation instantly from the internal state of loaded translation.
+     * All rules regarding the current language, the preferred language of even fallback languages will be used except any promise handling.
+     * @param {?} key
+     * @param {?=} interpolateParams
+     * @return {?}
+     */
+    instant(key, interpolateParams) {
+        if (!isDefined(key) || !key.length) {
+            throw new Error(`Parameter "key" required`);
+        }
+        /** @type {?} */
+        let res = this.getParsedResult(this.translations[this.currentLang], key, interpolateParams);
+        if (Object(rxjs__WEBPACK_IMPORTED_MODULE_1__["isObservable"])(res)) {
+            if (key instanceof Array) {
+                /** @type {?} */
+                let obj = {};
+                key.forEach((/**
+                 * @param {?} value
+                 * @param {?} index
+                 * @return {?}
+                 */
+                (value, index) => {
+                    obj[key[index]] = key[index];
+                }));
+                return obj;
+            }
+            return key;
+        }
+        else {
+            return res;
+        }
+    }
+    /**
+     * Sets the translated value of a key, after compiling it
+     * @param {?} key
+     * @param {?} value
+     * @param {?=} lang
+     * @return {?}
+     */
+    set(key, value, lang = this.currentLang) {
+        this.translations[lang][key] = this.compiler.compile(value, lang);
+        this.updateLangs();
+        this.onTranslationChange.emit({ lang: lang, translations: this.translations[lang] });
+    }
+    /**
+     * Changes the current lang
+     * @private
+     * @param {?} lang
+     * @return {?}
+     */
+    changeLang(lang) {
+        this.currentLang = lang;
+        this.onLangChange.emit({ lang: lang, translations: this.translations[lang] });
+        // if there is no default lang, use the one that we just set
+        if (this.defaultLang == null) {
+            this.changeDefaultLang(lang);
+        }
+    }
+    /**
+     * Changes the default lang
+     * @private
+     * @param {?} lang
+     * @return {?}
+     */
+    changeDefaultLang(lang) {
+        this.defaultLang = lang;
+        this.onDefaultLangChange.emit({ lang: lang, translations: this.translations[lang] });
+    }
+    /**
+     * Allows to reload the lang file from the file
+     * @param {?} lang
+     * @return {?}
+     */
+    reloadLang(lang) {
+        this.resetLang(lang);
+        return this.getTranslation(lang);
+    }
+    /**
+     * Deletes inner translation
+     * @param {?} lang
+     * @return {?}
+     */
+    resetLang(lang) {
+        this._translationRequests[lang] = undefined;
+        this.translations[lang] = undefined;
+    }
+    /**
+     * Returns the language code name from the browser, e.g. "de"
+     * @return {?}
+     */
+    getBrowserLang() {
+        if (typeof window === 'undefined' || typeof window.navigator === 'undefined') {
+            return undefined;
+        }
+        /** @type {?} */
+        let browserLang = window.navigator.languages ? window.navigator.languages[0] : null;
+        browserLang = browserLang || window.navigator.language || window.navigator.browserLanguage || window.navigator.userLanguage;
+        if (typeof browserLang === 'undefined') {
+            return undefined;
+        }
+        if (browserLang.indexOf('-') !== -1) {
+            browserLang = browserLang.split('-')[0];
+        }
+        if (browserLang.indexOf('_') !== -1) {
+            browserLang = browserLang.split('_')[0];
+        }
+        return browserLang;
+    }
+    /**
+     * Returns the culture language code name from the browser, e.g. "de-DE"
+     * @return {?}
+     */
+    getBrowserCultureLang() {
+        if (typeof window === 'undefined' || typeof window.navigator === 'undefined') {
+            return undefined;
+        }
+        /** @type {?} */
+        let browserCultureLang = window.navigator.languages ? window.navigator.languages[0] : null;
+        browserCultureLang = browserCultureLang || window.navigator.language || window.navigator.browserLanguage || window.navigator.userLanguage;
+        return browserCultureLang;
+    }
+}
+TranslateService.decorators = [
+    { type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Injectable"] }
+];
+/** @nocollapse */
+TranslateService.ctorParameters = () => [
+    { type: TranslateStore },
+    { type: TranslateLoader },
+    { type: TranslateCompiler },
+    { type: TranslateParser },
+    { type: MissingTranslationHandler },
+    { type: Boolean, decorators: [{ type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Inject"], args: [USE_DEFAULT_LANG,] }] },
+    { type: Boolean, decorators: [{ type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Inject"], args: [USE_STORE,] }] },
+    { type: Boolean, decorators: [{ type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Inject"], args: [USE_EXTEND,] }] },
+    { type: String, decorators: [{ type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Inject"], args: [DEFAULT_LANGUAGE,] }] }
+];
+if (false) {}
+
+/**
+ * @fileoverview added by tsickle
+ * @suppress {checkTypes,extraRequire,missingOverride,missingReturn,unusedPrivateMembers,uselessCode} checked by tsc
+ */
+class TranslateDirective {
+    /**
+     * @param {?} translateService
+     * @param {?} element
+     * @param {?} _ref
+     */
+    constructor(translateService, element, _ref) {
+        this.translateService = translateService;
+        this.element = element;
+        this._ref = _ref;
+        // subscribe to onTranslationChange event, in case the translations of the current lang change
+        if (!this.onTranslationChangeSub) {
+            this.onTranslationChangeSub = this.translateService.onTranslationChange.subscribe((/**
+             * @param {?} event
+             * @return {?}
+             */
+            (event) => {
+                if (event.lang === this.translateService.currentLang) {
+                    this.checkNodes(true, event.translations);
+                }
+            }));
+        }
+        // subscribe to onLangChange event, in case the language changes
+        if (!this.onLangChangeSub) {
+            this.onLangChangeSub = this.translateService.onLangChange.subscribe((/**
+             * @param {?} event
+             * @return {?}
+             */
+            (event) => {
+                this.checkNodes(true, event.translations);
+            }));
+        }
+        // subscribe to onDefaultLangChange event, in case the default language changes
+        if (!this.onDefaultLangChangeSub) {
+            this.onDefaultLangChangeSub = this.translateService.onDefaultLangChange.subscribe((/**
+             * @param {?} event
+             * @return {?}
+             */
+            (event) => {
+                this.checkNodes(true);
+            }));
+        }
+    }
+    /**
+     * @param {?} key
+     * @return {?}
+     */
+    set translate(key) {
+        if (key) {
+            this.key = key;
+            this.checkNodes();
+        }
+    }
+    /**
+     * @param {?} params
+     * @return {?}
+     */
+    set translateParams(params) {
+        if (!equals(this.currentParams, params)) {
+            this.currentParams = params;
+            this.checkNodes(true);
+        }
+    }
+    /**
+     * @return {?}
+     */
+    ngAfterViewChecked() {
+        this.checkNodes();
+    }
+    /**
+     * @param {?=} forceUpdate
+     * @param {?=} translations
+     * @return {?}
+     */
+    checkNodes(forceUpdate = false, translations) {
+        /** @type {?} */
+        let nodes = this.element.nativeElement.childNodes;
+        // if the element is empty
+        if (!nodes.length) {
+            // we add the key as content
+            this.setContent(this.element.nativeElement, this.key);
+            nodes = this.element.nativeElement.childNodes;
+        }
+        for (let i = 0; i < nodes.length; ++i) {
+            /** @type {?} */
+            let node = nodes[i];
+            if (node.nodeType === 3) { // node type 3 is a text node
+                // node type 3 is a text node
+                /** @type {?} */
+                let key;
+                if (forceUpdate) {
+                    node.lastKey = null;
+                }
+                if (isDefined(node.lookupKey)) {
+                    key = node.lookupKey;
+                }
+                else if (this.key) {
+                    key = this.key;
+                }
+                else {
+                    /** @type {?} */
+                    let content = this.getContent(node);
+                    /** @type {?} */
+                    let trimmedContent = content.trim();
+                    if (trimmedContent.length) {
+                        node.lookupKey = trimmedContent;
+                        // we want to use the content as a key, not the translation value
+                        if (content !== node.currentValue) {
+                            key = trimmedContent;
+                            // the content was changed from the user, we'll use it as a reference if needed
+                            node.originalContent = content || node.originalContent;
+                        }
+                        else if (node.originalContent) { // the content seems ok, but the lang has changed
+                            // the current content is the translation, not the key, use the last real content as key
+                            key = node.originalContent.trim();
+                        }
+                        else if (content !== node.currentValue) {
+                            // we want to use the content as a key, not the translation value
+                            key = trimmedContent;
+                            // the content was changed from the user, we'll use it as a reference if needed
+                            node.originalContent = content || node.originalContent;
+                        }
+                    }
+                }
+                this.updateValue(key, node, translations);
+            }
+        }
+    }
+    /**
+     * @param {?} key
+     * @param {?} node
+     * @param {?} translations
+     * @return {?}
+     */
+    updateValue(key, node, translations) {
+        if (key) {
+            if (node.lastKey === key && this.lastParams === this.currentParams) {
+                return;
+            }
+            this.lastParams = this.currentParams;
+            /** @type {?} */
+            let onTranslation = (/**
+             * @param {?} res
+             * @return {?}
+             */
+            (res) => {
+                if (res !== key) {
+                    node.lastKey = key;
+                }
+                if (!node.originalContent) {
+                    node.originalContent = this.getContent(node);
+                }
+                node.currentValue = isDefined(res) ? res : (node.originalContent || key);
+                // we replace in the original content to preserve spaces that we might have trimmed
+                this.setContent(node, this.key ? node.currentValue : node.originalContent.replace(key, node.currentValue));
+                this._ref.markForCheck();
+            });
+            if (isDefined(translations)) {
+                /** @type {?} */
+                let res = this.translateService.getParsedResult(translations, key, this.currentParams);
+                if (Object(rxjs__WEBPACK_IMPORTED_MODULE_1__["isObservable"])(res)) {
+                    res.subscribe(onTranslation);
+                }
+                else {
+                    onTranslation(res);
+                }
+            }
+            else {
+                this.translateService.get(key, this.currentParams).subscribe(onTranslation);
+            }
+        }
+    }
+    /**
+     * @param {?} node
+     * @return {?}
+     */
+    getContent(node) {
+        return isDefined(node.textContent) ? node.textContent : node.data;
+    }
+    /**
+     * @param {?} node
+     * @param {?} content
+     * @return {?}
+     */
+    setContent(node, content) {
+        if (isDefined(node.textContent)) {
+            node.textContent = content;
+        }
+        else {
+            node.data = content;
+        }
+    }
+    /**
+     * @return {?}
+     */
+    ngOnDestroy() {
+        if (this.onLangChangeSub) {
+            this.onLangChangeSub.unsubscribe();
+        }
+        if (this.onDefaultLangChangeSub) {
+            this.onDefaultLangChangeSub.unsubscribe();
+        }
+        if (this.onTranslationChangeSub) {
+            this.onTranslationChangeSub.unsubscribe();
+        }
+    }
+}
+TranslateDirective.decorators = [
+    { type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Directive"], args: [{
+                selector: '[translate],[ngx-translate]'
+            },] }
+];
+/** @nocollapse */
+TranslateDirective.ctorParameters = () => [
+    { type: TranslateService },
+    { type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["ElementRef"] },
+    { type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["ChangeDetectorRef"] }
+];
+TranslateDirective.propDecorators = {
+    translate: [{ type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Input"] }],
+    translateParams: [{ type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Input"] }]
+};
+if (false) {}
+
+/**
+ * @fileoverview added by tsickle
+ * @suppress {checkTypes,extraRequire,missingOverride,missingReturn,unusedPrivateMembers,uselessCode} checked by tsc
+ */
+class TranslatePipe {
+    /**
+     * @param {?} translate
+     * @param {?} _ref
+     */
+    constructor(translate, _ref) {
+        this.translate = translate;
+        this._ref = _ref;
+        this.value = '';
+    }
+    /**
+     * @param {?} key
+     * @param {?=} interpolateParams
+     * @param {?=} translations
+     * @return {?}
+     */
+    updateValue(key, interpolateParams, translations) {
+        /** @type {?} */
+        let onTranslation = (/**
+         * @param {?} res
+         * @return {?}
+         */
+        (res) => {
+            this.value = res !== undefined ? res : key;
+            this.lastKey = key;
+            this._ref.markForCheck();
+        });
+        if (translations) {
+            /** @type {?} */
+            let res = this.translate.getParsedResult(translations, key, interpolateParams);
+            if (Object(rxjs__WEBPACK_IMPORTED_MODULE_1__["isObservable"])(res.subscribe)) {
+                res.subscribe(onTranslation);
+            }
+            else {
+                onTranslation(res);
+            }
+        }
+        this.translate.get(key, interpolateParams).subscribe(onTranslation);
+    }
+    /**
+     * @param {?} query
+     * @param {...?} args
+     * @return {?}
+     */
+    transform(query, ...args) {
+        if (!query || !query.length) {
+            return query;
+        }
+        // if we ask another time for the same key, return the last value
+        if (equals(query, this.lastKey) && equals(args, this.lastParams)) {
+            return this.value;
+        }
+        /** @type {?} */
+        let interpolateParams;
+        if (isDefined(args[0]) && args.length) {
+            if (typeof args[0] === 'string' && args[0].length) {
+                // we accept objects written in the template such as {n:1}, {'n':1}, {n:'v'}
+                // which is why we might need to change it to real JSON objects such as {"n":1} or {"n":"v"}
+                /** @type {?} */
+                let validArgs = args[0]
+                    .replace(/(\')?([a-zA-Z0-9_]+)(\')?(\s)?:/g, '"$2":')
+                    .replace(/:(\s)?(\')(.*?)(\')/g, ':"$3"');
+                try {
+                    interpolateParams = JSON.parse(validArgs);
+                }
+                catch (e) {
+                    throw new SyntaxError(`Wrong parameter in TranslatePipe. Expected a valid Object, received: ${args[0]}`);
+                }
+            }
+            else if (typeof args[0] === 'object' && !Array.isArray(args[0])) {
+                interpolateParams = args[0];
+            }
+        }
+        // store the query, in case it changes
+        this.lastKey = query;
+        // store the params, in case they change
+        this.lastParams = args;
+        // set the value
+        this.updateValue(query, interpolateParams);
+        // if there is a subscription to onLangChange, clean it
+        this._dispose();
+        // subscribe to onTranslationChange event, in case the translations change
+        if (!this.onTranslationChange) {
+            this.onTranslationChange = this.translate.onTranslationChange.subscribe((/**
+             * @param {?} event
+             * @return {?}
+             */
+            (event) => {
+                if (this.lastKey && event.lang === this.translate.currentLang) {
+                    this.lastKey = null;
+                    this.updateValue(query, interpolateParams, event.translations);
+                }
+            }));
+        }
+        // subscribe to onLangChange event, in case the language changes
+        if (!this.onLangChange) {
+            this.onLangChange = this.translate.onLangChange.subscribe((/**
+             * @param {?} event
+             * @return {?}
+             */
+            (event) => {
+                if (this.lastKey) {
+                    this.lastKey = null; // we want to make sure it doesn't return the same value until it's been updated
+                    this.updateValue(query, interpolateParams, event.translations);
+                }
+            }));
+        }
+        // subscribe to onDefaultLangChange event, in case the default language changes
+        if (!this.onDefaultLangChange) {
+            this.onDefaultLangChange = this.translate.onDefaultLangChange.subscribe((/**
+             * @return {?}
+             */
+            () => {
+                if (this.lastKey) {
+                    this.lastKey = null; // we want to make sure it doesn't return the same value until it's been updated
+                    this.updateValue(query, interpolateParams);
+                }
+            }));
+        }
+        return this.value;
+    }
+    /**
+     * Clean any existing subscription to change events
+     * @private
+     * @return {?}
+     */
+    _dispose() {
+        if (typeof this.onTranslationChange !== 'undefined') {
+            this.onTranslationChange.unsubscribe();
+            this.onTranslationChange = undefined;
+        }
+        if (typeof this.onLangChange !== 'undefined') {
+            this.onLangChange.unsubscribe();
+            this.onLangChange = undefined;
+        }
+        if (typeof this.onDefaultLangChange !== 'undefined') {
+            this.onDefaultLangChange.unsubscribe();
+            this.onDefaultLangChange = undefined;
+        }
+    }
+    /**
+     * @return {?}
+     */
+    ngOnDestroy() {
+        this._dispose();
+    }
+}
+TranslatePipe.decorators = [
+    { type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Injectable"] },
+    { type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Pipe"], args: [{
+                name: 'translate',
+                pure: false // required to update the value when the promise is resolved
+            },] }
+];
+/** @nocollapse */
+TranslatePipe.ctorParameters = () => [
+    { type: TranslateService },
+    { type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["ChangeDetectorRef"] }
+];
+if (false) {}
+
+/**
+ * @fileoverview added by tsickle
+ * @suppress {checkTypes,extraRequire,missingOverride,missingReturn,unusedPrivateMembers,uselessCode} checked by tsc
+ */
+/**
+ * @record
+ */
+function TranslateModuleConfig() { }
+if (false) {}
+class TranslateModule {
+    /**
+     * Use this method in your root module to provide the TranslateService
+     * @param {?=} config
+     * @return {?}
+     */
+    static forRoot(config = {}) {
+        return {
+            ngModule: TranslateModule,
+            providers: [
+                config.loader || { provide: TranslateLoader, useClass: TranslateFakeLoader },
+                config.compiler || { provide: TranslateCompiler, useClass: TranslateFakeCompiler },
+                config.parser || { provide: TranslateParser, useClass: TranslateDefaultParser },
+                config.missingTranslationHandler || { provide: MissingTranslationHandler, useClass: FakeMissingTranslationHandler },
+                TranslateStore,
+                { provide: USE_STORE, useValue: config.isolate },
+                { provide: USE_DEFAULT_LANG, useValue: config.useDefaultLang },
+                { provide: USE_EXTEND, useValue: config.extend },
+                { provide: DEFAULT_LANGUAGE, useValue: config.defaultLanguage },
+                TranslateService
+            ]
+        };
+    }
+    /**
+     * Use this method in your other (non root) modules to import the directive/pipe
+     * @param {?=} config
+     * @return {?}
+     */
+    static forChild(config = {}) {
+        return {
+            ngModule: TranslateModule,
+            providers: [
+                config.loader || { provide: TranslateLoader, useClass: TranslateFakeLoader },
+                config.compiler || { provide: TranslateCompiler, useClass: TranslateFakeCompiler },
+                config.parser || { provide: TranslateParser, useClass: TranslateDefaultParser },
+                config.missingTranslationHandler || { provide: MissingTranslationHandler, useClass: FakeMissingTranslationHandler },
+                { provide: USE_STORE, useValue: config.isolate },
+                { provide: USE_DEFAULT_LANG, useValue: config.useDefaultLang },
+                { provide: USE_EXTEND, useValue: config.extend },
+                { provide: DEFAULT_LANGUAGE, useValue: config.defaultLanguage },
+                TranslateService
+            ]
+        };
+    }
+}
+TranslateModule.decorators = [
+    { type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["NgModule"], args: [{
+                declarations: [
+                    TranslatePipe,
+                    TranslateDirective
+                ],
+                exports: [
+                    TranslatePipe,
+                    TranslateDirective
+                ]
+            },] }
+];
+
+/**
+ * @fileoverview added by tsickle
+ * @suppress {checkTypes,extraRequire,missingOverride,missingReturn,unusedPrivateMembers,uselessCode} checked by tsc
+ */
+
+
+//# sourceMappingURL=ngx-translate-core.js.map
+
+
+/***/ }),
+
+/***/ "./node_modules/@ngx-translate/http-loader/fesm2015/ngx-translate-http-loader.js":
+/*!***************************************************************************************!*\
+  !*** ./node_modules/@ngx-translate/http-loader/fesm2015/ngx-translate-http-loader.js ***!
+  \***************************************************************************************/
+/*! exports provided: TranslateHttpLoader */
+/***/ (function(module, __webpack_exports__, __webpack_require__) {
+
+"use strict";
+__webpack_require__.r(__webpack_exports__);
+/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "TranslateHttpLoader", function() { return TranslateHttpLoader; });
+/**
+ * @fileoverview added by tsickle
+ * @suppress {checkTypes,extraRequire,missingReturn,uselessCode} checked by tsc
+ */
+class TranslateHttpLoader {
+    /**
+     * @param {?} http
+     * @param {?=} prefix
+     * @param {?=} suffix
+     */
+    constructor(http, prefix = "/assets/i18n/", suffix = ".json") {
+        this.http = http;
+        this.prefix = prefix;
+        this.suffix = suffix;
+    }
+    /**
+     * Gets the translations from the server
+     * @param {?} lang
+     * @return {?}
+     */
+    getTranslation(lang) {
+        return this.http.get(`${this.prefix}${lang}${this.suffix}`);
+    }
+}
+
+/**
+ * @fileoverview added by tsickle
+ * @suppress {checkTypes,extraRequire,missingReturn,uselessCode} checked by tsc
+ */
+
+/**
+ * @fileoverview added by tsickle
+ * @suppress {checkTypes,extraRequire,missingReturn,uselessCode} checked by tsc
+ */
+
+
+
+//# sourceMappingURL=data:application/json;charset=utf-8;base64,eyJ2ZXJzaW9uIjozLCJmaWxlIjoibmd4LXRyYW5zbGF0ZS1odHRwLWxvYWRlci5qcy5tYXAiLCJzb3VyY2VzIjpbIm5nOi8vQG5neC10cmFuc2xhdGUvaHR0cC1sb2FkZXIvbGliL2h0dHAtbG9hZGVyLnRzIl0sInNvdXJjZXNDb250ZW50IjpbImltcG9ydCB7SHR0cENsaWVudH0gZnJvbSBcIkBhbmd1bGFyL2NvbW1vbi9odHRwXCI7XG5pbXBvcnQge1RyYW5zbGF0ZUxvYWRlcn0gZnJvbSBcIkBuZ3gtdHJhbnNsYXRlL2NvcmVcIjtcbmltcG9ydCB7T2JzZXJ2YWJsZX0gZnJvbSAncnhqcyc7XG5cbmV4cG9ydCBjbGFzcyBUcmFuc2xhdGVIdHRwTG9hZGVyIGltcGxlbWVudHMgVHJhbnNsYXRlTG9hZGVyIHtcbiAgY29uc3RydWN0b3IocHJpdmF0ZSBodHRwOiBIdHRwQ2xpZW50LCBwdWJsaWMgcHJlZml4OiBzdHJpbmcgPSBcIi9hc3NldHMvaTE4bi9cIiwgcHVibGljIHN1ZmZpeDogc3RyaW5nID0gXCIuanNvblwiKSB7fVxuXG4gIC8qKlxuICAgKiBHZXRzIHRoZSB0cmFuc2xhdGlvbnMgZnJvbSB0aGUgc2VydmVyXG4gICAqL1xuICBwdWJsaWMgZ2V0VHJhbnNsYXRpb24obGFuZzogc3RyaW5nKTogT2JzZXJ2YWJsZTxPYmplY3Q+IHtcbiAgICByZXR1cm4gdGhpcy5odHRwLmdldChgJHt0aGlzLnByZWZpeH0ke2xhbmd9JHt0aGlzLnN1ZmZpeH1gKTtcbiAgfVxufVxuIl0sIm5hbWVzIjpbXSwibWFwcGluZ3MiOiI7Ozs7QUFJQSxNQUFhLG1CQUFtQjs7Ozs7O0lBQzlCLFlBQW9CLElBQWdCLEVBQVMsU0FBaUIsZUFBZSxFQUFTLFNBQWlCLE9BQU87UUFBMUYsU0FBSSxHQUFKLElBQUksQ0FBWTtRQUFTLFdBQU0sR0FBTixNQUFNLENBQTBCO1FBQVMsV0FBTSxHQUFOLE1BQU0sQ0FBa0I7S0FBSTs7Ozs7O0lBSzNHLGNBQWMsQ0FBQyxJQUFZO1FBQ2hDLE9BQU8sSUFBSSxDQUFDLElBQUksQ0FBQyxHQUFHLENBQUMsR0FBRyxJQUFJLENBQUMsTUFBTSxHQUFHLElBQUksR0FBRyxJQUFJLENBQUMsTUFBTSxFQUFFLENBQUMsQ0FBQztLQUM3RDtDQUNGOzs7Ozs7Ozs7Ozs7OzsifQ==
 
 /***/ }),
 
@@ -177067,6 +182843,592 @@ exports.LocalZone = LocalZone;
 exports.Settings = Settings;
 exports.Zone = Zone;
 //# sourceMappingURL=luxon.js.map
+
+
+/***/ }),
+
+/***/ "./node_modules/ng-http-loader/fesm2015/ng-http-loader.js":
+/*!****************************************************************!*\
+  !*** ./node_modules/ng-http-loader/fesm2015/ng-http-loader.js ***!
+  \****************************************************************/
+/*! exports provided: AbstractLoader, NgHttpLoaderComponent, NgHttpLoaderModule, PendingRequestsInterceptor, PendingRequestsInterceptorProvider, SPINKIT_COMPONENTS, SkChasingDotsComponent, SkCubeGridComponent, SkDoubleBounceComponent, SkRotatingPlaneComponent, SkSpinnerPulseComponent, SkThreeBounceComponent, SkWanderingCubesComponent, SkWaveComponent, Spinkit, SpinnerVisibilityService */
+/***/ (function(module, __webpack_exports__, __webpack_require__) {
+
+"use strict";
+__webpack_require__.r(__webpack_exports__);
+/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "AbstractLoader", function() { return AbstractLoader; });
+/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "NgHttpLoaderComponent", function() { return NgHttpLoaderComponent; });
+/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "NgHttpLoaderModule", function() { return NgHttpLoaderModule; });
+/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "PendingRequestsInterceptor", function() { return PendingRequestsInterceptor; });
+/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "PendingRequestsInterceptorProvider", function() { return PendingRequestsInterceptorProvider; });
+/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "SPINKIT_COMPONENTS", function() { return SPINKIT_COMPONENTS; });
+/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "SkChasingDotsComponent", function() { return SkChasingDotsComponent; });
+/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "SkCubeGridComponent", function() { return SkCubeGridComponent; });
+/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "SkDoubleBounceComponent", function() { return SkDoubleBounceComponent; });
+/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "SkRotatingPlaneComponent", function() { return SkRotatingPlaneComponent; });
+/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "SkSpinnerPulseComponent", function() { return SkSpinnerPulseComponent; });
+/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "SkThreeBounceComponent", function() { return SkThreeBounceComponent; });
+/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "SkWanderingCubesComponent", function() { return SkWanderingCubesComponent; });
+/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "SkWaveComponent", function() { return SkWaveComponent; });
+/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "Spinkit", function() { return Spinkit; });
+/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "SpinnerVisibilityService", function() { return SpinnerVisibilityService; });
+/* harmony import */ var _angular_core__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! @angular/core */ "./node_modules/@angular/core/fesm2015/core.js");
+/* harmony import */ var rxjs__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! rxjs */ "./node_modules/rxjs/_esm2015/index.js");
+/* harmony import */ var rxjs_operators__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! rxjs/operators */ "./node_modules/rxjs/_esm2015/operators/index.js");
+/* harmony import */ var _angular_common_http__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! @angular/common/http */ "./node_modules/@angular/common/fesm2015/http.js");
+/* harmony import */ var _angular_common__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! @angular/common */ "./node_modules/@angular/common/fesm2015/common.js");
+
+
+
+
+
+
+/**
+ * @fileoverview added by tsickle
+ * @suppress {checkTypes,extraRequire,missingOverride,missingReturn,unusedPrivateMembers,uselessCode} checked by tsc
+ */
+/**
+ * @abstract
+ */
+class AbstractLoader {
+}
+AbstractLoader.propDecorators = {
+    backgroundColor: [{ type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Input"] }]
+};
+
+/**
+ * @fileoverview added by tsickle
+ * @suppress {checkTypes,extraRequire,missingOverride,missingReturn,unusedPrivateMembers,uselessCode} checked by tsc
+ */
+class SkChasingDotsComponent extends AbstractLoader {
+}
+SkChasingDotsComponent.decorators = [
+    { type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Component"], args: [{
+                selector: 'sk-chasing-dots',
+                template: "<!--\nCopyright (c) 2015 Tobias Ahlin\n\nPermission is hereby granted, free of charge, to any person obtaining a copy of\nthis software and associated documentation files (the \"Software\"), to deal in\nthe Software without restriction, including without limitation the rights to\nuse, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of\nthe Software, and to permit persons to whom the Software is furnished to do so,\nsubject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS\nFOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR\nCOPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER\nIN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN\nCONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.\n-->\n\n<div class=\"sk-chasing-dots\" [class.colored]=\"!backgroundColor\">\n    <div class=\"sk-child sk-dot1\" [style.background-color]='backgroundColor'></div>\n    <div class=\"sk-child sk-dot2\" [style.background-color]='backgroundColor'></div>\n</div>\n",
+                styles: [".sk-chasing-dots{top:50%;margin:auto;width:40px;height:40px;position:relative;text-align:center;-webkit-animation:2s linear infinite sk-chasingDotsRotate;animation:2s linear infinite sk-chasingDotsRotate}.sk-chasing-dots .sk-child{width:60%;height:60%;display:inline-block;position:absolute;top:0;border-radius:100%;-webkit-animation:2s ease-in-out infinite sk-chasingDotsBounce;animation:2s ease-in-out infinite sk-chasingDotsBounce}.sk-chasing-dots .sk-dot2{top:auto;bottom:0;-webkit-animation-delay:-1s;animation-delay:-1s}@-webkit-keyframes sk-chasingDotsRotate{100%{-webkit-transform:rotate(360deg);transform:rotate(360deg)}}@keyframes sk-chasingDotsRotate{100%{-webkit-transform:rotate(360deg);transform:rotate(360deg)}}@-webkit-keyframes sk-chasingDotsBounce{0%,100%{-webkit-transform:scale(0);transform:scale(0)}50%{-webkit-transform:scale(1);transform:scale(1)}}@keyframes sk-chasingDotsBounce{0%,100%{-webkit-transform:scale(0);transform:scale(0)}50%{-webkit-transform:scale(1);transform:scale(1)}}"]
+            }] }
+];
+
+/**
+ * @fileoverview added by tsickle
+ * @suppress {checkTypes,extraRequire,missingOverride,missingReturn,unusedPrivateMembers,uselessCode} checked by tsc
+ */
+class SkCubeGridComponent extends AbstractLoader {
+}
+SkCubeGridComponent.decorators = [
+    { type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Component"], args: [{
+                selector: 'sk-cube-grid',
+                template: "<!--\nCopyright (c) 2015 Tobias Ahlin\n\nPermission is hereby granted, free of charge, to any person obtaining a copy of\nthis software and associated documentation files (the \"Software\"), to deal in\nthe Software without restriction, including without limitation the rights to\nuse, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of\nthe Software, and to permit persons to whom the Software is furnished to do so,\nsubject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS\nFOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR\nCOPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER\nIN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN\nCONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.\n-->\n\n<div class=\"sk-cube-grid\" [class.colored]=\"!backgroundColor\">\n    <div class=\"sk-cube sk-cube1\" [style.background-color]='backgroundColor'></div>\n    <div class=\"sk-cube sk-cube2\" [style.background-color]='backgroundColor'></div>\n    <div class=\"sk-cube sk-cube3\" [style.background-color]='backgroundColor'></div>\n    <div class=\"sk-cube sk-cube4\" [style.background-color]='backgroundColor'></div>\n    <div class=\"sk-cube sk-cube5\" [style.background-color]='backgroundColor'></div>\n    <div class=\"sk-cube sk-cube6\" [style.background-color]='backgroundColor'></div>\n    <div class=\"sk-cube sk-cube7\" [style.background-color]='backgroundColor'></div>\n    <div class=\"sk-cube sk-cube8\" [style.background-color]='backgroundColor'></div>\n    <div class=\"sk-cube sk-cube9\" [style.background-color]='backgroundColor'></div>\n</div>\n",
+                styles: [".sk-cube-grid{position:relative;top:50%;width:40px;height:40px;margin:auto}.sk-cube-grid .sk-cube{width:33.33%;height:33.33%;float:left;-webkit-animation:1.3s ease-in-out infinite sk-cubeGridScaleDelay;animation:1.3s ease-in-out infinite sk-cubeGridScaleDelay}.sk-cube-grid .sk-cube1{-webkit-animation-delay:.2s;animation-delay:.2s}.sk-cube-grid .sk-cube2{-webkit-animation-delay:.3s;animation-delay:.3s}.sk-cube-grid .sk-cube3{-webkit-animation-delay:.4s;animation-delay:.4s}.sk-cube-grid .sk-cube4{-webkit-animation-delay:.1s;animation-delay:.1s}.sk-cube-grid .sk-cube5{-webkit-animation-delay:.2s;animation-delay:.2s}.sk-cube-grid .sk-cube6{-webkit-animation-delay:.3s;animation-delay:.3s}.sk-cube-grid .sk-cube7{-webkit-animation-delay:0s;animation-delay:0s}.sk-cube-grid .sk-cube8{-webkit-animation-delay:.1s;animation-delay:.1s}.sk-cube-grid .sk-cube9{-webkit-animation-delay:.2s;animation-delay:.2s}@-webkit-keyframes sk-cubeGridScaleDelay{0%,100%,70%{-webkit-transform:scale3D(1,1,1);transform:scale3D(1,1,1)}35%{-webkit-transform:scale3D(0,0,1);transform:scale3D(0,0,1)}}@keyframes sk-cubeGridScaleDelay{0%,100%,70%{-webkit-transform:scale3D(1,1,1);transform:scale3D(1,1,1)}35%{-webkit-transform:scale3D(0,0,1);transform:scale3D(0,0,1)}}"]
+            }] }
+];
+
+/**
+ * @fileoverview added by tsickle
+ * @suppress {checkTypes,extraRequire,missingOverride,missingReturn,unusedPrivateMembers,uselessCode} checked by tsc
+ */
+class SkDoubleBounceComponent extends AbstractLoader {
+}
+SkDoubleBounceComponent.decorators = [
+    { type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Component"], args: [{
+                selector: 'sk-double-bounce',
+                template: "<!--\nCopyright (c) 2015 Tobias Ahlin\n\nPermission is hereby granted, free of charge, to any person obtaining a copy of\nthis software and associated documentation files (the \"Software\"), to deal in\nthe Software without restriction, including without limitation the rights to\nuse, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of\nthe Software, and to permit persons to whom the Software is furnished to do so,\nsubject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS\nFOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR\nCOPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER\nIN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN\nCONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.\n-->\n\n<div class=\"sk-double-bounce\" [class.colored]=\"!backgroundColor\">\n    <div class=\"sk-child sk-double-bounce1\" [style.background-color]='backgroundColor'></div>\n    <div class=\"sk-child sk-double-bounce2\" [style.background-color]='backgroundColor'></div>\n</div>\n",
+                styles: [".sk-double-bounce{top:50%;width:40px;height:40px;position:relative;margin:auto}.sk-double-bounce .sk-child{width:100%;height:100%;border-radius:50%;background-color:#333;opacity:.6;position:absolute;top:0;left:0;-webkit-animation:2s ease-in-out infinite sk-doubleBounce;animation:2s ease-in-out infinite sk-doubleBounce}.sk-double-bounce .sk-double-bounce2{-webkit-animation-delay:-1s;animation-delay:-1s}@-webkit-keyframes sk-doubleBounce{0%,100%{-webkit-transform:scale(0);transform:scale(0)}50%{-webkit-transform:scale(1);transform:scale(1)}}@keyframes sk-doubleBounce{0%,100%{-webkit-transform:scale(0);transform:scale(0)}50%{-webkit-transform:scale(1);transform:scale(1)}}"]
+            }] }
+];
+
+/**
+ * @fileoverview added by tsickle
+ * @suppress {checkTypes,extraRequire,missingOverride,missingReturn,unusedPrivateMembers,uselessCode} checked by tsc
+ */
+class SkRotatingPlaneComponent extends AbstractLoader {
+}
+SkRotatingPlaneComponent.decorators = [
+    { type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Component"], args: [{
+                selector: 'sk-rotating-plane',
+                template: "<!--\nCopyright (c) 2015 Tobias Ahlin\n\nPermission is hereby granted, free of charge, to any person obtaining a copy of\nthis software and associated documentation files (the \"Software\"), to deal in\nthe Software without restriction, including without limitation the rights to\nuse, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of\nthe Software, and to permit persons to whom the Software is furnished to do so,\nsubject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS\nFOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR\nCOPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER\nIN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN\nCONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.\n-->\n\n<div class=\"sk-rotating-plane colored-parent\" [style.background-color]='backgroundColor'></div>\n",
+                styles: [".sk-rotating-plane{position:relative;top:50%;width:40px;height:40px;margin:auto;-webkit-animation:1.2s ease-in-out infinite sk-rotatePlane;animation:1.2s ease-in-out infinite sk-rotatePlane}@-webkit-keyframes sk-rotatePlane{0%{-webkit-transform:perspective(120px) rotateX(0) rotateY(0);transform:perspective(120px) rotateX(0) rotateY(0)}50%{-webkit-transform:perspective(120px) rotateX(-180.1deg) rotateY(0);transform:perspective(120px) rotateX(-180.1deg) rotateY(0)}100%{-webkit-transform:perspective(120px) rotateX(-180deg) rotateY(-179.9deg);transform:perspective(120px) rotateX(-180deg) rotateY(-179.9deg)}}@keyframes sk-rotatePlane{0%{-webkit-transform:perspective(120px) rotateX(0) rotateY(0);transform:perspective(120px) rotateX(0) rotateY(0)}50%{-webkit-transform:perspective(120px) rotateX(-180.1deg) rotateY(0);transform:perspective(120px) rotateX(-180.1deg) rotateY(0)}100%{-webkit-transform:perspective(120px) rotateX(-180deg) rotateY(-179.9deg);transform:perspective(120px) rotateX(-180deg) rotateY(-179.9deg)}}"]
+            }] }
+];
+
+/**
+ * @fileoverview added by tsickle
+ * @suppress {checkTypes,extraRequire,missingOverride,missingReturn,unusedPrivateMembers,uselessCode} checked by tsc
+ */
+class SkSpinnerPulseComponent extends AbstractLoader {
+}
+SkSpinnerPulseComponent.decorators = [
+    { type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Component"], args: [{
+                selector: 'sk-spinner-pulse',
+                template: "<!--\nCopyright (c) 2015 Tobias Ahlin\n\nPermission is hereby granted, free of charge, to any person obtaining a copy of\nthis software and associated documentation files (the \"Software\"), to deal in\nthe Software without restriction, including without limitation the rights to\nuse, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of\nthe Software, and to permit persons to whom the Software is furnished to do so,\nsubject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS\nFOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR\nCOPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER\nIN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN\nCONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.\n-->\n\n<div class=\"sk-spinner sk-spinner-pulse colored-parent\" [style.background-color]='backgroundColor'></div>\n",
+                styles: [".sk-spinner-pulse{position:relative;top:50%;width:40px;height:40px;margin:auto;border-radius:100%;-webkit-animation:1s ease-in-out infinite sk-pulseScaleOut;animation:1s ease-in-out infinite sk-pulseScaleOut}@-webkit-keyframes sk-pulseScaleOut{0%{-webkit-transform:scale(0);transform:scale(0)}100%{-webkit-transform:scale(1);transform:scale(1);opacity:0}}@keyframes sk-pulseScaleOut{0%{-webkit-transform:scale(0);transform:scale(0)}100%{-webkit-transform:scale(1);transform:scale(1);opacity:0}}"]
+            }] }
+];
+
+/**
+ * @fileoverview added by tsickle
+ * @suppress {checkTypes,extraRequire,missingOverride,missingReturn,unusedPrivateMembers,uselessCode} checked by tsc
+ */
+class SkThreeBounceComponent extends AbstractLoader {
+}
+SkThreeBounceComponent.decorators = [
+    { type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Component"], args: [{
+                selector: 'sk-three-bounce',
+                template: "<!--\nCopyright (c) 2015 Tobias Ahlin\n\nPermission is hereby granted, free of charge, to any person obtaining a copy of\nthis software and associated documentation files (the \"Software\"), to deal in\nthe Software without restriction, including without limitation the rights to\nuse, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of\nthe Software, and to permit persons to whom the Software is furnished to do so,\nsubject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS\nFOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR\nCOPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER\nIN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN\nCONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.\n-->\n\n<div class=\"sk-three-bounce\" [class.colored]=\"!backgroundColor\">\n    <div class=\"sk-child sk-bounce1\" [style.background-color]='backgroundColor'></div>\n    <div class=\"sk-child sk-bounce2\" [style.background-color]='backgroundColor'></div>\n    <div class=\"sk-child sk-bounce3\" [style.background-color]='backgroundColor'></div>\n</div>\n",
+                styles: [".sk-three-bounce{top:50%;position:relative;margin:auto;width:80px;text-align:center}.sk-three-bounce .sk-child{width:20px;height:20px;border-radius:100%;display:inline-block;-webkit-animation:1.4s ease-in-out infinite both sk-three-bounce;animation:1.4s ease-in-out infinite both sk-three-bounce}.sk-three-bounce .sk-bounce1{-webkit-animation-delay:-.32s;animation-delay:-.32s}.sk-three-bounce .sk-bounce2{-webkit-animation-delay:-.16s;animation-delay:-.16s}@-webkit-keyframes sk-three-bounce{0%,100%,80%{-webkit-transform:scale(0);transform:scale(0)}40%{-webkit-transform:scale(1);transform:scale(1)}}@keyframes sk-three-bounce{0%,100%,80%{-webkit-transform:scale(0);transform:scale(0)}40%{-webkit-transform:scale(1);transform:scale(1)}}"]
+            }] }
+];
+
+/**
+ * @fileoverview added by tsickle
+ * @suppress {checkTypes,extraRequire,missingOverride,missingReturn,unusedPrivateMembers,uselessCode} checked by tsc
+ */
+class SkWanderingCubesComponent extends AbstractLoader {
+}
+SkWanderingCubesComponent.decorators = [
+    { type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Component"], args: [{
+                selector: 'sk-wandering-cubes',
+                template: "<!--\nCopyright (c) 2015 Tobias Ahlin\n\nPermission is hereby granted, free of charge, to any person obtaining a copy of\nthis software and associated documentation files (the \"Software\"), to deal in\nthe Software without restriction, including without limitation the rights to\nuse, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of\nthe Software, and to permit persons to whom the Software is furnished to do so,\nsubject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS\nFOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR\nCOPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER\nIN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN\nCONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.\n-->\n\n<div class=\"sk-wandering-cubes\" [class.colored]=\"!backgroundColor\">\n    <div class=\"sk-cube sk-cube1\" [style.background-color]='backgroundColor'></div>\n    <div class=\"sk-cube sk-cube2\" [style.background-color]='backgroundColor'></div>\n</div>\n",
+                styles: [".sk-wandering-cubes{top:50%;margin:auto;width:40px;height:40px;position:relative}.sk-wandering-cubes .sk-cube{width:10px;height:10px;position:absolute;top:0;left:0;-webkit-animation:1.8s ease-in-out -1.8s infinite both sk-wanderingCube;animation:1.8s ease-in-out -1.8s infinite both sk-wanderingCube}.sk-wandering-cubes .sk-cube2{-webkit-animation-delay:-.9s;animation-delay:-.9s}@-webkit-keyframes sk-wanderingCube{0%{-webkit-transform:rotate(0);transform:rotate(0)}25%{-webkit-transform:translateX(30px) rotate(-90deg) scale(.5);transform:translateX(30px) rotate(-90deg) scale(.5)}50%{-webkit-transform:translateX(30px) translateY(30px) rotate(-179deg);transform:translateX(30px) translateY(30px) rotate(-179deg)}50.1%{-webkit-transform:translateX(30px) translateY(30px) rotate(-180deg);transform:translateX(30px) translateY(30px) rotate(-180deg)}75%{-webkit-transform:translateX(0) translateY(30px) rotate(-270deg) scale(.5);transform:translateX(0) translateY(30px) rotate(-270deg) scale(.5)}100%{-webkit-transform:rotate(-360deg);transform:rotate(-360deg)}}@keyframes sk-wanderingCube{0%{-webkit-transform:rotate(0);transform:rotate(0)}25%{-webkit-transform:translateX(30px) rotate(-90deg) scale(.5);transform:translateX(30px) rotate(-90deg) scale(.5)}50%{-webkit-transform:translateX(30px) translateY(30px) rotate(-179deg);transform:translateX(30px) translateY(30px) rotate(-179deg)}50.1%{-webkit-transform:translateX(30px) translateY(30px) rotate(-180deg);transform:translateX(30px) translateY(30px) rotate(-180deg)}75%{-webkit-transform:translateX(0) translateY(30px) rotate(-270deg) scale(.5);transform:translateX(0) translateY(30px) rotate(-270deg) scale(.5)}100%{-webkit-transform:rotate(-360deg);transform:rotate(-360deg)}}"]
+            }] }
+];
+
+/**
+ * @fileoverview added by tsickle
+ * @suppress {checkTypes,extraRequire,missingOverride,missingReturn,unusedPrivateMembers,uselessCode} checked by tsc
+ */
+class SkWaveComponent extends AbstractLoader {
+}
+SkWaveComponent.decorators = [
+    { type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Component"], args: [{
+                selector: 'sk-wave',
+                template: "<!--\nCopyright (c) 2015 Tobias Ahlin\n\nPermission is hereby granted, free of charge, to any person obtaining a copy of\nthis software and associated documentation files (the \"Software\"), to deal in\nthe Software without restriction, including without limitation the rights to\nuse, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of\nthe Software, and to permit persons to whom the Software is furnished to do so,\nsubject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS\nFOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR\nCOPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER\nIN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN\nCONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.\n-->\n\n<div class=\"sk-wave\" [class.colored]=\"!backgroundColor\">\n    <div class=\"sk-rect sk-rect1\" [style.background-color]='backgroundColor'></div>\n    <div class=\"sk-rect sk-rect2\" [style.background-color]='backgroundColor'></div>\n    <div class=\"sk-rect sk-rect3\" [style.background-color]='backgroundColor'></div>\n    <div class=\"sk-rect sk-rect4\" [style.background-color]='backgroundColor'></div>\n    <div class=\"sk-rect sk-rect5\" [style.background-color]='backgroundColor'></div>\n</div>\n",
+                styles: [".sk-wave{position:relative;top:50%;margin:auto;width:50px;height:40px;text-align:center;font-size:10px}.sk-wave .sk-rect{float:left;margin-right:1px;height:100%;width:6px;display:inline-block;-webkit-animation:1.2s ease-in-out infinite sk-waveStretchDelay;animation:1.2s ease-in-out infinite sk-waveStretchDelay}.sk-wave .sk-rect1{-webkit-animation-delay:-1.2s;animation-delay:-1.2s}.sk-wave .sk-rect2{-webkit-animation-delay:-1.1s;animation-delay:-1.1s}.sk-wave .sk-rect3{-webkit-animation-delay:-1s;animation-delay:-1s}.sk-wave .sk-rect4{-webkit-animation-delay:-.9s;animation-delay:-.9s}.sk-wave .sk-rect5{-webkit-animation-delay:-.8s;animation-delay:-.8s}@-webkit-keyframes sk-waveStretchDelay{0%,100%,40%{-webkit-transform:scaleY(.4);transform:scaleY(.4)}20%{-webkit-transform:scaleY(1);transform:scaleY(1)}}@keyframes sk-waveStretchDelay{0%,100%,40%{-webkit-transform:scaleY(.4);transform:scaleY(.4)}20%{-webkit-transform:scaleY(1);transform:scaleY(1)}}"]
+            }] }
+];
+
+/**
+ * @fileoverview added by tsickle
+ * @suppress {checkTypes,extraRequire,missingOverride,missingReturn,unusedPrivateMembers,uselessCode} checked by tsc
+ */
+class PendingRequestsInterceptor {
+    constructor() {
+        this._pendingRequests = 0;
+        this._pendingRequestsStatus$ = new rxjs__WEBPACK_IMPORTED_MODULE_1__["ReplaySubject"](1);
+        this._filteredUrlPatterns = [];
+        this._filteredMethods = [];
+        this._filteredHeaders = [];
+    }
+    /**
+     * @return {?}
+     */
+    get pendingRequestsStatus$() {
+        return this._pendingRequestsStatus$.asObservable();
+    }
+    /**
+     * @return {?}
+     */
+    get pendingRequests() {
+        return this._pendingRequests;
+    }
+    /**
+     * @return {?}
+     */
+    get filteredUrlPatterns() {
+        return this._filteredUrlPatterns;
+    }
+    /**
+     * @param {?} httpMethods
+     * @return {?}
+     */
+    set filteredMethods(httpMethods) {
+        this._filteredMethods = httpMethods;
+    }
+    /**
+     * @param {?} value
+     * @return {?}
+     */
+    set filteredHeaders(value) {
+        this._filteredHeaders = value;
+    }
+    /**
+     * @param {?} value
+     * @return {?}
+     */
+    set forceByPass(value) {
+        this._forceByPass = value;
+    }
+    /**
+     * @private
+     * @param {?} url
+     * @return {?}
+     */
+    shouldBypassUrl(url) {
+        return this._filteredUrlPatterns.some((/**
+         * @param {?} e
+         * @return {?}
+         */
+        e => {
+            return e.test(url);
+        }));
+    }
+    /**
+     * @private
+     * @param {?} req
+     * @return {?}
+     */
+    shouldBypassMethod(req) {
+        return this._filteredMethods.some((/**
+         * @param {?} e
+         * @return {?}
+         */
+        e => {
+            return e.toUpperCase() === req.method.toUpperCase();
+        }));
+    }
+    /**
+     * @private
+     * @param {?} req
+     * @return {?}
+     */
+    shouldBypassHeader(req) {
+        return this._filteredHeaders.some((/**
+         * @param {?} e
+         * @return {?}
+         */
+        e => {
+            return req.headers.has(e);
+        }));
+    }
+    /**
+     * @private
+     * @param {?} req
+     * @return {?}
+     */
+    shouldBypass(req) {
+        return this._forceByPass
+            || this.shouldBypassUrl(req.urlWithParams)
+            || this.shouldBypassMethod(req)
+            || this.shouldBypassHeader(req);
+    }
+    /**
+     * @param {?} req
+     * @param {?} next
+     * @return {?}
+     */
+    intercept(req, next) {
+        /** @type {?} */
+        const shouldBypass = this.shouldBypass(req);
+        if (!shouldBypass) {
+            this._pendingRequests++;
+            if (1 === this._pendingRequests) {
+                this._pendingRequestsStatus$.next(true);
+            }
+        }
+        return next.handle(req).pipe(Object(rxjs_operators__WEBPACK_IMPORTED_MODULE_2__["finalize"])((/**
+         * @return {?}
+         */
+        () => {
+            if (!shouldBypass) {
+                this._pendingRequests--;
+                if (0 === this._pendingRequests) {
+                    this._pendingRequestsStatus$.next(false);
+                }
+            }
+        })));
+    }
+}
+PendingRequestsInterceptor.decorators = [
+    { type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Injectable"], args: [{
+                providedIn: 'root'
+            },] }
+];
+/** @nocollapse */ PendingRequestsInterceptor.ngInjectableDef = Object(_angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵdefineInjectable"])({ factory: function PendingRequestsInterceptor_Factory() { return new PendingRequestsInterceptor(); }, token: PendingRequestsInterceptor, providedIn: "root" });
+/** @type {?} */
+const PendingRequestsInterceptorProvider = [{
+        provide: _angular_common_http__WEBPACK_IMPORTED_MODULE_3__["HTTP_INTERCEPTORS"],
+        useExisting: PendingRequestsInterceptor,
+        multi: true
+    }];
+
+/**
+ * @fileoverview added by tsickle
+ * @suppress {checkTypes,extraRequire,missingOverride,missingReturn,unusedPrivateMembers,uselessCode} checked by tsc
+ */
+class SpinnerVisibilityService {
+    /**
+     * @param {?} pendingRequestsInterceptor
+     */
+    constructor(pendingRequestsInterceptor) {
+        this.pendingRequestsInterceptor = pendingRequestsInterceptor;
+        this._visibility$ = new rxjs__WEBPACK_IMPORTED_MODULE_1__["ReplaySubject"](1);
+    }
+    /**
+     * @return {?}
+     */
+    get visibility$() {
+        return this._visibility$.asObservable();
+    }
+    /**
+     * @return {?}
+     */
+    show() {
+        this.pendingRequestsInterceptor.forceByPass = true;
+        this._visibility$.next(true);
+    }
+    /**
+     * @return {?}
+     */
+    hide() {
+        this._visibility$.next(false);
+        this.pendingRequestsInterceptor.forceByPass = false;
+    }
+}
+SpinnerVisibilityService.decorators = [
+    { type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Injectable"], args: [{
+                providedIn: 'root'
+            },] }
+];
+/** @nocollapse */
+SpinnerVisibilityService.ctorParameters = () => [
+    { type: PendingRequestsInterceptor }
+];
+/** @nocollapse */ SpinnerVisibilityService.ngInjectableDef = Object(_angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵdefineInjectable"])({ factory: function SpinnerVisibilityService_Factory() { return new SpinnerVisibilityService(Object(_angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵinject"])(PendingRequestsInterceptor)); }, token: SpinnerVisibilityService, providedIn: "root" });
+
+/**
+ * @fileoverview added by tsickle
+ * @suppress {checkTypes,extraRequire,missingOverride,missingReturn,unusedPrivateMembers,uselessCode} checked by tsc
+ */
+/** @type {?} */
+const Spinkit = {
+    skChasingDots: 'sk-chasing-dots',
+    skCubeGrid: 'sk-cube-grid',
+    skDoubleBounce: 'sk-double-bounce',
+    skRotatingPlane: 'sk-rotationg-plane',
+    skSpinnerPulse: 'sk-spinner-pulse',
+    skThreeBounce: 'sk-three-bounce',
+    skWanderingCubes: 'sk-wandering-cubes',
+    skWave: 'sk-wave',
+};
+/** @type {?} */
+const SPINKIT_COMPONENTS = [
+    SkCubeGridComponent,
+    SkChasingDotsComponent,
+    SkDoubleBounceComponent,
+    SkRotatingPlaneComponent,
+    SkSpinnerPulseComponent,
+    SkThreeBounceComponent,
+    SkWanderingCubesComponent,
+    SkWaveComponent,
+];
+
+/**
+ * @fileoverview added by tsickle
+ * @suppress {checkTypes,extraRequire,missingOverride,missingReturn,unusedPrivateMembers,uselessCode} checked by tsc
+ */
+class NgHttpLoaderComponent {
+    /**
+     * @param {?} pendingRequestsInterceptor
+     * @param {?} spinnerVisibility
+     */
+    constructor(pendingRequestsInterceptor, spinnerVisibility) {
+        this.pendingRequestsInterceptor = pendingRequestsInterceptor;
+        this.spinnerVisibility = spinnerVisibility;
+        this.spinkit = Spinkit;
+        this.visibleUntil = Date.now();
+        this.backdrop = true;
+        this.debounceDelay = 0;
+        this.entryComponent = null;
+        this.extraDuration = 0;
+        this.filteredHeaders = [];
+        this.filteredMethods = [];
+        this.filteredUrlPatterns = [];
+        this.minDuration = 0;
+        this.opacity = '.7';
+        this.spinner = Spinkit.skWave;
+    }
+    /**
+     * @private
+     * @return {?}
+     */
+    initIsvisibleObservable() {
+        const [showSpinner$, hideSpinner$] = Object(rxjs__WEBPACK_IMPORTED_MODULE_1__["partition"])(this.pendingRequestsInterceptor.pendingRequestsStatus$, (/**
+         * @param {?} h
+         * @return {?}
+         */
+        h => h));
+        this.isVisible$ = Object(rxjs__WEBPACK_IMPORTED_MODULE_1__["merge"])(this.pendingRequestsInterceptor.pendingRequestsStatus$
+            .pipe(Object(rxjs_operators__WEBPACK_IMPORTED_MODULE_2__["switchMap"])((/**
+         * @return {?}
+         */
+        () => showSpinner$.pipe(Object(rxjs_operators__WEBPACK_IMPORTED_MODULE_2__["debounce"])((/**
+         * @return {?}
+         */
+        () => Object(rxjs__WEBPACK_IMPORTED_MODULE_1__["timer"])(this.debounceDelay))))))), showSpinner$
+            .pipe(Object(rxjs_operators__WEBPACK_IMPORTED_MODULE_2__["switchMap"])((/**
+         * @return {?}
+         */
+        () => hideSpinner$.pipe(Object(rxjs_operators__WEBPACK_IMPORTED_MODULE_2__["debounce"])((/**
+         * @return {?}
+         */
+        () => this.getVisibilityTimer$())))))), this.spinnerVisibility.visibility$).pipe(Object(rxjs_operators__WEBPACK_IMPORTED_MODULE_2__["distinctUntilChanged"])(), Object(rxjs_operators__WEBPACK_IMPORTED_MODULE_2__["tap"])((/**
+         * @param {?} h
+         * @return {?}
+         */
+        h => this.updateExpirationDelay(h))));
+    }
+    /**
+     * @return {?}
+     */
+    ngOnInit() {
+        this.initIsvisibleObservable();
+        this.nullifySpinnerIfEntryComponentIsDefined();
+        this.initFilters();
+    }
+    /**
+     * @private
+     * @return {?}
+     */
+    nullifySpinnerIfEntryComponentIsDefined() {
+        if (this.entryComponent) {
+            this.spinner = null;
+        }
+    }
+    /**
+     * @private
+     * @return {?}
+     */
+    initFilters() {
+        this.initFilteredUrlPatterns();
+        this.initFilteredMethods();
+        this.initFilteredHeaders();
+    }
+    /**
+     * @private
+     * @return {?}
+     */
+    initFilteredUrlPatterns() {
+        if (!(this.filteredUrlPatterns instanceof Array)) {
+            throw new TypeError('`filteredUrlPatterns` must be an array.');
+        }
+        if (!!this.filteredUrlPatterns.length) {
+            this.filteredUrlPatterns.forEach((/**
+             * @param {?} e
+             * @return {?}
+             */
+            e => this.pendingRequestsInterceptor.filteredUrlPatterns.push(new RegExp(e))));
+        }
+    }
+    /**
+     * @private
+     * @return {?}
+     */
+    initFilteredMethods() {
+        if (!(this.filteredMethods instanceof Array)) {
+            throw new TypeError('`filteredMethods` must be an array.');
+        }
+        this.pendingRequestsInterceptor.filteredMethods = this.filteredMethods;
+    }
+    /**
+     * @private
+     * @return {?}
+     */
+    initFilteredHeaders() {
+        if (!(this.filteredHeaders instanceof Array)) {
+            throw new TypeError('`filteredHeaders` must be an array.');
+        }
+        this.pendingRequestsInterceptor.filteredHeaders = this.filteredHeaders;
+    }
+    /**
+     * @private
+     * @param {?} showSpinner
+     * @return {?}
+     */
+    updateExpirationDelay(showSpinner) {
+        if (showSpinner) {
+            this.visibleUntil = Date.now() + this.minDuration;
+        }
+    }
+    /**
+     * @private
+     * @return {?}
+     */
+    getVisibilityTimer$() {
+        return Object(rxjs__WEBPACK_IMPORTED_MODULE_1__["timer"])(Math.max(this.extraDuration, this.visibleUntil - Date.now()));
+    }
+}
+NgHttpLoaderComponent.decorators = [
+    { type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Component"], args: [{
+                selector: 'ng-http-loader',
+                template: "<div id=\"spinner\"\n     *ngIf=\"isVisible$ | async\"\n     [class.backdrop]=\"backdrop\"\n     [style.opacity]=\"opacity\">\n\n    <ng-container *ngComponentOutlet=\"entryComponent\"></ng-container>\n\n    <sk-cube-grid\n        *ngIf=\"spinner === spinkit.skCubeGrid\"\n        [backgroundColor]=\"backgroundColor\">\n    </sk-cube-grid>\n\n    <sk-chasing-dots\n        *ngIf=\"spinner === spinkit.skChasingDots\"\n        [backgroundColor]=\"backgroundColor\">\n    </sk-chasing-dots>\n\n    <sk-double-bounce\n        *ngIf=\"spinner === spinkit.skDoubleBounce\"\n        [backgroundColor]=\"backgroundColor\">\n    </sk-double-bounce>\n\n    <sk-rotating-plane\n        *ngIf=\"spinner === spinkit.skRotatingPlane\"\n        [backgroundColor]=\"backgroundColor\">\n    </sk-rotating-plane>\n\n    <sk-spinner-pulse\n        *ngIf=\"spinner === spinkit.skSpinnerPulse\"\n        [backgroundColor]=\"backgroundColor\">\n    </sk-spinner-pulse>\n\n    <sk-three-bounce\n        *ngIf=\"spinner === spinkit.skThreeBounce\"\n        [backgroundColor]=\"backgroundColor\">\n    </sk-three-bounce>\n\n    <sk-wandering-cubes\n        *ngIf=\"spinner === spinkit.skWanderingCubes\"\n        [backgroundColor]=\"backgroundColor\">\n    </sk-wandering-cubes>\n\n    <sk-wave\n        *ngIf=\"spinner === spinkit.skWave\"\n        [backgroundColor]=\"backgroundColor\">\n    </sk-wave>\n\n</div>\n\n",
+                styles: ["#spinner{top:50%;left:50%;-webkit-transform:translate(-50%,-50%);transform:translate(-50%,-50%);position:fixed;z-index:9999}#spinner.backdrop{top:0;left:0;height:100%;width:100%;background-color:#f1f1f1;display:flex;align-items:center;justify-content:center;-webkit-transform:none;transform:none}::ng-deep .colored-parent,::ng-deep .colored>div{background-color:#333}"]
+            }] }
+];
+/** @nocollapse */
+NgHttpLoaderComponent.ctorParameters = () => [
+    { type: PendingRequestsInterceptor },
+    { type: SpinnerVisibilityService }
+];
+NgHttpLoaderComponent.propDecorators = {
+    backdrop: [{ type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Input"] }],
+    backgroundColor: [{ type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Input"] }],
+    debounceDelay: [{ type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Input"] }],
+    entryComponent: [{ type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Input"] }],
+    extraDuration: [{ type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Input"] }],
+    filteredHeaders: [{ type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Input"] }],
+    filteredMethods: [{ type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Input"] }],
+    filteredUrlPatterns: [{ type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Input"] }],
+    minDuration: [{ type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Input"] }],
+    opacity: [{ type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Input"] }],
+    spinner: [{ type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Input"] }]
+};
+
+/**
+ * @fileoverview added by tsickle
+ * @suppress {checkTypes,extraRequire,missingOverride,missingReturn,unusedPrivateMembers,uselessCode} checked by tsc
+ */
+class NgHttpLoaderModule {
+    /**
+     * @return {?}
+     */
+    static forRoot() {
+        return {
+            ngModule: NgHttpLoaderModule,
+            providers: [
+                PendingRequestsInterceptorProvider,
+            ],
+        };
+    }
+}
+NgHttpLoaderModule.decorators = [
+    { type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["NgModule"], args: [{
+                declarations: [
+                    NgHttpLoaderComponent,
+                    ...SPINKIT_COMPONENTS,
+                ],
+                imports: [
+                    _angular_common__WEBPACK_IMPORTED_MODULE_4__["CommonModule"],
+                ],
+                exports: [
+                    NgHttpLoaderComponent,
+                    ...SPINKIT_COMPONENTS,
+                ],
+            },] }
+];
+
+/**
+ * @fileoverview added by tsickle
+ * @suppress {checkTypes,extraRequire,missingOverride,missingReturn,unusedPrivateMembers,uselessCode} checked by tsc
+ */
+
+/**
+ * @fileoverview added by tsickle
+ * @suppress {checkTypes,extraRequire,missingOverride,missingReturn,unusedPrivateMembers,uselessCode} checked by tsc
+ */
+
+
+//# sourceMappingURL=ng-http-loader.js.map
 
 
 /***/ }),
