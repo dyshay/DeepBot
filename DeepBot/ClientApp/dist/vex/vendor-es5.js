@@ -8481,11 +8481,11 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
                 containsPotentialParentTransition = true;
               } else {
                 /** @type {?} */
-                var parent = element;
+                var _parent2 = element;
 
-                while (parent = parent.parentNode) {
+                while (_parent2 = _parent2.parentNode) {
                   /** @type {?} */
-                  var triggers = engine.statesByElement.get(parent);
+                  var triggers = engine.statesByElement.get(_parent2);
 
                   if (triggers) {
                     containsPotentialParentTransition = true;
@@ -46148,6 +46148,101 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
   },
 
   /***/
+  "./node_modules/@angular/common/locales/fr.js":
+  /*!****************************************************!*\
+    !*** ./node_modules/@angular/common/locales/fr.js ***!
+    \****************************************************/
+
+  /*! no static exports found */
+
+  /***/
+  function node_modulesAngularCommonLocalesFrJs(module, exports, __webpack_require__) {
+    var __WEBPACK_AMD_DEFINE_FACTORY__, __WEBPACK_AMD_DEFINE_ARRAY__, __WEBPACK_AMD_DEFINE_RESULT__;
+    /**
+    * @license
+    * Copyright Google Inc. All Rights Reserved.
+    *
+    * Use of this source code is governed by an MIT-style license that can be
+    * found in the LICENSE file at https://angular.io/license
+    */
+
+
+    (function (factory) {
+      if (true && typeof module.exports === "object") {
+        var v = factory(null, exports);
+        if (v !== undefined) module.exports = v;
+      } else if (true) {
+        !(__WEBPACK_AMD_DEFINE_ARRAY__ = [__webpack_require__, exports], __WEBPACK_AMD_DEFINE_FACTORY__ = factory, __WEBPACK_AMD_DEFINE_RESULT__ = typeof __WEBPACK_AMD_DEFINE_FACTORY__ === 'function' ? __WEBPACK_AMD_DEFINE_FACTORY__.apply(exports, __WEBPACK_AMD_DEFINE_ARRAY__) : __WEBPACK_AMD_DEFINE_FACTORY__, __WEBPACK_AMD_DEFINE_RESULT__ !== undefined && (module.exports = __WEBPACK_AMD_DEFINE_RESULT__));
+      }
+    })(function (require, exports) {
+      "use strict";
+
+      Object.defineProperty(exports, "__esModule", {
+        value: true
+      }); // THIS CODE IS GENERATED - DO NOT MODIFY
+      // See angular/tools/gulp-tasks/cldr/extract.js
+
+      var u = undefined;
+
+      function plural(n) {
+        var i = Math.floor(Math.abs(n));
+        if (i === 0 || i === 1) return 1;
+        return 5;
+      }
+
+      exports.default = ['fr', [['AM', 'PM'], u, u], u, [['D', 'L', 'M', 'M', 'J', 'V', 'S'], ['dim.', 'lun.', 'mar.', 'mer.', 'jeu.', 'ven.', 'sam.'], ['dimanche', 'lundi', 'mardi', 'mercredi', 'jeudi', 'vendredi', 'samedi'], ['di', 'lu', 'ma', 'me', 'je', 've', 'sa']], u, [['J', 'F', 'M', 'A', 'M', 'J', 'J', 'A', 'S', 'O', 'N', 'D'], ['janv.', 'févr.', 'mars', 'avr.', 'mai', 'juin', 'juil.', 'août', 'sept.', 'oct.', 'nov.', 'déc.'], ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre']], u, [['av. J.-C.', 'ap. J.-C.'], u, ['avant Jésus-Christ', 'après Jésus-Christ']], 1, [6, 0], ['dd/MM/y', 'd MMM y', 'd MMMM y', 'EEEE d MMMM y'], ['HH:mm', 'HH:mm:ss', 'HH:mm:ss z', 'HH:mm:ss zzzz'], ['{1} {0}', '{1} \'à\' {0}', u, u], [',', ' ', ';', '%', '+', '-', 'E', '×', '‰', '∞', 'NaN', ':'], ['#,##0.###', '#,##0 %', '#,##0.00 ¤', '#E0'], '€', 'euro', {
+        'ARS': ['$AR', '$'],
+        'AUD': ['$AU', '$'],
+        'BEF': ['FB'],
+        'BMD': ['$BM', '$'],
+        'BND': ['$BN', '$'],
+        'BSD': ['$BS', '$'],
+        'BZD': ['$BZ', '$'],
+        'CAD': ['$CA', '$'],
+        'CLP': ['$CL', '$'],
+        'CNY': [u, '¥'],
+        'COP': ['$CO', '$'],
+        'CYP': ['£CY'],
+        'EGP': [u, '£E'],
+        'FJD': ['$FJ', '$'],
+        'FKP': ['£FK', '£'],
+        'FRF': ['F'],
+        'GBP': ['£GB', '£'],
+        'GIP': ['£GI', '£'],
+        'HKD': [u, '$'],
+        'IEP': ['£IE'],
+        'ILP': ['£IL'],
+        'ITL': ['₤IT'],
+        'JPY': [u, '¥'],
+        'KMF': [u, 'FC'],
+        'LBP': ['£LB', '£L'],
+        'MTP': ['£MT'],
+        'MXN': ['$MX', '$'],
+        'NAD': ['$NA', '$'],
+        'NIO': [u, '$C'],
+        'NZD': ['$NZ', '$'],
+        'RHD': ['$RH'],
+        'RON': [u, 'L'],
+        'RWF': [u, 'FR'],
+        'SBD': ['$SB', '$'],
+        'SGD': ['$SG', '$'],
+        'SRD': ['$SR', '$'],
+        'TTD': ['$TT', '$'],
+        'TWD': [u, 'NT$'],
+        'USD': ['$US', '$'],
+        'UYU': ['$UY', '$'],
+        'WST': ['WS$'],
+        'XCD': [u, '$'],
+        'XPF': ['FCFP'],
+        'ZMW': [u, 'Kw']
+      }, plural];
+    }); //# sourceMappingURL=data:application/json;base64,eyJ2ZXJzaW9uIjozLCJmaWxlIjoiZnIuanMiLCJzb3VyY2VSb290IjoiIiwic291cmNlcyI6WyIuLi8uLi8uLi8uLi8uLi8uLi9wYWNrYWdlcy9jb21tb24vbG9jYWxlcy9mci50cyJdLCJuYW1lcyI6W10sIm1hcHBpbmdzIjoiQUFBQTs7Ozs7O0dBTUc7Ozs7Ozs7Ozs7OztJQUVILHlDQUF5QztJQUN6QywrQ0FBK0M7SUFFL0MsSUFBTSxDQUFDLEdBQUcsU0FBUyxDQUFDO0lBRXBCLFNBQVMsTUFBTSxDQUFDLENBQVM7UUFDdkIsSUFBSSxDQUFDLEdBQUcsSUFBSSxDQUFDLEtBQUssQ0FBQyxJQUFJLENBQUMsR0FBRyxDQUFDLENBQUMsQ0FBQyxDQUFDLENBQUM7UUFDaEMsSUFBSSxDQUFDLEtBQUssQ0FBQyxJQUFJLENBQUMsS0FBSyxDQUFDO1lBQUUsT0FBTyxDQUFDLENBQUM7UUFDakMsT0FBTyxDQUFDLENBQUM7SUFDWCxDQUFDO0lBRUQsa0JBQWU7UUFDYixJQUFJLEVBQUUsQ0FBQyxDQUFDLElBQUksRUFBRSxJQUFJLENBQUMsRUFBRSxDQUFDLEVBQUUsQ0FBQyxDQUFDLEVBQUUsQ0FBQztRQUM3QjtZQUNFLENBQUMsR0FBRyxFQUFFLEdBQUcsRUFBRSxHQUFHLEVBQUUsR0FBRyxFQUFFLEdBQUcsRUFBRSxHQUFHLEVBQUUsR0FBRyxDQUFDLEVBQUUsQ0FBQyxNQUFNLEVBQUUsTUFBTSxFQUFFLE1BQU0sRUFBRSxNQUFNLEVBQUUsTUFBTSxFQUFFLE1BQU0sRUFBRSxNQUFNLENBQUM7WUFDN0YsQ0FBQyxVQUFVLEVBQUUsT0FBTyxFQUFFLE9BQU8sRUFBRSxVQUFVLEVBQUUsT0FBTyxFQUFFLFVBQVUsRUFBRSxRQUFRLENBQUM7WUFDekUsQ0FBQyxJQUFJLEVBQUUsSUFBSSxFQUFFLElBQUksRUFBRSxJQUFJLEVBQUUsSUFBSSxFQUFFLElBQUksRUFBRSxJQUFJLENBQUM7U0FDM0M7UUFDRCxDQUFDO1FBQ0Q7WUFDRSxDQUFDLEdBQUcsRUFBRSxHQUFHLEVBQUUsR0FBRyxFQUFFLEdBQUcsRUFBRSxHQUFHLEVBQUUsR0FBRyxFQUFFLEdBQUcsRUFBRSxHQUFHLEVBQUUsR0FBRyxFQUFFLEdBQUcsRUFBRSxHQUFHLEVBQUUsR0FBRyxDQUFDO1lBQzVEO2dCQUNFLE9BQU8sRUFBRSxPQUFPLEVBQUUsTUFBTSxFQUFFLE1BQU0sRUFBRSxLQUFLLEVBQUUsTUFBTSxFQUFFLE9BQU8sRUFBRSxNQUFNLEVBQUUsT0FBTyxFQUFFLE1BQU0sRUFBRSxNQUFNO2dCQUN6RixNQUFNO2FBQ1A7WUFDRDtnQkFDRSxTQUFTLEVBQUUsU0FBUyxFQUFFLE1BQU0sRUFBRSxPQUFPLEVBQUUsS0FBSyxFQUFFLE1BQU0sRUFBRSxTQUFTLEVBQUUsTUFBTSxFQUFFLFdBQVc7Z0JBQ3BGLFNBQVMsRUFBRSxVQUFVLEVBQUUsVUFBVTthQUNsQztTQUNGO1FBQ0QsQ0FBQyxFQUFFLENBQUMsQ0FBQyxXQUFXLEVBQUUsV0FBVyxDQUFDLEVBQUUsQ0FBQyxFQUFFLENBQUMsb0JBQW9CLEVBQUUsb0JBQW9CLENBQUMsQ0FBQyxFQUFFLENBQUMsRUFBRSxDQUFDLENBQUMsRUFBRSxDQUFDLENBQUM7UUFDM0YsQ0FBQyxTQUFTLEVBQUUsU0FBUyxFQUFFLFVBQVUsRUFBRSxlQUFlLENBQUM7UUFDbkQsQ0FBQyxPQUFPLEVBQUUsVUFBVSxFQUFFLFlBQVksRUFBRSxlQUFlLENBQUMsRUFBRSxDQUFDLFNBQVMsRUFBRSxlQUFlLEVBQUUsQ0FBQyxFQUFFLENBQUMsQ0FBQztRQUN4RixDQUFDLEdBQUcsRUFBRSxHQUFHLEVBQUUsR0FBRyxFQUFFLEdBQUcsRUFBRSxHQUFHLEVBQUUsR0FBRyxFQUFFLEdBQUcsRUFBRSxHQUFHLEVBQUUsR0FBRyxFQUFFLEdBQUcsRUFBRSxLQUFLLEVBQUUsR0FBRyxDQUFDO1FBQzlELENBQUMsV0FBVyxFQUFFLFNBQVMsRUFBRSxZQUFZLEVBQUUsS0FBSyxDQUFDLEVBQUUsR0FBRyxFQUFFLE1BQU0sRUFBRTtZQUMxRCxLQUFLLEVBQUUsQ0FBQyxLQUFLLEVBQUUsR0FBRyxDQUFDO1lBQ25CLEtBQUssRUFBRSxDQUFDLEtBQUssRUFBRSxHQUFHLENBQUM7WUFDbkIsS0FBSyxFQUFFLENBQUMsSUFBSSxDQUFDO1lBQ2IsS0FBSyxFQUFFLENBQUMsS0FBSyxFQUFFLEdBQUcsQ0FBQztZQUNuQixLQUFLLEVBQUUsQ0FBQyxLQUFLLEVBQUUsR0FBRyxDQUFDO1lBQ25CLEtBQUssRUFBRSxDQUFDLEtBQUssRUFBRSxHQUFHLENBQUM7WUFDbkIsS0FBSyxFQUFFLENBQUMsS0FBSyxFQUFFLEdBQUcsQ0FBQztZQUNuQixLQUFLLEVBQUUsQ0FBQyxLQUFLLEVBQUUsR0FBRyxDQUFDO1lBQ25CLEtBQUssRUFBRSxDQUFDLEtBQUssRUFBRSxHQUFHLENBQUM7WUFDbkIsS0FBSyxFQUFFLENBQUMsQ0FBQyxFQUFFLEdBQUcsQ0FBQztZQUNmLEtBQUssRUFBRSxDQUFDLEtBQUssRUFBRSxHQUFHLENBQUM7WUFDbkIsS0FBSyxFQUFFLENBQUMsS0FBSyxDQUFDO1lBQ2QsS0FBSyxFQUFFLENBQUMsQ0FBQyxFQUFFLElBQUksQ0FBQztZQUNoQixLQUFLLEVBQUUsQ0FBQyxLQUFLLEVBQUUsR0FBRyxDQUFDO1lBQ25CLEtBQUssRUFBRSxDQUFDLEtBQUssRUFBRSxHQUFHLENBQUM7WUFDbkIsS0FBSyxFQUFFLENBQUMsR0FBRyxDQUFDO1lBQ1osS0FBSyxFQUFFLENBQUMsS0FBSyxFQUFFLEdBQUcsQ0FBQztZQUNuQixLQUFLLEVBQUUsQ0FBQyxLQUFLLEVBQUUsR0FBRyxDQUFDO1lBQ25CLEtBQUssRUFBRSxDQUFDLENBQUMsRUFBRSxHQUFHLENBQUM7WUFDZixLQUFLLEVBQUUsQ0FBQyxLQUFLLENBQUM7WUFDZCxLQUFLLEVBQUUsQ0FBQyxLQUFLLENBQUM7WUFDZCxLQUFLLEVBQUUsQ0FBQyxLQUFLLENBQUM7WUFDZCxLQUFLLEVBQUUsQ0FBQyxDQUFDLEVBQUUsR0FBRyxDQUFDO1lBQ2YsS0FBSyxFQUFFLENBQUMsQ0FBQyxFQUFFLElBQUksQ0FBQztZQUNoQixLQUFLLEVBQUUsQ0FBQyxLQUFLLEVBQUUsSUFBSSxDQUFDO1lBQ3BCLEtBQUssRUFBRSxDQUFDLEtBQUssQ0FBQztZQUNkLEtBQUssRUFBRSxDQUFDLEtBQUssRUFBRSxHQUFHLENBQUM7WUFDbkIsS0FBSyxFQUFFLENBQUMsS0FBSyxFQUFFLEdBQUcsQ0FBQztZQUNuQixLQUFLLEVBQUUsQ0FBQyxDQUFDLEVBQUUsSUFBSSxDQUFDO1lBQ2hCLEtBQUssRUFBRSxDQUFDLEtBQUssRUFBRSxHQUFHLENBQUM7WUFDbkIsS0FBSyxFQUFFLENBQUMsS0FBSyxDQUFDO1lBQ2QsS0FBSyxFQUFFLENBQUMsQ0FBQyxFQUFFLEdBQUcsQ0FBQztZQUNmLEtBQUssRUFBRSxDQUFDLENBQUMsRUFBRSxJQUFJLENBQUM7WUFDaEIsS0FBSyxFQUFFLENBQUMsS0FBSyxFQUFFLEdBQUcsQ0FBQztZQUNuQixLQUFLLEVBQUUsQ0FBQyxLQUFLLEVBQUUsR0FBRyxDQUFDO1lBQ25CLEtBQUssRUFBRSxDQUFDLEtBQUssRUFBRSxHQUFHLENBQUM7WUFDbkIsS0FBSyxFQUFFLENBQUMsS0FBSyxFQUFFLEdBQUcsQ0FBQztZQUNuQixLQUFLLEVBQUUsQ0FBQyxDQUFDLEVBQUUsS0FBSyxDQUFDO1lBQ2pCLEtBQUssRUFBRSxDQUFDLEtBQUssRUFBRSxHQUFHLENBQUM7WUFDbkIsS0FBSyxFQUFFLENBQUMsS0FBSyxFQUFFLEdBQUcsQ0FBQztZQUNuQixLQUFLLEVBQUUsQ0FBQyxLQUFLLENBQUM7WUFDZCxLQUFLLEVBQUUsQ0FBQyxDQUFDLEVBQUUsR0FBRyxDQUFDO1lBQ2YsS0FBSyxFQUFFLENBQUMsTUFBTSxDQUFDO1lBQ2YsS0FBSyxFQUFFLENBQUMsQ0FBQyxFQUFFLElBQUksQ0FBQztTQUNqQjtRQUNELE1BQU07S0FDUCxDQUFDIiwic291cmNlc0NvbnRlbnQiOlsiLyoqXG4gKiBAbGljZW5zZVxuICogQ29weXJpZ2h0IEdvb2dsZSBJbmMuIEFsbCBSaWdodHMgUmVzZXJ2ZWQuXG4gKlxuICogVXNlIG9mIHRoaXMgc291cmNlIGNvZGUgaXMgZ292ZXJuZWQgYnkgYW4gTUlULXN0eWxlIGxpY2Vuc2UgdGhhdCBjYW4gYmVcbiAqIGZvdW5kIGluIHRoZSBMSUNFTlNFIGZpbGUgYXQgaHR0cHM6Ly9hbmd1bGFyLmlvL2xpY2Vuc2VcbiAqL1xuXG4vLyBUSElTIENPREUgSVMgR0VORVJBVEVEIC0gRE8gTk9UIE1PRElGWVxuLy8gU2VlIGFuZ3VsYXIvdG9vbHMvZ3VscC10YXNrcy9jbGRyL2V4dHJhY3QuanNcblxuY29uc3QgdSA9IHVuZGVmaW5lZDtcblxuZnVuY3Rpb24gcGx1cmFsKG46IG51bWJlcik6IG51bWJlciB7XG4gIGxldCBpID0gTWF0aC5mbG9vcihNYXRoLmFicyhuKSk7XG4gIGlmIChpID09PSAwIHx8IGkgPT09IDEpIHJldHVybiAxO1xuICByZXR1cm4gNTtcbn1cblxuZXhwb3J0IGRlZmF1bHQgW1xuICAnZnInLCBbWydBTScsICdQTSddLCB1LCB1XSwgdSxcbiAgW1xuICAgIFsnRCcsICdMJywgJ00nLCAnTScsICdKJywgJ1YnLCAnUyddLCBbJ2RpbS4nLCAnbHVuLicsICdtYXIuJywgJ21lci4nLCAnamV1LicsICd2ZW4uJywgJ3NhbS4nXSxcbiAgICBbJ2RpbWFuY2hlJywgJ2x1bmRpJywgJ21hcmRpJywgJ21lcmNyZWRpJywgJ2pldWRpJywgJ3ZlbmRyZWRpJywgJ3NhbWVkaSddLFxuICAgIFsnZGknLCAnbHUnLCAnbWEnLCAnbWUnLCAnamUnLCAndmUnLCAnc2EnXVxuICBdLFxuICB1LFxuICBbXG4gICAgWydKJywgJ0YnLCAnTScsICdBJywgJ00nLCAnSicsICdKJywgJ0EnLCAnUycsICdPJywgJ04nLCAnRCddLFxuICAgIFtcbiAgICAgICdqYW52LicsICdmw6l2ci4nLCAnbWFycycsICdhdnIuJywgJ21haScsICdqdWluJywgJ2p1aWwuJywgJ2Fvw7t0JywgJ3NlcHQuJywgJ29jdC4nLCAnbm92LicsXG4gICAgICAnZMOpYy4nXG4gICAgXSxcbiAgICBbXG4gICAgICAnamFudmllcicsICdmw6l2cmllcicsICdtYXJzJywgJ2F2cmlsJywgJ21haScsICdqdWluJywgJ2p1aWxsZXQnLCAnYW/Du3QnLCAnc2VwdGVtYnJlJyxcbiAgICAgICdvY3RvYnJlJywgJ25vdmVtYnJlJywgJ2TDqWNlbWJyZSdcbiAgICBdXG4gIF0sXG4gIHUsIFtbJ2F2LiBKLi1DLicsICdhcC4gSi4tQy4nXSwgdSwgWydhdmFudCBKw6lzdXMtQ2hyaXN0JywgJ2FwcsOocyBKw6lzdXMtQ2hyaXN0J11dLCAxLCBbNiwgMF0sXG4gIFsnZGQvTU0veScsICdkIE1NTSB5JywgJ2QgTU1NTSB5JywgJ0VFRUUgZCBNTU1NIHknXSxcbiAgWydISDptbScsICdISDptbTpzcycsICdISDptbTpzcyB6JywgJ0hIOm1tOnNzIHp6enonXSwgWyd7MX0gezB9JywgJ3sxfSBcXCfDoFxcJyB7MH0nLCB1LCB1XSxcbiAgWycsJywgJ8KgJywgJzsnLCAnJScsICcrJywgJy0nLCAnRScsICfDlycsICfigLAnLCAn4oieJywgJ05hTicsICc6J10sXG4gIFsnIywjIzAuIyMjJywgJyMsIyMwwqAlJywgJyMsIyMwLjAwwqDCpCcsICcjRTAnXSwgJ+KCrCcsICdldXJvJywge1xuICAgICdBUlMnOiBbJyRBUicsICckJ10sXG4gICAgJ0FVRCc6IFsnJEFVJywgJyQnXSxcbiAgICAnQkVGJzogWydGQiddLFxuICAgICdCTUQnOiBbJyRCTScsICckJ10sXG4gICAgJ0JORCc6IFsnJEJOJywgJyQnXSxcbiAgICAnQlNEJzogWyckQlMnLCAnJCddLFxuICAgICdCWkQnOiBbJyRCWicsICckJ10sXG4gICAgJ0NBRCc6IFsnJENBJywgJyQnXSxcbiAgICAnQ0xQJzogWyckQ0wnLCAnJCddLFxuICAgICdDTlknOiBbdSwgJ8KlJ10sXG4gICAgJ0NPUCc6IFsnJENPJywgJyQnXSxcbiAgICAnQ1lQJzogWyfCo0NZJ10sXG4gICAgJ0VHUCc6IFt1LCAnwqNFJ10sXG4gICAgJ0ZKRCc6IFsnJEZKJywgJyQnXSxcbiAgICAnRktQJzogWyfCo0ZLJywgJ8KjJ10sXG4gICAgJ0ZSRic6IFsnRiddLFxuICAgICdHQlAnOiBbJ8KjR0InLCAnwqMnXSxcbiAgICAnR0lQJzogWyfCo0dJJywgJ8KjJ10sXG4gICAgJ0hLRCc6IFt1LCAnJCddLFxuICAgICdJRVAnOiBbJ8KjSUUnXSxcbiAgICAnSUxQJzogWyfCo0lMJ10sXG4gICAgJ0lUTCc6IFsn4oKkSVQnXSxcbiAgICAnSlBZJzogW3UsICfCpSddLFxuICAgICdLTUYnOiBbdSwgJ0ZDJ10sXG4gICAgJ0xCUCc6IFsnwqNMQicsICfCo0wnXSxcbiAgICAnTVRQJzogWyfCo01UJ10sXG4gICAgJ01YTic6IFsnJE1YJywgJyQnXSxcbiAgICAnTkFEJzogWyckTkEnLCAnJCddLFxuICAgICdOSU8nOiBbdSwgJyRDJ10sXG4gICAgJ05aRCc6IFsnJE5aJywgJyQnXSxcbiAgICAnUkhEJzogWyckUkgnXSxcbiAgICAnUk9OJzogW3UsICdMJ10sXG4gICAgJ1JXRic6IFt1LCAnRlInXSxcbiAgICAnU0JEJzogWyckU0InLCAnJCddLFxuICAgICdTR0QnOiBbJyRTRycsICckJ10sXG4gICAgJ1NSRCc6IFsnJFNSJywgJyQnXSxcbiAgICAnVFREJzogWyckVFQnLCAnJCddLFxuICAgICdUV0QnOiBbdSwgJ05UJCddLFxuICAgICdVU0QnOiBbJyRVUycsICckJ10sXG4gICAgJ1VZVSc6IFsnJFVZJywgJyQnXSxcbiAgICAnV1NUJzogWydXUyQnXSxcbiAgICAnWENEJzogW3UsICckJ10sXG4gICAgJ1hQRic6IFsnRkNGUCddLFxuICAgICdaTVcnOiBbdSwgJ0t3J11cbiAgfSxcbiAgcGx1cmFsXG5dO1xuIl19
+
+    /***/
+
+  },
+
+  /***/
   "./node_modules/@angular/compiler/fesm2015/compiler.js":
   /*!*************************************************************!*\
     !*** ./node_modules/@angular/compiler/fesm2015/compiler.js ***!
@@ -63891,9 +63986,9 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
             var text = token.parts[0];
 
             if (text.length > 0 && text[0] == '\n') {
-              var parent = this._getParentElement();
+              var _parent3 = this._getParentElement();
 
-              if (parent != null && parent.children.length == 0 && this.getTagDefinition(parent.name).ignoreFirstLf) {
+              if (_parent3 != null && _parent3.children.length == 0 && this.getTagDefinition(_parent3.name).ignoreFirstLf) {
                 text = text.substring(1);
               }
             }
@@ -99508,10 +99603,10 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
           // In case anything goes wrong, clear out inertElement to reset the entire DOM structure.
           if (inertBodyElement) {
             /** @type {?} */
-            var parent = getTemplateContent(inertBodyElement) || inertBodyElement;
+            var _parent4 = getTemplateContent(inertBodyElement) || inertBodyElement;
 
-            while (parent.firstChild) {
-              parent.removeChild(parent.firstChild);
+            while (_parent4.firstChild) {
+              _parent4.removeChild(_parent4.firstChild);
             }
           }
         }
@@ -100191,13 +100286,13 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
 
           /** @type {?} */
 
-          var parent =
+          var _parent5 =
           /** @type {?} */
           rElement;
 
-          while (parent = parent.parentNode) {
+          while (_parent5 = _parent5.parentNode) {
             /** @type {?} */
-            var parentContext = readPatchedData(parent);
+            var parentContext = readPatchedData(_parent5);
 
             if (parentContext) {
               /** @type {?} */
@@ -106968,16 +107063,17 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
           ;
           /** @type {?} */
 
-          var parent = getLViewParent(lView); // Stop traversing up as soon as you find a root view that wasn't attached to any container
+          var _parent6 = getLViewParent(lView); // Stop traversing up as soon as you find a root view that wasn't attached to any container
 
-          if (isRootView(lView) && !parent) {
+
+          if (isRootView(lView) && !_parent6) {
             return lView;
           } // continue otherwise
 
 
           lView =
           /** @type {?} */
-          parent;
+          _parent6;
         }
 
         return null;
@@ -128799,9 +128895,9 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
           var nodeDef = nodes[i];
           /** @type {?} */
 
-          var parent = nodeDef.parent;
+          var _parent7 = nodeDef.parent;
 
-          if (!parent && nodeDef.flags & lifecycles) {
+          if (!_parent7 && nodeDef.flags & lifecycles) {
             // matching root node (e.g. a pipe)
             callProviderLifecycles(view, i, nodeDef.flags & lifecycles, initIndex++);
           }
@@ -128811,15 +128907,15 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
             i += nodeDef.childCount;
           }
 
-          while (parent && parent.flags & 1
+          while (_parent7 && _parent7.flags & 1
           /* TypeElement */
-          && i === parent.nodeIndex + parent.childCount) {
+          && i === _parent7.nodeIndex + _parent7.childCount) {
             // last child of an element
-            if (parent.directChildFlags & lifecycles) {
-              initIndex = callElementProvidersLifecycles(view, parent, lifecycles, initIndex);
+            if (_parent7.directChildFlags & lifecycles) {
+              initIndex = callElementProvidersLifecycles(view, _parent7, lifecycles, initIndex);
             }
 
-            parent = parent.parent;
+            _parent7 = _parent7.parent;
           }
         }
       }
@@ -204870,11 +204966,11 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
           var current = pathFromRoot[inheritingStartingFrom];
           /** @type {?} */
 
-          var parent = pathFromRoot[inheritingStartingFrom - 1]; // current route is an empty path => inherits its parent's params and data
+          var _parent8 = pathFromRoot[inheritingStartingFrom - 1]; // current route is an empty path => inherits its parent's params and data
 
           if (current.routeConfig && current.routeConfig.path === '') {
             inheritingStartingFrom--; // parent is componentless => current route should inherit its params and data
-          } else if (!parent.component) {
+          } else if (!_parent8.component) {
             inheritingStartingFrom--;
           } else {
             break;
@@ -218125,17 +218221,17 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
   },
 
   /***/
-  "./node_modules/@iconify/icons-emojione/flag-for-flag-germany.js":
-  /*!***********************************************************************!*\
-    !*** ./node_modules/@iconify/icons-emojione/flag-for-flag-germany.js ***!
-    \***********************************************************************/
+  "./node_modules/@iconify/icons-emojione/flag-for-flag-france.js":
+  /*!**********************************************************************!*\
+    !*** ./node_modules/@iconify/icons-emojione/flag-for-flag-france.js ***!
+    \**********************************************************************/
 
   /*! no static exports found */
 
   /***/
-  function node_modulesIconifyIconsEmojioneFlagForFlagGermanyJs(module, exports) {
+  function node_modulesIconifyIconsEmojioneFlagForFlagFranceJs(module, exports) {
     var data = {
-      "body": "<path d=\"M31.9 2C18.8 2 7.7 10.4 3.6 22h56.6C56.1 10.4 45 2 31.9 2z\" fill=\"#3e4347\"/><path d=\"M31.9 62c13.1 0 24.2-8.3 28.3-20H3.6c4.1 11.7 15.2 20 28.3 20z\" fill=\"#ffe62e\"/><path d=\"M3.6 22c-1.1 3.1-1.7 6.5-1.7 10s.6 6.9 1.7 10h56.6c1.1-3.1 1.7-6.5 1.7-10s-.6-6.9-1.7-10H3.6\" fill=\"#ed4c5c\"/>",
+      "body": "<path d=\"M1.9 32c0 13.1 8.4 24.2 20 28.3V3.7C10.3 7.8 1.9 18.9 1.9 32z\" fill=\"#428bc1\"/><path d=\"M61.9 32c0-13.1-8.3-24.2-20-28.3v56.6c11.7-4.1 20-15.2 20-28.3\" fill=\"#ed4c5c\"/><path d=\"M21.9 60.3c3.1 1.1 6.5 1.7 10 1.7s6.9-.6 10-1.7V3.7C38.8 2.6 35.5 2 31.9 2s-6.9.6-10 1.7v56.6\" fill=\"#fff\"/>",
       "width": 64,
       "height": 64
     };
@@ -218145,19 +218241,119 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
   },
 
   /***/
-  "./node_modules/@iconify/icons-emojione/flag-for-flag-united-states.js":
-  /*!*****************************************************************************!*\
-    !*** ./node_modules/@iconify/icons-emojione/flag-for-flag-united-states.js ***!
-    \*****************************************************************************/
+  "./node_modules/@iconify/icons-emojione/flag-for-flag-spain.js":
+  /*!*********************************************************************!*\
+    !*** ./node_modules/@iconify/icons-emojione/flag-for-flag-spain.js ***!
+    \*********************************************************************/
 
   /*! no static exports found */
 
   /***/
-  function node_modulesIconifyIconsEmojioneFlagForFlagUnitedStatesJs(module, exports) {
+  function node_modulesIconifyIconsEmojioneFlagForFlagSpainJs(module, exports) {
     var data = {
-      "body": "<path d=\"M48 6.6C43.3 3.7 37.9 2 32 2v4.6h16\" fill=\"#ed4c5c\"/><path d=\"M32 11.2h21.6C51.9 9.5 50 7.9 48 6.6H32v4.6z\" fill=\"#fff\"/><path d=\"M32 15.8h25.3c-1.1-1.7-2.3-3.2-3.6-4.6H32v4.6z\" fill=\"#ed4c5c\"/><path d=\"M32 20.4h27.7c-.7-1.6-1.5-3.2-2.4-4.6H32v4.6\" fill=\"#fff\"/><path d=\"M32 25h29.2c-.4-1.6-.9-3.1-1.5-4.6H32V25z\" fill=\"#ed4c5c\"/><path d=\"M32 29.7h29.9c-.1-1.6-.4-3.1-.7-4.6H32v4.6\" fill=\"#fff\"/><path d=\"M61.9 29.7H32V32H2c0 .8 0 1.5.1 2.3h59.8c.1-.8.1-1.5.1-2.3 0-.8 0-1.6-.1-2.3\" fill=\"#ed4c5c\"/><path d=\"M2.8 38.9h58.4c.4-1.5.6-3 .7-4.6H2.1c.1 1.5.3 3.1.7 4.6\" fill=\"#fff\"/><path d=\"M4.3 43.5h55.4c.6-1.5 1.1-3 1.5-4.6H2.8c.4 1.6.9 3.1 1.5 4.6\" fill=\"#ed4c5c\"/><path d=\"M6.7 48.1h50.6c.9-1.5 1.7-3 2.4-4.6H4.3c.7 1.6 1.5 3.1 2.4 4.6\" fill=\"#fff\"/><path d=\"M10.3 52.7h43.4c1.3-1.4 2.6-3 3.6-4.6H6.7c1 1.7 2.3 3.2 3.6 4.6\" fill=\"#ed4c5c\"/><path d=\"M15.9 57.3h32.2c2.1-1.3 3.9-2.9 5.6-4.6H10.3c1.7 1.8 3.6 3.3 5.6 4.6\" fill=\"#fff\"/><path d=\"M32 62c5.9 0 11.4-1.7 16.1-4.7H15.9c4.7 3 10.2 4.7 16.1 4.7\" fill=\"#ed4c5c\"/><path d=\"M16 6.6c-2.1 1.3-4 2.9-5.7 4.6-1.4 1.4-2.6 3-3.6 4.6-.9 1.5-1.8 3-2.4 4.6-.6 1.5-1.1 3-1.5 4.6-.4 1.5-.6 3-.7 4.6-.1.8-.1 1.6-.1 2.4h30V2c-5.9 0-11.3 1.7-16 4.6\" fill=\"#428bc1\"/><g fill=\"#fff\"><path d=\"M25 3l.5 1.5H27l-1.2 1 .4 1.5-1.2-.9-1.2.9.4-1.5-1.2-1h1.5z\"/><path d=\"M29 9l.5 1.5H31l-1.2 1 .4 1.5-1.2-.9-1.2.9.4-1.5-1.2-1h1.5z\"/><path d=\"M21 9l.5 1.5H23l-1.2 1 .4 1.5-1.2-.9-1.2.9.4-1.5-1.2-1h1.5z\"/><path d=\"M25 15l.5 1.5H27l-1.2 1 .4 1.5-1.2-.9-1.2.9.4-1.5-1.2-1h1.5z\"/><path d=\"M17 15l.5 1.5H19l-1.2 1 .4 1.5-1.2-.9-1.2.9.4-1.5-1.2-1h1.5z\"/><path d=\"M9 15l.5 1.5H11l-1.2 1 .4 1.5-1.2-.9-1.2.9.4-1.5-1.2-1h1.5z\"/><path d=\"M29 21l.5 1.5H31l-1.2 1 .4 1.5-1.2-.9-1.2.9.4-1.5-1.2-1h1.5z\"/><path d=\"M21 21l.5 1.5H23l-1.2 1 .4 1.5-1.2-.9-1.2.9.4-1.5-1.2-1h1.5z\"/><path d=\"M13 21l.5 1.5H15l-1.2 1 .4 1.5-1.2-.9-1.2.9.4-1.5-1.2-1h1.5z\"/><path d=\"M25 27l.5 1.5H27l-1.2 1 .4 1.5-1.2-.9-1.2.9.4-1.5-1.2-1h1.5z\"/><path d=\"M17 27l.5 1.5H19l-1.2 1 .4 1.5-1.2-.9-1.2.9.4-1.5-1.2-1h1.5z\"/><path d=\"M9 27l.5 1.5H11l-1.2 1 .4 1.5-1.2-.9-1.2.9.4-1.5-1.2-1h1.5z\"/><path d=\"M11.8 13l1.2-.9 1.2.9-.5-1.5 1.2-1h-1.5L13 9l-.5 1.5h-1.4l1.2.9-.5 1.6\"/><path d=\"M3.8 25l1.2-.9 1.2.9-.5-1.5 1.2-1H5.5L5 21l-.5 1.5h-1c0 .1-.1.2-.1.3l.8.6-.4 1.6\"/></g>",
+      "body": "<path d=\"M2 32c0 5.9 1.7 11.4 4.6 16h50.7c2.9-4.6 4.6-10.1 4.6-16s-1.7-11.4-4.6-16H6.6C3.7 20.6 2 26.1 2 32z\" fill=\"#ffce31\"/><g fill=\"#ed4c5c\"><path d=\"M57.4 16C52.1 7.6 42.7 2 32 2S11.9 7.6 6.6 16h50.8z\"/><path d=\"M6.6 48c5.3 8.4 14.7 14 25.4 14s20.1-5.6 25.4-14H6.6z\"/></g><g fill=\"#c8b100\"><path d=\"M9.2 28.7h3.2v1.8H9.2z\"/><path d=\"M9.2 41.9h3.3v1.7H9.2z\"/></g><path d=\"M8.9 39.1c-.3.2-.5.4-.5.5 0 .1.1.2.3.3.2.1.4.3.3.5.2-.2.3-.4.3-.6 0-.3-.2-.6-.4-.7\" fill=\"#ed4c5c\"/><path fill=\"#fff\" d=\"M9.7 30.5H12v11.4H9.7z\"/><g fill=\"#ed4c5c\"><path d=\"M14.4 34.7c-.5-.2-1.4-.4-2.4-.4-.3 0-.7 0-1.1.1-1.4.2-2.5.8-2.4 1.2L8 34.5c-.1-.5 1.1-1.1 2.6-1.4.5-.1 1-.1 1.4-.1 1 0 1.9.1 2.4.3v1.4\"/><path d=\"M9.7 36.2c-.6 0-1.1-.2-1.1-.5 0-.2.2-.5.6-.7h.6l-.1 1.2\"/><path d=\"M12 35.3c.4.1.7.2.9.3.1.1-.3.5-.9.8v-1.1\"/><path d=\"M8.2 38.4c-.1-.2.6-.6 1.5-.9.4-.1.7-.3 1.2-.5 1.2-.5 2.2-1.2 2-1.4l.2 1.2c.1.2-.7.8-1.9 1.4-.4.2-1.1.5-1.5.6-.7.2-1.3.6-1.3.7l-.2-1.1\"/></g><g fill=\"#c8b100\"><path d=\"M30.7 28.7h3.2v1.8h-3.2z\"/><path d=\"M30.6 41.9h3.3v1.7h-3.3z\"/></g><path d=\"M34.2 39.1c.3.2.5.4.5.5 0 .1-.1.2-.3.3-.2.2-.4.5-.3.6-.2-.2-.3-.4-.3-.6 0-.4.2-.7.4-.8\" fill=\"#ed4c5c\"/><path fill=\"#fff\" d=\"M31.1 30.5h2.3v11.4h-2.3z\"/><g fill=\"#ed4c5c\"><path d=\"M28.7 34.7c.5-.2 1.4-.4 2.4-.4.3 0 .7 0 1.1.1 1.4.2 2.5.8 2.4 1.2l.5-1.2c.1-.5-1.1-1.1-2.6-1.4h-1.4c-1 0-1.9.1-2.4.3v1.4\"/><path d=\"M33.4 36.2c.6 0 1.1-.2 1.1-.5 0-.2-.2-.5-.6-.7h-.6l.1 1.2\"/><path d=\"M31.1 35.3c-.4.1-.7.2-.9.3-.1.1.3.5.9.8v-1.1\"/><path d=\"M34.9 38.4c.1-.2-.6-.6-1.5-.9-.4-.1-.7-.3-1.2-.5-1.2-.5-2.2-1.2-2-1.4l-.2 1.2c-.1.2.7.8 1.9 1.4.4.2 1.1.5 1.5.6.7.2 1.3.7 1.2.8l.3-1.2\"/><path d=\"M21.5 22.3c1.9 0 5.8.4 7.2 1.8-1.5 3.6-3.9 2.1-7.2 2.1-3.2 0-5.7 1.5-7.2-2.1 1.4-1.4 5.2-1.8 7.2-1.8\"/></g><g fill=\"#c8b100\"><path d=\"M26.4 26.3c-1.2-.7-3-.8-4.9-.8-1.9 0-3.7.2-4.9.8L17 28c1.1.3 2.7.5 4.5.5 1.8 0 3.3-.2 4.5-.5l.4-1.7\"/><path d=\"M28.1 22c-.4-.3-1.2-.6-1.9-.6-.3 0-.6 0-.9.1 0 0-.6-.8-2-.8-.5 0-.9.1-1.3.3v-.1c-.1-.2-.3-.4-.5-.4s-.5.3-.5.5v.1c-.4-.2-.8-.3-1.3-.3-1.4 0-2 .9-2 .8-.3-.1-.6-.1-.9-.1-4.6 0-2.3 3.1-2.3 3.1l.5-.6c-1.1-1.4-.1-2.2 1.9-2.2.3 0 .5 0 .7.1-.7 1 .6 1.9.6 1.9l.3-.5c-.7-.5-.8-2.2 1.2-2.2.5 0 .9.1 1.3.4 0 .1-.1 1.5-.2 1.7l.8.7.8-.7c-.1-.3-.2-1.6-.2-1.7.3-.2.8-.4 1.3-.4 2.1 0 2.1 1.7 1.2 2.2l.3.5s1.1-.9.6-1.9c.2 0 .5-.1.7-.1 2.4 0 2.5 1.8 1.9 2.2l.4.6c-.2 0 .9-1.4-.5-2.6\"/></g><path d=\"M20.9 20.1c0-.3.3-.6.6-.6.4 0 .6.3.6.6s-.3.6-.6.6-.6-.3-.6-.6\" fill=\"#005bbf\"/><path fill=\"#c8b100\" d=\"M21.3 18.4v.3H21v.3h.3v1h-.4V20.3h1.2l.1-.2-.1-.1h-.4v-1h.3v-.3h-.3v-.3z\"/><path d=\"M21.5 28.3c-1.6 0-3-.2-4.1-.5 1.1-.3 2.5-.5 4.1-.5 1.6 0 3 .2 4.1.5-1 .3-2.5.5-4.1.5\" fill=\"#ed4c5c\"/><g fill=\"#fff\"><path d=\"M21.6 45.6c-1.9 0-3.7-.5-5.3-1.2-1.2-.6-1.9-1.7-1.9-3v-4.8h14.4v4.8c0 1.3-.8 2.5-1.9 3-1.6.8-3.4 1.2-5.3 1.2\"/><path d=\"M21.5 28.6h7.2v8h-7.2z\"/></g><path d=\"M21.6 41.4c0 1.9-1.6 3.4-3.6 3.4s-3.6-1.5-3.6-3.4v-4.8h7.2v4.8\" fill=\"#ed4c5c\"/><g fill=\"#c8b100\"><path d=\"M15.9 44.2c.2.1.5.3.9.4v-8.2H16l-.1 7.8\"/><path d=\"M14.3 41.3c0 1 .4 1.8.8 2.2v-7.1h-.8v4.9\"/></g><path d=\"M17.5 44.8h.8v-8.4h-.8v8.4\" fill=\"#c7b500\"/><path d=\"M19.1 44.6c.3-.1.7-.3.9-.4v-7.8h-.8l-.1 8.2\" fill=\"#c8b100\"/><path fill=\"#ed4c5c\" d=\"M14.3 28.6h7.2v8h-7.2z\"/><path d=\"M20.8 43.5c.4-.3.7-1 .8-1.8v-5.2h-.8v7\" fill=\"#c8b100\"/><g fill=\"#ed4c5c\"><path d=\"M28.8 36.6v4.8c0 1.9-1.6 3.4-3.6 3.4s-3.6-1.5-3.6-3.4v-4.8h7.2\"/><path d=\"M26.2 30c.3.6.3 2.1-.6 1.8.2.1.3.8.6 1.2.5.6 1.1.1 1-.6-.2-1.1-.1-1.8.1-2.9 0 .1.5.1.7-.1-.1.3-.2.7 0 .7-.2.3-.7.8-.8 1.1-.1.7 1 2-.2 2.3-.8.2-.3.8 0 1.1 0 0-.4 1.3-.2 1.2-.8.3-.6-.4-.6-.4.4-1.2-.7-1.3-.6-1.5-1-.1.1.9-.8.9-.2 0-.6.2-.6.2-1.1-.1-.5-1.1-.1-1 .3.1.6.6.6-.1 0 0-.5-.8.8-.8-.5 0-.8-.4-1-.9-.2.1-.5.6-1.6.7 0 0-.3-1.1 0-.9.4.2.6.2 1-.2-.2-.3-1.4-.7-1.2-1.4 0-.2.6-.5.6-.5-.1.5.2 1 .8 1 .8.1.5-.2.6-.4.1-.2.7.1.5-.4 0-.1-.7-.2-.5-.5.4-.5 1-.1 1.5.4\"/><path d=\"M21.6 44.6l-.2-.5.2-.6.2.6-.2.5\"/></g><g fill=\"#c8b100\"><path d=\"M16.5 30.3v.5h.2v.4h-.5v1h.3v2.2h-.6v1.1H20v-1.1h-.5v-2.2h.2v-1h-.5v-.4h.3v-.5h-1v.5h.2v.4h-.5V30h.3v-.5h-1.1v.5h.3v1.2h-.5v-.4h.2v-.5z\"/><path d=\"M27.8 42.6v-5h-5.2v5l2.4 1.1h.3l2.5-1.1M25 38v1.7L23.3 38H25m-2.1.1l2 2-2 2v-4m.2 4.4l1.9-1.9v2.8l-1.9-.9m2.2.8v-2.8l1.9 1.9-1.9.9m2.1-1.2l-2-2 2-2v4M25.3 38H27l-1.7 1.7V38\"/></g><path d=\"M19.2 36.5c0-1.5 1-2.6 2.3-2.6s2.3 1.2 2.3 2.6c0 1.4-1 2.6-2.3 2.6s-2.3-1.1-2.3-2.6\" fill=\"#ed4c5c\"/><path d=\"M19.9 36.5c0-1.1.7-1.9 1.6-1.9.9 0 1.6.9 1.6 1.9 0 1.1-.7 1.9-1.6 1.9-.8.1-1.6-.8-1.6-1.9\" fill=\"#005bbf\"/><g fill=\"#c8b100\"><path d=\"M20.8 35.2l-.4 1.1.3.1-.2.4h.6l-.2-.4.3-.1-.4-1.1\"/><path d=\"M22.3 35.2l-.4 1.1.3.1-.2.4h.6l-.1-.4.3-.1-.5-1.1\"/><path d=\"M21.6 36.5l-.5 1.1.3.1-.1.4h.5l-.1-.4.3-.1-.4-1.1\"/></g>",
       "width": 64,
       "height": 64
+    };
+    exports.__esModule = true;
+    exports.default = data;
+    /***/
+  },
+
+  /***/
+  "./node_modules/@iconify/icons-emojione/flag-for-flag-united-kingdom.js":
+  /*!******************************************************************************!*\
+    !*** ./node_modules/@iconify/icons-emojione/flag-for-flag-united-kingdom.js ***!
+    \******************************************************************************/
+
+  /*! no static exports found */
+
+  /***/
+  function node_modulesIconifyIconsEmojioneFlagForFlagUnitedKingdomJs(module, exports) {
+    var data = {
+      "body": "<g fill=\"#2a5f9e\"><path d=\"M22 60.3V46.5l-10.3 7.6c2.9 2.7 6.4 4.8 10.3 6.2\"/><path d=\"M42 60.3c3.9-1.4 7.4-3.5 10.3-6.2L42 46.4v13.9\"/><path d=\"M3.7 42c.3 1 .7 1.9 1.2 2.9L8.8 42H3.7\"/><path d=\"M55.2 42l3.9 2.9c.4-.9.8-1.9 1.2-2.9h-5.1\"/></g><g fill=\"#fff\"><path d=\"M23.5 38H2.6c.3 1.4.7 2.7 1.1 4h5.1l-3.9 2.9c.8 1.7 1.7 3.2 2.8 4.7L18 42h4v2l-11.7 8.6 1.4 1.4L22 46.5v13.8c1.3.5 2.6.8 4 1.1V38h-2.5\"/><path d=\"M61.4 38H38v23.4c1.4-.3 2.7-.7 4-1.1V46.5L52.3 54c1.4-1.3 2.6-2.7 3.8-4.2L45.4 42h6.8l6.1 4.5c.3-.5.6-1.1.8-1.6L55.2 42h5.1c.4-1.3.8-2.6 1.1-4\"/></g><g fill=\"#ed4c5c\"><path d=\"M7.7 49.6c.8 1.1 1.6 2.1 2.5 3.1L22 44.1v-2h-4L7.7 49.6\"/><path d=\"M45.5 42l10.7 7.8c.4-.5.7-1 1.1-1.5.1-.1.1-.2.2-.2.3-.5.7-1.1 1-1.6L52.2 42h-6.7\"/></g><g fill=\"#2a5f9e\"><path d=\"M42 3.7v13.8l10.3-7.6C49.4 7.2 45.9 5.1 42 3.7\"/><path d=\"M22 3.7c-3.9 1.4-7.4 3.5-10.3 6.2L22 17.6V3.7\"/><path d=\"M60.3 22c-.3-1-.7-1.9-1.2-2.9L55.2 22h5.1\"/><path d=\"M8.8 22l-3.9-2.9c-.4 1-.8 1.9-1.2 2.9h5.1\"/></g><g fill=\"#fff\"><path d=\"M40.5 26H61.3c-.3-1.4-.7-2.7-1.1-4h-5.1l3.9-2.9c-.8-1.7-1.7-3.2-2.8-4.7L46 22h-4v-2l11.7-8.6-1.4-1.4L42 17.5V3.7c-1.3-.5-2.6-.8-4-1.1V26h2.5\"/><path d=\"M2.6 26H26V2.6c-1.4.3-2.7.7-4 1.1v13.8L11.7 10c-1.4 1.3-2.6 2.7-3.8 4.2L18.6 22h-6.8l-6.1-4.5c-.3.5-.6 1.1-.8 1.6L8.8 22H3.7c-.4 1.3-.8 2.6-1.1 4\"/></g><g fill=\"#ed4c5c\"><path d=\"M56.3 14.4c-.8-1.1-1.6-2.1-2.5-3.1L42 19.9v2h4l10.3-7.5\"/><path d=\"M18.5 22L7.9 14.2c-.4.5-.7 1-1.1 1.5-.1.1-.1.2-.2.2-.3.5-.7 1.1-1 1.6l6.1 4.5h6.8\"/><path d=\"M61.4 26H38V2.6c-1.9-.4-3.9-.6-6-.6s-4.1.2-6 .6V26H2.6c-.4 1.9-.6 3.9-.6 6s.2 4.1.6 6H26v23.4c1.9.4 3.9.6 6 .6s4.1-.2 6-.6V38h23.4c.4-1.9.6-3.9.6-6s-.2-4.1-.6-6\"/></g>",
+      "width": 64,
+      "height": 64
+    };
+    exports.__esModule = true;
+    exports.default = data;
+    /***/
+  },
+
+  /***/
+  "./node_modules/@iconify/icons-fa-solid/check-circle.js":
+  /*!**************************************************************!*\
+    !*** ./node_modules/@iconify/icons-fa-solid/check-circle.js ***!
+    \**************************************************************/
+
+  /*! no static exports found */
+
+  /***/
+  function node_modulesIconifyIconsFaSolidCheckCircleJs(module, exports) {
+    var data = {
+      "body": "<path d=\"M504 256c0 136.967-111.033 248-248 248S8 392.967 8 256 119.033 8 256 8s248 111.033 248 248zM227.314 387.314l184-184c6.248-6.248 6.248-16.379 0-22.627l-22.627-22.627c-6.248-6.249-16.379-6.249-22.628 0L216 308.118l-70.059-70.059c-6.248-6.248-16.379-6.248-22.628 0l-22.627 22.627c-6.248 6.248-6.248 16.379 0 22.627l104 104c6.249 6.249 16.379 6.249 22.628.001z\" fill=\"currentColor\"/>",
+      "width": 512,
+      "height": 512
+    };
+    exports.__esModule = true;
+    exports.default = data;
+    /***/
+  },
+
+  /***/
+  "./node_modules/@iconify/icons-fa-solid/exclamation-circle.js":
+  /*!********************************************************************!*\
+    !*** ./node_modules/@iconify/icons-fa-solid/exclamation-circle.js ***!
+    \********************************************************************/
+
+  /*! no static exports found */
+
+  /***/
+  function node_modulesIconifyIconsFaSolidExclamationCircleJs(module, exports) {
+    var data = {
+      "body": "<path d=\"M504 256c0 136.997-111.043 248-248 248S8 392.997 8 256C8 119.083 119.043 8 256 8s248 111.083 248 248zm-248 50c-25.405 0-46 20.595-46 46s20.595 46 46 46 46-20.595 46-46-20.595-46-46-46zm-43.673-165.346l7.418 136c.347 6.364 5.609 11.346 11.982 11.346h48.546c6.373 0 11.635-4.982 11.982-11.346l7.418-136c.375-6.874-5.098-12.654-11.982-12.654h-63.383c-6.884 0-12.356 5.78-11.981 12.654z\" fill=\"currentColor\"/>",
+      "width": 512,
+      "height": 512
+    };
+    exports.__esModule = true;
+    exports.default = data;
+    /***/
+  },
+
+  /***/
+  "./node_modules/@iconify/icons-fa-solid/key.js":
+  /*!*****************************************************!*\
+    !*** ./node_modules/@iconify/icons-fa-solid/key.js ***!
+    \*****************************************************/
+
+  /*! no static exports found */
+
+  /***/
+  function node_modulesIconifyIconsFaSolidKeyJs(module, exports) {
+    var data = {
+      "body": "<path d=\"M512 176.001C512 273.203 433.202 352 336 352c-11.22 0-22.19-1.062-32.827-3.069l-24.012 27.014A23.999 23.999 0 0 1 261.223 384H224v40c0 13.255-10.745 24-24 24h-40v40c0 13.255-10.745 24-24 24H24c-13.255 0-24-10.745-24-24v-78.059c0-6.365 2.529-12.47 7.029-16.971l161.802-161.802C163.108 213.814 160 195.271 160 176 160 78.798 238.797.001 335.999 0 433.488-.001 512 78.511 512 176.001zM336 128c0 26.51 21.49 48 48 48s48-21.49 48-48-21.49-48-48-48-48 21.49-48 48z\" fill=\"currentColor\"/>",
+      "width": 512,
+      "height": 512
+    };
+    exports.__esModule = true;
+    exports.default = data;
+    /***/
+  },
+
+  /***/
+  "./node_modules/@iconify/icons-ic/baseline-forum.js":
+  /*!**********************************************************!*\
+    !*** ./node_modules/@iconify/icons-ic/baseline-forum.js ***!
+    \**********************************************************/
+
+  /*! no static exports found */
+
+  /***/
+  function node_modulesIconifyIconsIcBaselineForumJs(module, exports) {
+    var data = {
+      "body": "<path d=\"M21 6h-2v9H6v2c0 .55.45 1 1 1h11l4 4V7c0-.55-.45-1-1-1zm-4 6V3c0-.55-.45-1-1-1H3c-.55 0-1 .45-1 1v14l4-4h10c.55 0 1-.45 1-1z\" fill=\"currentColor\"/>",
+      "width": 24,
+      "height": 24
     };
     exports.__esModule = true;
     exports.default = data;
@@ -218565,26 +218761,6 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
   },
 
   /***/
-  "./node_modules/@iconify/icons-ic/twotone-contacts.js":
-  /*!************************************************************!*\
-    !*** ./node_modules/@iconify/icons-ic/twotone-contacts.js ***!
-    \************************************************************/
-
-  /*! no static exports found */
-
-  /***/
-  function node_modulesIconifyIconsIcTwotoneContactsJs(module, exports) {
-    var data = {
-      "body": "<path opacity=\".3\" d=\"M20 6H4v12h16V6zm-8 1a2.5 2.5 0 0 1 0 5 2.5 2.5 0 0 1 0-5zm5 10H7v-1.01C7 13.9 10.31 13 12 13s5 .9 5 2.99V17z\" fill=\"currentColor\"/><path d=\"M4 20h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2zM4 6h16v12H4V6zm0-6h16v2H4zm0 22h16v2H4zm8-10a2.5 2.5 0 0 0 0-5 2.5 2.5 0 0 0 0 5zm0-3.5c.55 0 1 .45 1 1s-.45 1-1 1-1-.45-1-1 .45-1 1-1zm0 4.5c-1.69 0-5 .9-5 2.99V17h10v-1.01C17 13.9 13.69 13 12 13zm-3.19 2.5c.61-.52 2.03-1 3.19-1 1.17 0 2.59.48 3.2 1H8.81z\" fill=\"currentColor\"/>",
-      "width": 24,
-      "height": 24
-    };
-    exports.__esModule = true;
-    exports.default = data;
-    /***/
-  },
-
-  /***/
   "./node_modules/@iconify/icons-ic/twotone-date-range.js":
   /*!**************************************************************!*\
     !*** ./node_modules/@iconify/icons-ic/twotone-date-range.js ***!
@@ -218816,26 +218992,6 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
   function node_modulesIconifyIconsIcTwotoneLayersJs(module, exports) {
     var data = {
       "body": "<path opacity=\".3\" d=\"M6.26 9L12 13.47 17.74 9 12 4.53z\" fill=\"currentColor\"/><path d=\"M19.37 12.8l-7.38 5.74-7.37-5.73L3 14.07l9 7 9-7zM12 2L3 9l1.63 1.27L12 16l7.36-5.73L21 9l-9-7zm0 11.47L6.26 9 12 4.53 17.74 9 12 13.47z\" fill=\"currentColor\"/>",
-      "width": 24,
-      "height": 24
-    };
-    exports.__esModule = true;
-    exports.default = data;
-    /***/
-  },
-
-  /***/
-  "./node_modules/@iconify/icons-ic/twotone-list-alt.js":
-  /*!************************************************************!*\
-    !*** ./node_modules/@iconify/icons-ic/twotone-list-alt.js ***!
-    \************************************************************/
-
-  /*! no static exports found */
-
-  /***/
-  function node_modulesIconifyIconsIcTwotoneListAltJs(module, exports) {
-    var data = {
-      "body": "<path opacity=\".3\" d=\"M5 19h14V5H5v14zm6-12h6v2h-6V7zm0 4h6v2h-6v-2zm0 4h6v2h-6v-2zM7 7h2v2H7V7zm0 4h2v2H7v-2zm0 4h2v2H7v-2z\" fill=\"currentColor\"/><path d=\"M11 7h6v2h-6zm0 4h6v2h-6zm0 4h6v2h-6zM7 7h2v2H7zm0 4h2v2H7zm0 4h2v2H7zM20.1 3H3.9c-.5 0-.9.4-.9.9v16.2c0 .4.4.9.9.9h16.2c.4 0 .9-.5.9-.9V3.9c0-.5-.5-.9-.9-.9zM19 19H5V5h14v14z\" fill=\"currentColor\"/>",
       "width": 24,
       "height": 24
     };
@@ -219285,6 +219441,5926 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
   },
 
   /***/
+  "./node_modules/@ng-select/ng-select/fesm2015/ng-select-ng-select.js":
+  /*!***************************************************************************!*\
+    !*** ./node_modules/@ng-select/ng-select/fesm2015/ng-select-ng-select.js ***!
+    \***************************************************************************/
+
+  /*! exports provided: NgSelectComponent, NgSelectConfig, NgSelectModule, SELECTION_MODEL_FACTORY, ɵb, ɵc, ɵd, ɵe, ɵf, ɵg, ɵh, ɵi, ɵj, ɵk, ɵl, ɵm, ɵn, ɵo, ɵp, ɵq, ɵr, ɵs */
+
+  /***/
+  function node_modulesNgSelectNgSelectFesm2015NgSelectNgSelectJs(module, __webpack_exports__, __webpack_require__) {
+    "use strict";
+
+    __webpack_require__.r(__webpack_exports__);
+    /* harmony export (binding) */
+
+
+    __webpack_require__.d(__webpack_exports__, "NgSelectComponent", function () {
+      return NgSelectComponent;
+    });
+    /* harmony export (binding) */
+
+
+    __webpack_require__.d(__webpack_exports__, "NgSelectConfig", function () {
+      return NgSelectConfig;
+    });
+    /* harmony export (binding) */
+
+
+    __webpack_require__.d(__webpack_exports__, "NgSelectModule", function () {
+      return NgSelectModule;
+    });
+    /* harmony export (binding) */
+
+
+    __webpack_require__.d(__webpack_exports__, "SELECTION_MODEL_FACTORY", function () {
+      return SELECTION_MODEL_FACTORY;
+    });
+    /* harmony export (binding) */
+
+
+    __webpack_require__.d(__webpack_exports__, "ɵb", function () {
+      return DefaultSelectionModelFactory;
+    });
+    /* harmony export (binding) */
+
+
+    __webpack_require__.d(__webpack_exports__, "ɵc", function () {
+      return DefaultSelectionModel;
+    });
+    /* harmony export (binding) */
+
+
+    __webpack_require__.d(__webpack_exports__, "ɵd", function () {
+      return NgDropdownPanelService;
+    });
+    /* harmony export (binding) */
+
+
+    __webpack_require__.d(__webpack_exports__, "ɵe", function () {
+      return NgItemLabelDirective;
+    });
+    /* harmony export (binding) */
+
+
+    __webpack_require__.d(__webpack_exports__, "ɵf", function () {
+      return NgOptionTemplateDirective;
+    });
+    /* harmony export (binding) */
+
+
+    __webpack_require__.d(__webpack_exports__, "ɵg", function () {
+      return NgOptgroupTemplateDirective;
+    });
+    /* harmony export (binding) */
+
+
+    __webpack_require__.d(__webpack_exports__, "ɵh", function () {
+      return NgLabelTemplateDirective;
+    });
+    /* harmony export (binding) */
+
+
+    __webpack_require__.d(__webpack_exports__, "ɵi", function () {
+      return NgMultiLabelTemplateDirective;
+    });
+    /* harmony export (binding) */
+
+
+    __webpack_require__.d(__webpack_exports__, "ɵj", function () {
+      return NgHeaderTemplateDirective;
+    });
+    /* harmony export (binding) */
+
+
+    __webpack_require__.d(__webpack_exports__, "ɵk", function () {
+      return NgFooterTemplateDirective;
+    });
+    /* harmony export (binding) */
+
+
+    __webpack_require__.d(__webpack_exports__, "ɵl", function () {
+      return NgNotFoundTemplateDirective;
+    });
+    /* harmony export (binding) */
+
+
+    __webpack_require__.d(__webpack_exports__, "ɵm", function () {
+      return NgTypeToSearchTemplateDirective;
+    });
+    /* harmony export (binding) */
+
+
+    __webpack_require__.d(__webpack_exports__, "ɵn", function () {
+      return NgLoadingTextTemplateDirective;
+    });
+    /* harmony export (binding) */
+
+
+    __webpack_require__.d(__webpack_exports__, "ɵo", function () {
+      return NgTagTemplateDirective;
+    });
+    /* harmony export (binding) */
+
+
+    __webpack_require__.d(__webpack_exports__, "ɵp", function () {
+      return NgLoadingSpinnerTemplateDirective;
+    });
+    /* harmony export (binding) */
+
+
+    __webpack_require__.d(__webpack_exports__, "ɵq", function () {
+      return NgDropdownPanelComponent;
+    });
+    /* harmony export (binding) */
+
+
+    __webpack_require__.d(__webpack_exports__, "ɵr", function () {
+      return NgOptionComponent;
+    });
+    /* harmony export (binding) */
+
+
+    __webpack_require__.d(__webpack_exports__, "ɵs", function () {
+      return ConsoleService;
+    });
+    /* harmony import */
+
+
+    var _angular_core__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(
+    /*! @angular/core */
+    "./node_modules/@angular/core/fesm2015/core.js");
+    /* harmony import */
+
+
+    var _angular_forms__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(
+    /*! @angular/forms */
+    "./node_modules/@angular/forms/fesm2015/forms.js");
+    /* harmony import */
+
+
+    var rxjs_operators__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(
+    /*! rxjs/operators */
+    "./node_modules/rxjs/_esm2015/operators/index.js");
+    /* harmony import */
+
+
+    var rxjs__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(
+    /*! rxjs */
+    "./node_modules/rxjs/_esm2015/index.js");
+    /* harmony import */
+
+
+    var _angular_common__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(
+    /*! @angular/common */
+    "./node_modules/@angular/common/fesm2015/common.js");
+    /**
+     * @fileoverview added by tsickle
+     * @suppress {checkTypes,extraRequire,missingOverride,missingReturn,unusedPrivateMembers,uselessCode} checked by tsc
+     */
+
+    /** @type {?} */
+
+
+    var unescapedHTMLExp = /[&<>"']/g;
+    /** @type {?} */
+
+    var hasUnescapedHTMLExp = RegExp(unescapedHTMLExp.source);
+    /** @type {?} */
+
+    var htmlEscapes = {
+      '&': '&amp;',
+      '<': '&lt;',
+      '>': '&gt;',
+      '"': '&quot;',
+      '\'': '&#39;'
+    };
+    /**
+     * @param {?} string
+     * @return {?}
+     */
+
+    function escapeHTML(string) {
+      return string && hasUnescapedHTMLExp.test(string) ? string.replace(unescapedHTMLExp,
+      /**
+      * @param {?} chr
+      * @return {?}
+      */
+      function (chr) {
+        return htmlEscapes[chr];
+      }) : string;
+    }
+    /**
+     * @param {?} value
+     * @return {?}
+     */
+
+
+    function isDefined(value) {
+      return value !== undefined && value !== null;
+    }
+    /**
+     * @param {?} value
+     * @return {?}
+     */
+
+
+    function isObject(value) {
+      return typeof value === 'object' && isDefined(value);
+    }
+    /**
+     * @param {?} value
+     * @return {?}
+     */
+
+
+    function isPromise(value) {
+      return value instanceof Promise;
+    }
+    /**
+     * @param {?} value
+     * @return {?}
+     */
+
+
+    function isFunction(value) {
+      return value instanceof Function;
+    }
+    /**
+     * @fileoverview added by tsickle
+     * @suppress {checkTypes,extraRequire,missingOverride,missingReturn,unusedPrivateMembers,uselessCode} checked by tsc
+     */
+
+
+    var NgItemLabelDirective =
+    /*#__PURE__*/
+    function () {
+      /**
+       * @param {?} element
+       */
+      function NgItemLabelDirective(element) {
+        _classCallCheck(this, NgItemLabelDirective);
+
+        this.element = element;
+        this.escape = true;
+      }
+      /**
+       * @param {?} changes
+       * @return {?}
+       */
+
+
+      _createClass2(NgItemLabelDirective, [{
+        key: "ngOnChanges",
+        value: function ngOnChanges(changes) {
+          this.element.nativeElement.innerHTML = this.escape ? escapeHTML(this.ngItemLabel) : this.ngItemLabel;
+        }
+      }]);
+
+      return NgItemLabelDirective;
+    }();
+
+    NgItemLabelDirective.decorators = [{
+      type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Directive"],
+      args: [{
+        selector: '[ngItemLabel]'
+      }]
+    }];
+    /** @nocollapse */
+
+    NgItemLabelDirective.ctorParameters = function () {
+      return [{
+        type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["ElementRef"]
+      }];
+    };
+
+    NgItemLabelDirective.propDecorators = {
+      ngItemLabel: [{
+        type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Input"]
+      }],
+      escape: [{
+        type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Input"]
+      }]
+    };
+
+    if (false) {}
+
+    var NgOptionTemplateDirective =
+    /**
+     * @param {?} template
+     */
+    function NgOptionTemplateDirective(template) {
+      _classCallCheck(this, NgOptionTemplateDirective);
+
+      this.template = template;
+    };
+
+    NgOptionTemplateDirective.decorators = [{
+      type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Directive"],
+      args: [{
+        selector: '[ng-option-tmp]'
+      }]
+    }];
+    /** @nocollapse */
+
+    NgOptionTemplateDirective.ctorParameters = function () {
+      return [{
+        type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["TemplateRef"]
+      }];
+    };
+
+    if (false) {}
+
+    var NgOptgroupTemplateDirective =
+    /**
+     * @param {?} template
+     */
+    function NgOptgroupTemplateDirective(template) {
+      _classCallCheck(this, NgOptgroupTemplateDirective);
+
+      this.template = template;
+    };
+
+    NgOptgroupTemplateDirective.decorators = [{
+      type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Directive"],
+      args: [{
+        selector: '[ng-optgroup-tmp]'
+      }]
+    }];
+    /** @nocollapse */
+
+    NgOptgroupTemplateDirective.ctorParameters = function () {
+      return [{
+        type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["TemplateRef"]
+      }];
+    };
+
+    if (false) {}
+
+    var NgLabelTemplateDirective =
+    /**
+     * @param {?} template
+     */
+    function NgLabelTemplateDirective(template) {
+      _classCallCheck(this, NgLabelTemplateDirective);
+
+      this.template = template;
+    };
+
+    NgLabelTemplateDirective.decorators = [{
+      type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Directive"],
+      args: [{
+        selector: '[ng-label-tmp]'
+      }]
+    }];
+    /** @nocollapse */
+
+    NgLabelTemplateDirective.ctorParameters = function () {
+      return [{
+        type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["TemplateRef"]
+      }];
+    };
+
+    if (false) {}
+
+    var NgMultiLabelTemplateDirective =
+    /**
+     * @param {?} template
+     */
+    function NgMultiLabelTemplateDirective(template) {
+      _classCallCheck(this, NgMultiLabelTemplateDirective);
+
+      this.template = template;
+    };
+
+    NgMultiLabelTemplateDirective.decorators = [{
+      type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Directive"],
+      args: [{
+        selector: '[ng-multi-label-tmp]'
+      }]
+    }];
+    /** @nocollapse */
+
+    NgMultiLabelTemplateDirective.ctorParameters = function () {
+      return [{
+        type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["TemplateRef"]
+      }];
+    };
+
+    if (false) {}
+
+    var NgHeaderTemplateDirective =
+    /**
+     * @param {?} template
+     */
+    function NgHeaderTemplateDirective(template) {
+      _classCallCheck(this, NgHeaderTemplateDirective);
+
+      this.template = template;
+    };
+
+    NgHeaderTemplateDirective.decorators = [{
+      type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Directive"],
+      args: [{
+        selector: '[ng-header-tmp]'
+      }]
+    }];
+    /** @nocollapse */
+
+    NgHeaderTemplateDirective.ctorParameters = function () {
+      return [{
+        type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["TemplateRef"]
+      }];
+    };
+
+    if (false) {}
+
+    var NgFooterTemplateDirective =
+    /**
+     * @param {?} template
+     */
+    function NgFooterTemplateDirective(template) {
+      _classCallCheck(this, NgFooterTemplateDirective);
+
+      this.template = template;
+    };
+
+    NgFooterTemplateDirective.decorators = [{
+      type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Directive"],
+      args: [{
+        selector: '[ng-footer-tmp]'
+      }]
+    }];
+    /** @nocollapse */
+
+    NgFooterTemplateDirective.ctorParameters = function () {
+      return [{
+        type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["TemplateRef"]
+      }];
+    };
+
+    if (false) {}
+
+    var NgNotFoundTemplateDirective =
+    /**
+     * @param {?} template
+     */
+    function NgNotFoundTemplateDirective(template) {
+      _classCallCheck(this, NgNotFoundTemplateDirective);
+
+      this.template = template;
+    };
+
+    NgNotFoundTemplateDirective.decorators = [{
+      type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Directive"],
+      args: [{
+        selector: '[ng-notfound-tmp]'
+      }]
+    }];
+    /** @nocollapse */
+
+    NgNotFoundTemplateDirective.ctorParameters = function () {
+      return [{
+        type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["TemplateRef"]
+      }];
+    };
+
+    if (false) {}
+
+    var NgTypeToSearchTemplateDirective =
+    /**
+     * @param {?} template
+     */
+    function NgTypeToSearchTemplateDirective(template) {
+      _classCallCheck(this, NgTypeToSearchTemplateDirective);
+
+      this.template = template;
+    };
+
+    NgTypeToSearchTemplateDirective.decorators = [{
+      type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Directive"],
+      args: [{
+        selector: '[ng-typetosearch-tmp]'
+      }]
+    }];
+    /** @nocollapse */
+
+    NgTypeToSearchTemplateDirective.ctorParameters = function () {
+      return [{
+        type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["TemplateRef"]
+      }];
+    };
+
+    if (false) {}
+
+    var NgLoadingTextTemplateDirective =
+    /**
+     * @param {?} template
+     */
+    function NgLoadingTextTemplateDirective(template) {
+      _classCallCheck(this, NgLoadingTextTemplateDirective);
+
+      this.template = template;
+    };
+
+    NgLoadingTextTemplateDirective.decorators = [{
+      type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Directive"],
+      args: [{
+        selector: '[ng-loadingtext-tmp]'
+      }]
+    }];
+    /** @nocollapse */
+
+    NgLoadingTextTemplateDirective.ctorParameters = function () {
+      return [{
+        type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["TemplateRef"]
+      }];
+    };
+
+    if (false) {}
+
+    var NgTagTemplateDirective =
+    /**
+     * @param {?} template
+     */
+    function NgTagTemplateDirective(template) {
+      _classCallCheck(this, NgTagTemplateDirective);
+
+      this.template = template;
+    };
+
+    NgTagTemplateDirective.decorators = [{
+      type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Directive"],
+      args: [{
+        selector: '[ng-tag-tmp]'
+      }]
+    }];
+    /** @nocollapse */
+
+    NgTagTemplateDirective.ctorParameters = function () {
+      return [{
+        type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["TemplateRef"]
+      }];
+    };
+
+    if (false) {}
+
+    var NgLoadingSpinnerTemplateDirective =
+    /**
+     * @param {?} template
+     */
+    function NgLoadingSpinnerTemplateDirective(template) {
+      _classCallCheck(this, NgLoadingSpinnerTemplateDirective);
+
+      this.template = template;
+    };
+
+    NgLoadingSpinnerTemplateDirective.decorators = [{
+      type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Directive"],
+      args: [{
+        selector: '[ng-loadingspinner-tmp]'
+      }]
+    }];
+    /** @nocollapse */
+
+    NgLoadingSpinnerTemplateDirective.ctorParameters = function () {
+      return [{
+        type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["TemplateRef"]
+      }];
+    };
+
+    if (false) {}
+    /**
+     * @fileoverview added by tsickle
+     * @suppress {checkTypes,extraRequire,missingOverride,missingReturn,unusedPrivateMembers,uselessCode} checked by tsc
+     */
+
+
+    var ConsoleService =
+    /*#__PURE__*/
+    function () {
+      function ConsoleService() {
+        _classCallCheck(this, ConsoleService);
+      }
+
+      _createClass2(ConsoleService, [{
+        key: "warn",
+
+        /**
+         * @param {?} message
+         * @return {?}
+         */
+        value: function warn(message) {
+          console.warn(message);
+        }
+      }]);
+
+      return ConsoleService;
+    }();
+
+    ConsoleService.decorators = [{
+      type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Injectable"],
+      args: [{
+        providedIn: 'root'
+      }]
+    }];
+    /** @nocollapse */
+
+    ConsoleService.ngInjectableDef = Object(_angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵdefineInjectable"])({
+      factory: function ConsoleService_Factory() {
+        return new ConsoleService();
+      },
+      token: ConsoleService,
+      providedIn: "root"
+    });
+    /**
+     * @fileoverview added by tsickle
+     * @suppress {checkTypes,extraRequire,missingOverride,missingReturn,unusedPrivateMembers,uselessCode} checked by tsc
+     */
+
+    /**
+     * @return {?}
+     */
+
+    function newId() {
+      // First character is an 'a', it's good practice to tag id to begin with a letter
+      return 'axxxxxxxxxxx'.replace(/[x]/g,
+      /**
+      * @param {?} _
+      * @return {?}
+      */
+      function (_) {
+        // tslint:disable-next-line:no-bitwise
+
+        /** @type {?} */
+        var val = Math.random() * 16 | 0;
+        return val.toString(16);
+      });
+    }
+    /**
+     * @fileoverview added by tsickle
+     * @suppress {checkTypes,extraRequire,missingOverride,missingReturn,unusedPrivateMembers,uselessCode} checked by tsc
+     */
+
+    /** @type {?} */
+
+
+    var diacritics = {
+      "\u24B6": 'A',
+      "\uFF21": 'A',
+      "\xC0": 'A',
+      "\xC1": 'A',
+      "\xC2": 'A',
+      "\u1EA6": 'A',
+      "\u1EA4": 'A',
+      "\u1EAA": 'A',
+      "\u1EA8": 'A',
+      "\xC3": 'A',
+      "\u0100": 'A',
+      "\u0102": 'A',
+      "\u1EB0": 'A',
+      "\u1EAE": 'A',
+      "\u1EB4": 'A',
+      "\u1EB2": 'A',
+      "\u0226": 'A',
+      "\u01E0": 'A',
+      "\xC4": 'A',
+      "\u01DE": 'A',
+      "\u1EA2": 'A',
+      "\xC5": 'A',
+      "\u01FA": 'A',
+      "\u01CD": 'A',
+      "\u0200": 'A',
+      "\u0202": 'A',
+      "\u1EA0": 'A',
+      "\u1EAC": 'A',
+      "\u1EB6": 'A',
+      "\u1E00": 'A',
+      "\u0104": 'A',
+      "\u023A": 'A',
+      "\u2C6F": 'A',
+      "\uA732": 'AA',
+      "\xC6": 'AE',
+      "\u01FC": 'AE',
+      "\u01E2": 'AE',
+      "\uA734": 'AO',
+      "\uA736": 'AU',
+      "\uA738": 'AV',
+      "\uA73A": 'AV',
+      "\uA73C": 'AY',
+      "\u24B7": 'B',
+      "\uFF22": 'B',
+      "\u1E02": 'B',
+      "\u1E04": 'B',
+      "\u1E06": 'B',
+      "\u0243": 'B',
+      "\u0182": 'B',
+      "\u0181": 'B',
+      "\u24B8": 'C',
+      "\uFF23": 'C',
+      "\u0106": 'C',
+      "\u0108": 'C',
+      "\u010A": 'C',
+      "\u010C": 'C',
+      "\xC7": 'C',
+      "\u1E08": 'C',
+      "\u0187": 'C',
+      "\u023B": 'C',
+      "\uA73E": 'C',
+      "\u24B9": 'D',
+      "\uFF24": 'D',
+      "\u1E0A": 'D',
+      "\u010E": 'D',
+      "\u1E0C": 'D',
+      "\u1E10": 'D',
+      "\u1E12": 'D',
+      "\u1E0E": 'D',
+      "\u0110": 'D',
+      "\u018B": 'D',
+      "\u018A": 'D',
+      "\u0189": 'D',
+      "\uA779": 'D',
+      "\u01F1": 'DZ',
+      "\u01C4": 'DZ',
+      "\u01F2": 'Dz',
+      "\u01C5": 'Dz',
+      "\u24BA": 'E',
+      "\uFF25": 'E',
+      "\xC8": 'E',
+      "\xC9": 'E',
+      "\xCA": 'E',
+      "\u1EC0": 'E',
+      "\u1EBE": 'E',
+      "\u1EC4": 'E',
+      "\u1EC2": 'E',
+      "\u1EBC": 'E',
+      "\u0112": 'E',
+      "\u1E14": 'E',
+      "\u1E16": 'E',
+      "\u0114": 'E',
+      "\u0116": 'E',
+      "\xCB": 'E',
+      "\u1EBA": 'E',
+      "\u011A": 'E',
+      "\u0204": 'E',
+      "\u0206": 'E',
+      "\u1EB8": 'E',
+      "\u1EC6": 'E',
+      "\u0228": 'E',
+      "\u1E1C": 'E',
+      "\u0118": 'E',
+      "\u1E18": 'E',
+      "\u1E1A": 'E',
+      "\u0190": 'E',
+      "\u018E": 'E',
+      "\u24BB": 'F',
+      "\uFF26": 'F',
+      "\u1E1E": 'F',
+      "\u0191": 'F',
+      "\uA77B": 'F',
+      "\u24BC": 'G',
+      "\uFF27": 'G',
+      "\u01F4": 'G',
+      "\u011C": 'G',
+      "\u1E20": 'G',
+      "\u011E": 'G',
+      "\u0120": 'G',
+      "\u01E6": 'G',
+      "\u0122": 'G',
+      "\u01E4": 'G',
+      "\u0193": 'G',
+      "\uA7A0": 'G',
+      "\uA77D": 'G',
+      "\uA77E": 'G',
+      "\u24BD": 'H',
+      "\uFF28": 'H',
+      "\u0124": 'H',
+      "\u1E22": 'H',
+      "\u1E26": 'H',
+      "\u021E": 'H',
+      "\u1E24": 'H',
+      "\u1E28": 'H',
+      "\u1E2A": 'H',
+      "\u0126": 'H',
+      "\u2C67": 'H',
+      "\u2C75": 'H',
+      "\uA78D": 'H',
+      "\u24BE": 'I',
+      "\uFF29": 'I',
+      "\xCC": 'I',
+      "\xCD": 'I',
+      "\xCE": 'I',
+      "\u0128": 'I',
+      "\u012A": 'I',
+      "\u012C": 'I',
+      "\u0130": 'I',
+      "\xCF": 'I',
+      "\u1E2E": 'I',
+      "\u1EC8": 'I',
+      "\u01CF": 'I',
+      "\u0208": 'I',
+      "\u020A": 'I',
+      "\u1ECA": 'I',
+      "\u012E": 'I',
+      "\u1E2C": 'I',
+      "\u0197": 'I',
+      "\u24BF": 'J',
+      "\uFF2A": 'J',
+      "\u0134": 'J',
+      "\u0248": 'J',
+      "\u24C0": 'K',
+      "\uFF2B": 'K',
+      "\u1E30": 'K',
+      "\u01E8": 'K',
+      "\u1E32": 'K',
+      "\u0136": 'K',
+      "\u1E34": 'K',
+      "\u0198": 'K',
+      "\u2C69": 'K',
+      "\uA740": 'K',
+      "\uA742": 'K',
+      "\uA744": 'K',
+      "\uA7A2": 'K',
+      "\u24C1": 'L',
+      "\uFF2C": 'L',
+      "\u013F": 'L',
+      "\u0139": 'L',
+      "\u013D": 'L',
+      "\u1E36": 'L',
+      "\u1E38": 'L',
+      "\u013B": 'L',
+      "\u1E3C": 'L',
+      "\u1E3A": 'L',
+      "\u0141": 'L',
+      "\u023D": 'L',
+      "\u2C62": 'L',
+      "\u2C60": 'L',
+      "\uA748": 'L',
+      "\uA746": 'L',
+      "\uA780": 'L',
+      "\u01C7": 'LJ',
+      "\u01C8": 'Lj',
+      "\u24C2": 'M',
+      "\uFF2D": 'M',
+      "\u1E3E": 'M',
+      "\u1E40": 'M',
+      "\u1E42": 'M',
+      "\u2C6E": 'M',
+      "\u019C": 'M',
+      "\u24C3": 'N',
+      "\uFF2E": 'N',
+      "\u01F8": 'N',
+      "\u0143": 'N',
+      "\xD1": 'N',
+      "\u1E44": 'N',
+      "\u0147": 'N',
+      "\u1E46": 'N',
+      "\u0145": 'N',
+      "\u1E4A": 'N',
+      "\u1E48": 'N',
+      "\u0220": 'N',
+      "\u019D": 'N',
+      "\uA790": 'N',
+      "\uA7A4": 'N',
+      "\u01CA": 'NJ',
+      "\u01CB": 'Nj',
+      "\u24C4": 'O',
+      "\uFF2F": 'O',
+      "\xD2": 'O',
+      "\xD3": 'O',
+      "\xD4": 'O',
+      "\u1ED2": 'O',
+      "\u1ED0": 'O',
+      "\u1ED6": 'O',
+      "\u1ED4": 'O',
+      "\xD5": 'O',
+      "\u1E4C": 'O',
+      "\u022C": 'O',
+      "\u1E4E": 'O',
+      "\u014C": 'O',
+      "\u1E50": 'O',
+      "\u1E52": 'O',
+      "\u014E": 'O',
+      "\u022E": 'O',
+      "\u0230": 'O',
+      "\xD6": 'O',
+      "\u022A": 'O',
+      "\u1ECE": 'O',
+      "\u0150": 'O',
+      "\u01D1": 'O',
+      "\u020C": 'O',
+      "\u020E": 'O',
+      "\u01A0": 'O',
+      "\u1EDC": 'O',
+      "\u1EDA": 'O',
+      "\u1EE0": 'O',
+      "\u1EDE": 'O',
+      "\u1EE2": 'O',
+      "\u1ECC": 'O',
+      "\u1ED8": 'O',
+      "\u01EA": 'O',
+      "\u01EC": 'O',
+      "\xD8": 'O',
+      "\u01FE": 'O',
+      "\u0186": 'O',
+      "\u019F": 'O',
+      "\uA74A": 'O',
+      "\uA74C": 'O',
+      "\u01A2": 'OI',
+      "\uA74E": 'OO',
+      "\u0222": 'OU',
+      "\u24C5": 'P',
+      "\uFF30": 'P',
+      "\u1E54": 'P',
+      "\u1E56": 'P',
+      "\u01A4": 'P',
+      "\u2C63": 'P',
+      "\uA750": 'P',
+      "\uA752": 'P',
+      "\uA754": 'P',
+      "\u24C6": 'Q',
+      "\uFF31": 'Q',
+      "\uA756": 'Q',
+      "\uA758": 'Q',
+      "\u024A": 'Q',
+      "\u24C7": 'R',
+      "\uFF32": 'R',
+      "\u0154": 'R',
+      "\u1E58": 'R',
+      "\u0158": 'R',
+      "\u0210": 'R',
+      "\u0212": 'R',
+      "\u1E5A": 'R',
+      "\u1E5C": 'R',
+      "\u0156": 'R',
+      "\u1E5E": 'R',
+      "\u024C": 'R',
+      "\u2C64": 'R',
+      "\uA75A": 'R',
+      "\uA7A6": 'R',
+      "\uA782": 'R',
+      "\u24C8": 'S',
+      "\uFF33": 'S',
+      "\u1E9E": 'S',
+      "\u015A": 'S',
+      "\u1E64": 'S',
+      "\u015C": 'S',
+      "\u1E60": 'S',
+      "\u0160": 'S',
+      "\u1E66": 'S',
+      "\u1E62": 'S',
+      "\u1E68": 'S',
+      "\u0218": 'S',
+      "\u015E": 'S',
+      "\u2C7E": 'S',
+      "\uA7A8": 'S',
+      "\uA784": 'S',
+      "\u24C9": 'T',
+      "\uFF34": 'T',
+      "\u1E6A": 'T',
+      "\u0164": 'T',
+      "\u1E6C": 'T',
+      "\u021A": 'T',
+      "\u0162": 'T',
+      "\u1E70": 'T',
+      "\u1E6E": 'T',
+      "\u0166": 'T',
+      "\u01AC": 'T',
+      "\u01AE": 'T',
+      "\u023E": 'T',
+      "\uA786": 'T',
+      "\uA728": 'TZ',
+      "\u24CA": 'U',
+      "\uFF35": 'U',
+      "\xD9": 'U',
+      "\xDA": 'U',
+      "\xDB": 'U',
+      "\u0168": 'U',
+      "\u1E78": 'U',
+      "\u016A": 'U',
+      "\u1E7A": 'U',
+      "\u016C": 'U',
+      "\xDC": 'U',
+      "\u01DB": 'U',
+      "\u01D7": 'U',
+      "\u01D5": 'U',
+      "\u01D9": 'U',
+      "\u1EE6": 'U',
+      "\u016E": 'U',
+      "\u0170": 'U',
+      "\u01D3": 'U',
+      "\u0214": 'U',
+      "\u0216": 'U',
+      "\u01AF": 'U',
+      "\u1EEA": 'U',
+      "\u1EE8": 'U',
+      "\u1EEE": 'U',
+      "\u1EEC": 'U',
+      "\u1EF0": 'U',
+      "\u1EE4": 'U',
+      "\u1E72": 'U',
+      "\u0172": 'U',
+      "\u1E76": 'U',
+      "\u1E74": 'U',
+      "\u0244": 'U',
+      "\u24CB": 'V',
+      "\uFF36": 'V',
+      "\u1E7C": 'V',
+      "\u1E7E": 'V',
+      "\u01B2": 'V',
+      "\uA75E": 'V',
+      "\u0245": 'V',
+      "\uA760": 'VY',
+      "\u24CC": 'W',
+      "\uFF37": 'W',
+      "\u1E80": 'W',
+      "\u1E82": 'W',
+      "\u0174": 'W',
+      "\u1E86": 'W',
+      "\u1E84": 'W',
+      "\u1E88": 'W',
+      "\u2C72": 'W',
+      "\u24CD": 'X',
+      "\uFF38": 'X',
+      "\u1E8A": 'X',
+      "\u1E8C": 'X',
+      "\u24CE": 'Y',
+      "\uFF39": 'Y',
+      "\u1EF2": 'Y',
+      "\xDD": 'Y',
+      "\u0176": 'Y',
+      "\u1EF8": 'Y',
+      "\u0232": 'Y',
+      "\u1E8E": 'Y',
+      "\u0178": 'Y',
+      "\u1EF6": 'Y',
+      "\u1EF4": 'Y',
+      "\u01B3": 'Y',
+      "\u024E": 'Y',
+      "\u1EFE": 'Y',
+      "\u24CF": 'Z',
+      "\uFF3A": 'Z',
+      "\u0179": 'Z',
+      "\u1E90": 'Z',
+      "\u017B": 'Z',
+      "\u017D": 'Z',
+      "\u1E92": 'Z',
+      "\u1E94": 'Z',
+      "\u01B5": 'Z',
+      "\u0224": 'Z',
+      "\u2C7F": 'Z',
+      "\u2C6B": 'Z',
+      "\uA762": 'Z',
+      "\u24D0": 'a',
+      "\uFF41": 'a',
+      "\u1E9A": 'a',
+      "\xE0": 'a',
+      "\xE1": 'a',
+      "\xE2": 'a',
+      "\u1EA7": 'a',
+      "\u1EA5": 'a',
+      "\u1EAB": 'a',
+      "\u1EA9": 'a',
+      "\xE3": 'a',
+      "\u0101": 'a',
+      "\u0103": 'a',
+      "\u1EB1": 'a',
+      "\u1EAF": 'a',
+      "\u1EB5": 'a',
+      "\u1EB3": 'a',
+      "\u0227": 'a',
+      "\u01E1": 'a',
+      "\xE4": 'a',
+      "\u01DF": 'a',
+      "\u1EA3": 'a',
+      "\xE5": 'a',
+      "\u01FB": 'a',
+      "\u01CE": 'a',
+      "\u0201": 'a',
+      "\u0203": 'a',
+      "\u1EA1": 'a',
+      "\u1EAD": 'a',
+      "\u1EB7": 'a',
+      "\u1E01": 'a',
+      "\u0105": 'a',
+      "\u2C65": 'a',
+      "\u0250": 'a',
+      "\uA733": 'aa',
+      "\xE6": 'ae',
+      "\u01FD": 'ae',
+      "\u01E3": 'ae',
+      "\uA735": 'ao',
+      "\uA737": 'au',
+      "\uA739": 'av',
+      "\uA73B": 'av',
+      "\uA73D": 'ay',
+      "\u24D1": 'b',
+      "\uFF42": 'b',
+      "\u1E03": 'b',
+      "\u1E05": 'b',
+      "\u1E07": 'b',
+      "\u0180": 'b',
+      "\u0183": 'b',
+      "\u0253": 'b',
+      "\u24D2": 'c',
+      "\uFF43": 'c',
+      "\u0107": 'c',
+      "\u0109": 'c',
+      "\u010B": 'c',
+      "\u010D": 'c',
+      "\xE7": 'c',
+      "\u1E09": 'c',
+      "\u0188": 'c',
+      "\u023C": 'c',
+      "\uA73F": 'c',
+      "\u2184": 'c',
+      "\u24D3": 'd',
+      "\uFF44": 'd',
+      "\u1E0B": 'd',
+      "\u010F": 'd',
+      "\u1E0D": 'd',
+      "\u1E11": 'd',
+      "\u1E13": 'd',
+      "\u1E0F": 'd',
+      "\u0111": 'd',
+      "\u018C": 'd',
+      "\u0256": 'd',
+      "\u0257": 'd',
+      "\uA77A": 'd',
+      "\u01F3": 'dz',
+      "\u01C6": 'dz',
+      "\u24D4": 'e',
+      "\uFF45": 'e',
+      "\xE8": 'e',
+      "\xE9": 'e',
+      "\xEA": 'e',
+      "\u1EC1": 'e',
+      "\u1EBF": 'e',
+      "\u1EC5": 'e',
+      "\u1EC3": 'e',
+      "\u1EBD": 'e',
+      "\u0113": 'e',
+      "\u1E15": 'e',
+      "\u1E17": 'e',
+      "\u0115": 'e',
+      "\u0117": 'e',
+      "\xEB": 'e',
+      "\u1EBB": 'e',
+      "\u011B": 'e',
+      "\u0205": 'e',
+      "\u0207": 'e',
+      "\u1EB9": 'e',
+      "\u1EC7": 'e',
+      "\u0229": 'e',
+      "\u1E1D": 'e',
+      "\u0119": 'e',
+      "\u1E19": 'e',
+      "\u1E1B": 'e',
+      "\u0247": 'e',
+      "\u025B": 'e',
+      "\u01DD": 'e',
+      "\u24D5": 'f',
+      "\uFF46": 'f',
+      "\u1E1F": 'f',
+      "\u0192": 'f',
+      "\uA77C": 'f',
+      "\u24D6": 'g',
+      "\uFF47": 'g',
+      "\u01F5": 'g',
+      "\u011D": 'g',
+      "\u1E21": 'g',
+      "\u011F": 'g',
+      "\u0121": 'g',
+      "\u01E7": 'g',
+      "\u0123": 'g',
+      "\u01E5": 'g',
+      "\u0260": 'g',
+      "\uA7A1": 'g',
+      "\u1D79": 'g',
+      "\uA77F": 'g',
+      "\u24D7": 'h',
+      "\uFF48": 'h',
+      "\u0125": 'h',
+      "\u1E23": 'h',
+      "\u1E27": 'h',
+      "\u021F": 'h',
+      "\u1E25": 'h',
+      "\u1E29": 'h',
+      "\u1E2B": 'h',
+      "\u1E96": 'h',
+      "\u0127": 'h',
+      "\u2C68": 'h',
+      "\u2C76": 'h',
+      "\u0265": 'h',
+      "\u0195": 'hv',
+      "\u24D8": 'i',
+      "\uFF49": 'i',
+      "\xEC": 'i',
+      "\xED": 'i',
+      "\xEE": 'i',
+      "\u0129": 'i',
+      "\u012B": 'i',
+      "\u012D": 'i',
+      "\xEF": 'i',
+      "\u1E2F": 'i',
+      "\u1EC9": 'i',
+      "\u01D0": 'i',
+      "\u0209": 'i',
+      "\u020B": 'i',
+      "\u1ECB": 'i',
+      "\u012F": 'i',
+      "\u1E2D": 'i',
+      "\u0268": 'i',
+      "\u0131": 'i',
+      "\u24D9": 'j',
+      "\uFF4A": 'j',
+      "\u0135": 'j',
+      "\u01F0": 'j',
+      "\u0249": 'j',
+      "\u24DA": 'k',
+      "\uFF4B": 'k',
+      "\u1E31": 'k',
+      "\u01E9": 'k',
+      "\u1E33": 'k',
+      "\u0137": 'k',
+      "\u1E35": 'k',
+      "\u0199": 'k',
+      "\u2C6A": 'k',
+      "\uA741": 'k',
+      "\uA743": 'k',
+      "\uA745": 'k',
+      "\uA7A3": 'k',
+      "\u24DB": 'l',
+      "\uFF4C": 'l',
+      "\u0140": 'l',
+      "\u013A": 'l',
+      "\u013E": 'l',
+      "\u1E37": 'l',
+      "\u1E39": 'l',
+      "\u013C": 'l',
+      "\u1E3D": 'l',
+      "\u1E3B": 'l',
+      "\u017F": 'l',
+      "\u0142": 'l',
+      "\u019A": 'l',
+      "\u026B": 'l',
+      "\u2C61": 'l',
+      "\uA749": 'l',
+      "\uA781": 'l',
+      "\uA747": 'l',
+      "\u01C9": 'lj',
+      "\u24DC": 'm',
+      "\uFF4D": 'm',
+      "\u1E3F": 'm',
+      "\u1E41": 'm',
+      "\u1E43": 'm',
+      "\u0271": 'm',
+      "\u026F": 'm',
+      "\u24DD": 'n',
+      "\uFF4E": 'n',
+      "\u01F9": 'n',
+      "\u0144": 'n',
+      "\xF1": 'n',
+      "\u1E45": 'n',
+      "\u0148": 'n',
+      "\u1E47": 'n',
+      "\u0146": 'n',
+      "\u1E4B": 'n',
+      "\u1E49": 'n',
+      "\u019E": 'n',
+      "\u0272": 'n',
+      "\u0149": 'n',
+      "\uA791": 'n',
+      "\uA7A5": 'n',
+      "\u01CC": 'nj',
+      "\u24DE": 'o',
+      "\uFF4F": 'o',
+      "\xF2": 'o',
+      "\xF3": 'o',
+      "\xF4": 'o',
+      "\u1ED3": 'o',
+      "\u1ED1": 'o',
+      "\u1ED7": 'o',
+      "\u1ED5": 'o',
+      "\xF5": 'o',
+      "\u1E4D": 'o',
+      "\u022D": 'o',
+      "\u1E4F": 'o',
+      "\u014D": 'o',
+      "\u1E51": 'o',
+      "\u1E53": 'o',
+      "\u014F": 'o',
+      "\u022F": 'o',
+      "\u0231": 'o',
+      "\xF6": 'o',
+      "\u022B": 'o',
+      "\u1ECF": 'o',
+      "\u0151": 'o',
+      "\u01D2": 'o',
+      "\u020D": 'o',
+      "\u020F": 'o',
+      "\u01A1": 'o',
+      "\u1EDD": 'o',
+      "\u1EDB": 'o',
+      "\u1EE1": 'o',
+      "\u1EDF": 'o',
+      "\u1EE3": 'o',
+      "\u1ECD": 'o',
+      "\u1ED9": 'o',
+      "\u01EB": 'o',
+      "\u01ED": 'o',
+      "\xF8": 'o',
+      "\u01FF": 'o',
+      "\u0254": 'o',
+      "\uA74B": 'o',
+      "\uA74D": 'o',
+      "\u0275": 'o',
+      "\u01A3": 'oi',
+      "\u0223": 'ou',
+      "\uA74F": 'oo',
+      "\u24DF": 'p',
+      "\uFF50": 'p',
+      "\u1E55": 'p',
+      "\u1E57": 'p',
+      "\u01A5": 'p',
+      "\u1D7D": 'p',
+      "\uA751": 'p',
+      "\uA753": 'p',
+      "\uA755": 'p',
+      "\u24E0": 'q',
+      "\uFF51": 'q',
+      "\u024B": 'q',
+      "\uA757": 'q',
+      "\uA759": 'q',
+      "\u24E1": 'r',
+      "\uFF52": 'r',
+      "\u0155": 'r',
+      "\u1E59": 'r',
+      "\u0159": 'r',
+      "\u0211": 'r',
+      "\u0213": 'r',
+      "\u1E5B": 'r',
+      "\u1E5D": 'r',
+      "\u0157": 'r',
+      "\u1E5F": 'r',
+      "\u024D": 'r',
+      "\u027D": 'r',
+      "\uA75B": 'r',
+      "\uA7A7": 'r',
+      "\uA783": 'r',
+      "\u24E2": 's',
+      "\uFF53": 's',
+      "\xDF": 's',
+      "\u015B": 's',
+      "\u1E65": 's',
+      "\u015D": 's',
+      "\u1E61": 's',
+      "\u0161": 's',
+      "\u1E67": 's',
+      "\u1E63": 's',
+      "\u1E69": 's',
+      "\u0219": 's',
+      "\u015F": 's',
+      "\u023F": 's',
+      "\uA7A9": 's',
+      "\uA785": 's',
+      "\u1E9B": 's',
+      "\u24E3": 't',
+      "\uFF54": 't',
+      "\u1E6B": 't',
+      "\u1E97": 't',
+      "\u0165": 't',
+      "\u1E6D": 't',
+      "\u021B": 't',
+      "\u0163": 't',
+      "\u1E71": 't',
+      "\u1E6F": 't',
+      "\u0167": 't',
+      "\u01AD": 't',
+      "\u0288": 't',
+      "\u2C66": 't',
+      "\uA787": 't',
+      "\uA729": 'tz',
+      "\u24E4": 'u',
+      "\uFF55": 'u',
+      "\xF9": 'u',
+      "\xFA": 'u',
+      "\xFB": 'u',
+      "\u0169": 'u',
+      "\u1E79": 'u',
+      "\u016B": 'u',
+      "\u1E7B": 'u',
+      "\u016D": 'u',
+      "\xFC": 'u',
+      "\u01DC": 'u',
+      "\u01D8": 'u',
+      "\u01D6": 'u',
+      "\u01DA": 'u',
+      "\u1EE7": 'u',
+      "\u016F": 'u',
+      "\u0171": 'u',
+      "\u01D4": 'u',
+      "\u0215": 'u',
+      "\u0217": 'u',
+      "\u01B0": 'u',
+      "\u1EEB": 'u',
+      "\u1EE9": 'u',
+      "\u1EEF": 'u',
+      "\u1EED": 'u',
+      "\u1EF1": 'u',
+      "\u1EE5": 'u',
+      "\u1E73": 'u',
+      "\u0173": 'u',
+      "\u1E77": 'u',
+      "\u1E75": 'u',
+      "\u0289": 'u',
+      "\u24E5": 'v',
+      "\uFF56": 'v',
+      "\u1E7D": 'v',
+      "\u1E7F": 'v',
+      "\u028B": 'v',
+      "\uA75F": 'v',
+      "\u028C": 'v',
+      "\uA761": 'vy',
+      "\u24E6": 'w',
+      "\uFF57": 'w',
+      "\u1E81": 'w',
+      "\u1E83": 'w',
+      "\u0175": 'w',
+      "\u1E87": 'w',
+      "\u1E85": 'w',
+      "\u1E98": 'w',
+      "\u1E89": 'w',
+      "\u2C73": 'w',
+      "\u24E7": 'x',
+      "\uFF58": 'x',
+      "\u1E8B": 'x',
+      "\u1E8D": 'x',
+      "\u24E8": 'y',
+      "\uFF59": 'y',
+      "\u1EF3": 'y',
+      "\xFD": 'y',
+      "\u0177": 'y',
+      "\u1EF9": 'y',
+      "\u0233": 'y',
+      "\u1E8F": 'y',
+      "\xFF": 'y',
+      "\u1EF7": 'y',
+      "\u1E99": 'y',
+      "\u1EF5": 'y',
+      "\u01B4": 'y',
+      "\u024F": 'y',
+      "\u1EFF": 'y',
+      "\u24E9": 'z',
+      "\uFF5A": 'z',
+      "\u017A": 'z',
+      "\u1E91": 'z',
+      "\u017C": 'z',
+      "\u017E": 'z',
+      "\u1E93": 'z',
+      "\u1E95": 'z',
+      "\u01B6": 'z',
+      "\u0225": 'z',
+      "\u0240": 'z',
+      "\u2C6C": 'z',
+      "\uA763": 'z',
+      "\u0386": "\u0391",
+      "\u0388": "\u0395",
+      "\u0389": "\u0397",
+      "\u038A": "\u0399",
+      "\u03AA": "\u0399",
+      "\u038C": "\u039F",
+      "\u038E": "\u03A5",
+      "\u03AB": "\u03A5",
+      "\u038F": "\u03A9",
+      "\u03AC": "\u03B1",
+      "\u03AD": "\u03B5",
+      "\u03AE": "\u03B7",
+      "\u03AF": "\u03B9",
+      "\u03CA": "\u03B9",
+      "\u0390": "\u03B9",
+      "\u03CC": "\u03BF",
+      "\u03CD": "\u03C5",
+      "\u03CB": "\u03C5",
+      "\u03B0": "\u03C5",
+      "\u03C9": "\u03C9",
+      "\u03C2": "\u03C3"
+    };
+    /**
+     * @param {?} text
+     * @return {?}
+     */
+
+    function stripSpecialChars(text) {
+      /** @type {?} */
+      var match =
+      /**
+      * @param {?} a
+      * @return {?}
+      */
+      function match(a) {
+        return diacritics[a] || a;
+      };
+
+      return text.replace(/[^\u0000-\u007E]/g, match);
+    }
+    /**
+     * @fileoverview added by tsickle
+     * @suppress {checkTypes,extraRequire,missingOverride,missingReturn,unusedPrivateMembers,uselessCode} checked by tsc
+     */
+
+
+    var ItemsList =
+    /*#__PURE__*/
+    function () {
+      /**
+       * @param {?} _ngSelect
+       * @param {?} _selectionModel
+       */
+      function ItemsList(_ngSelect, _selectionModel) {
+        _classCallCheck(this, ItemsList);
+
+        this._ngSelect = _ngSelect;
+        this._selectionModel = _selectionModel;
+        this._items = [];
+        this._filteredItems = [];
+        this._markedIndex = -1;
+      }
+      /**
+       * @return {?}
+       */
+
+
+      _createClass2(ItemsList, [{
+        key: "setItems",
+
+        /**
+         * @param {?} items
+         * @return {?}
+         */
+        value: function setItems(items) {
+          var _this773 = this;
+
+          this._items = items.map(
+          /**
+          * @param {?} item
+          * @param {?} index
+          * @return {?}
+          */
+          function (item, index) {
+            return _this773.mapItem(item, index);
+          });
+
+          if (this._ngSelect.groupBy) {
+            this._groups = this._groupBy(this._items, this._ngSelect.groupBy);
+            this._items = this._flatten(this._groups);
+          } else {
+            this._groups = new Map();
+
+            this._groups.set(undefined, this._items);
+          }
+
+          this._filteredItems = _toConsumableArray(this._items);
+        }
+        /**
+         * @param {?} item
+         * @return {?}
+         */
+
+      }, {
+        key: "select",
+        value: function select(item) {
+          if (item.selected || this.maxItemsSelected) {
+            return;
+          }
+          /** @type {?} */
+
+
+          var multiple = this._ngSelect.multiple;
+
+          if (!multiple) {
+            this.clearSelected();
+          }
+
+          this._selectionModel.select(item, multiple, this._ngSelect.selectableGroupAsModel);
+
+          if (this._ngSelect.hideSelected) {
+            this._hideSelected(item);
+          }
+        }
+        /**
+         * @param {?} item
+         * @return {?}
+         */
+
+      }, {
+        key: "unselect",
+        value: function unselect(item) {
+          if (!item.selected) {
+            return;
+          }
+
+          this._selectionModel.unselect(item, this._ngSelect.multiple);
+
+          if (this._ngSelect.hideSelected && isDefined(item.index) && this._ngSelect.multiple) {
+            this._showSelected(item);
+          }
+        }
+        /**
+         * @param {?} value
+         * @return {?}
+         */
+
+      }, {
+        key: "findItem",
+        value: function findItem(value) {
+          var _this774 = this;
+
+          /** @type {?} */
+          var findBy;
+
+          if (this._ngSelect.compareWith) {
+            findBy =
+            /**
+            * @param {?} item
+            * @return {?}
+            */
+            function findBy(item) {
+              return _this774._ngSelect.compareWith(item.value, value);
+            };
+          } else if (this._ngSelect.bindValue) {
+            findBy =
+            /**
+            * @param {?} item
+            * @return {?}
+            */
+            function findBy(item) {
+              return !item.children && _this774.resolveNested(item.value, _this774._ngSelect.bindValue) === value;
+            };
+          } else {
+            findBy =
+            /**
+            * @param {?} item
+            * @return {?}
+            */
+            function findBy(item) {
+              return item.value === value || !item.children && item.label && item.label === _this774.resolveNested(value, _this774._ngSelect.bindLabel);
+            };
+          }
+
+          return this._items.find(
+          /**
+          * @param {?} item
+          * @return {?}
+          */
+          function (item) {
+            return findBy(item);
+          });
+        }
+        /**
+         * @param {?} item
+         * @return {?}
+         */
+
+      }, {
+        key: "addItem",
+        value: function addItem(item) {
+          /** @type {?} */
+          var option = this.mapItem(item, this._items.length);
+
+          this._items.push(option);
+
+          this._filteredItems.push(option);
+
+          return option;
+        }
+        /**
+         * @param {?=} keepDisabled
+         * @return {?}
+         */
+
+      }, {
+        key: "clearSelected",
+        value: function clearSelected() {
+          var keepDisabled = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : false;
+
+          this._selectionModel.clear(keepDisabled);
+
+          this._items.forEach(
+          /**
+          * @param {?} item
+          * @return {?}
+          */
+          function (item) {
+            item.selected = keepDisabled && item.selected && item.disabled;
+            item.marked = false;
+          });
+
+          if (this._ngSelect.hideSelected) {
+            this.resetFilteredItems();
+          }
+        }
+        /**
+         * @param {?} term
+         * @return {?}
+         */
+
+      }, {
+        key: "findByLabel",
+        value: function findByLabel(term) {
+          term = stripSpecialChars(term).toLocaleLowerCase();
+          return this.filteredItems.find(
+          /**
+          * @param {?} item
+          * @return {?}
+          */
+          function (item) {
+            /** @type {?} */
+            var label = stripSpecialChars(item.label).toLocaleLowerCase();
+            return label.substr(0, term.length) === term;
+          });
+        }
+        /**
+         * @param {?} term
+         * @return {?}
+         */
+
+      }, {
+        key: "filter",
+        value: function filter(term) {
+          var _this775 = this;
+
+          if (!term) {
+            this.resetFilteredItems();
+            return;
+          }
+
+          this._filteredItems = [];
+          term = this._ngSelect.searchFn ? term : stripSpecialChars(term).toLocaleLowerCase();
+          /** @type {?} */
+
+          var match = this._ngSelect.searchFn || this._defaultSearchFn;
+          /** @type {?} */
+
+          var hideSelected = this._ngSelect.hideSelected;
+
+          for (var _i48 = 0, _Array$from3 = Array.from(this._groups.keys()); _i48 < _Array$from3.length; _i48++) {
+            var key = _Array$from3[_i48];
+
+            /** @type {?} */
+            var matchedItems = [];
+            var _iteratorNormalCompletion67 = true;
+            var _didIteratorError67 = false;
+            var _iteratorError67 = undefined;
+
+            try {
+              for (var _iterator69 = this._groups.get(key)[Symbol.iterator](), _step67; !(_iteratorNormalCompletion67 = (_step67 = _iterator69.next()).done); _iteratorNormalCompletion67 = true) {
+                var item = _step67.value;
+
+                if (hideSelected && (item.parent && item.parent.selected || item.selected)) {
+                  continue;
+                }
+                /** @type {?} */
+
+
+                var searchItem = this._ngSelect.searchFn ? item.value : item;
+
+                if (match(term, searchItem)) {
+                  matchedItems.push(item);
+                }
+              }
+            } catch (err) {
+              _didIteratorError67 = true;
+              _iteratorError67 = err;
+            } finally {
+              try {
+                if (!_iteratorNormalCompletion67 && _iterator69.return != null) {
+                  _iterator69.return();
+                }
+              } finally {
+                if (_didIteratorError67) {
+                  throw _iteratorError67;
+                }
+              }
+            }
+
+            if (matchedItems.length > 0) {
+              (function () {
+                var _this775$_filteredIte;
+
+                var _matchedItems$slice = matchedItems.slice(-1),
+                    _matchedItems$slice2 = _slicedToArray(_matchedItems$slice, 1),
+                    last = _matchedItems$slice2[0];
+
+                if (last.parent) {
+                  /** @type {?} */
+                  var head = _this775._items.find(
+                  /**
+                  * @param {?} x
+                  * @return {?}
+                  */
+                  function (x) {
+                    return x === last.parent;
+                  });
+
+                  _this775._filteredItems.push(head);
+                }
+
+                (_this775$_filteredIte = _this775._filteredItems).push.apply(_this775$_filteredIte, matchedItems);
+              })();
+            }
+          }
+        }
+        /**
+         * @return {?}
+         */
+
+      }, {
+        key: "resetFilteredItems",
+        value: function resetFilteredItems() {
+          if (this._filteredItems.length === this._items.length) {
+            return;
+          }
+
+          if (this._ngSelect.hideSelected && this.selectedItems.length > 0) {
+            this._filteredItems = this._items.filter(
+            /**
+            * @param {?} x
+            * @return {?}
+            */
+            function (x) {
+              return !x.selected;
+            });
+          } else {
+            this._filteredItems = this._items;
+          }
+        }
+        /**
+         * @return {?}
+         */
+
+      }, {
+        key: "unmarkItem",
+        value: function unmarkItem() {
+          this._markedIndex = -1;
+        }
+        /**
+         * @return {?}
+         */
+
+      }, {
+        key: "markNextItem",
+        value: function markNextItem() {
+          this._stepToItem(+1);
+        }
+        /**
+         * @return {?}
+         */
+
+      }, {
+        key: "markPreviousItem",
+        value: function markPreviousItem() {
+          this._stepToItem(-1);
+        }
+        /**
+         * @param {?} item
+         * @return {?}
+         */
+
+      }, {
+        key: "markItem",
+        value: function markItem(item) {
+          this._markedIndex = this._filteredItems.indexOf(item);
+        }
+        /**
+         * @param {?=} markDefault
+         * @return {?}
+         */
+
+      }, {
+        key: "markSelectedOrDefault",
+        value: function markSelectedOrDefault(markDefault) {
+          if (this._filteredItems.length === 0) {
+            return;
+          }
+          /** @type {?} */
+
+
+          var lastMarkedIndex = this._getLastMarkedIndex();
+
+          if (lastMarkedIndex > -1) {
+            this._markedIndex = lastMarkedIndex;
+          } else {
+            this._markedIndex = markDefault ? this.filteredItems.findIndex(
+            /**
+            * @param {?} x
+            * @return {?}
+            */
+            function (x) {
+              return !x.disabled;
+            }) : -1;
+          }
+        }
+        /**
+         * @param {?} option
+         * @param {?} key
+         * @return {?}
+         */
+
+      }, {
+        key: "resolveNested",
+        value: function resolveNested(option, key) {
+          if (!isObject(option)) {
+            return option;
+          }
+
+          if (key.indexOf('.') === -1) {
+            return option[key];
+          } else {
+            /** @type {?} */
+            var keys = key.split('.');
+            /** @type {?} */
+
+            var value = option;
+
+            for (var i = 0, _len42 = keys.length; i < _len42; ++i) {
+              if (value == null) {
+                return null;
+              }
+
+              value = value[keys[i]];
+            }
+
+            return value;
+          }
+        }
+        /**
+         * @param {?} item
+         * @param {?} index
+         * @return {?}
+         */
+
+      }, {
+        key: "mapItem",
+        value: function mapItem(item, index) {
+          /** @type {?} */
+          var label = isDefined(item.$ngOptionLabel) ? item.$ngOptionLabel : this.resolveNested(item, this._ngSelect.bindLabel);
+          /** @type {?} */
+
+          var value = isDefined(item.$ngOptionValue) ? item.$ngOptionValue : item;
+          return {
+            index: index,
+            label: isDefined(label) ? label.toString() : '',
+            value: value,
+            disabled: item.disabled,
+            htmlId: "".concat(this._ngSelect.dropdownId, "-").concat(index)
+          };
+        }
+        /**
+         * @return {?}
+         */
+
+      }, {
+        key: "mapSelectedItems",
+        value: function mapSelectedItems() {
+          var _this776 = this;
+
+          /** @type {?} */
+          var multiple = this._ngSelect.multiple;
+          var _iteratorNormalCompletion68 = true;
+          var _didIteratorError68 = false;
+          var _iteratorError68 = undefined;
+
+          try {
+            for (var _iterator70 = this.selectedItems[Symbol.iterator](), _step68; !(_iteratorNormalCompletion68 = (_step68 = _iterator70.next()).done); _iteratorNormalCompletion68 = true) {
+              var selected = _step68.value;
+
+              /** @type {?} */
+              var value = this._ngSelect.bindValue ? this.resolveNested(selected.value, this._ngSelect.bindValue) : selected.value;
+              /** @type {?} */
+
+              var item = isDefined(value) ? this.findItem(value) : null;
+
+              this._selectionModel.unselect(selected, multiple);
+
+              this._selectionModel.select(item || selected, multiple, this._ngSelect.selectableGroupAsModel);
+            }
+          } catch (err) {
+            _didIteratorError68 = true;
+            _iteratorError68 = err;
+          } finally {
+            try {
+              if (!_iteratorNormalCompletion68 && _iterator70.return != null) {
+                _iterator70.return();
+              }
+            } finally {
+              if (_didIteratorError68) {
+                throw _iteratorError68;
+              }
+            }
+          }
+
+          if (this._ngSelect.hideSelected) {
+            this._filteredItems = this.filteredItems.filter(
+            /**
+            * @param {?} x
+            * @return {?}
+            */
+            function (x) {
+              return _this776.selectedItems.indexOf(x) === -1;
+            });
+          }
+        }
+        /**
+         * @private
+         * @param {?} item
+         * @return {?}
+         */
+
+      }, {
+        key: "_showSelected",
+        value: function _showSelected(item) {
+          this._filteredItems.push(item);
+
+          if (item.parent) {
+            /** @type {?} */
+            var _parent9 = item.parent;
+            /** @type {?} */
+
+            var parentExists = this._filteredItems.find(
+            /**
+            * @param {?} x
+            * @return {?}
+            */
+            function (x) {
+              return x === _parent9;
+            });
+
+            if (!parentExists) {
+              this._filteredItems.push(_parent9);
+            }
+          } else if (item.children) {
+            var _iteratorNormalCompletion69 = true;
+            var _didIteratorError69 = false;
+            var _iteratorError69 = undefined;
+
+            try {
+              for (var _iterator71 = item.children[Symbol.iterator](), _step69; !(_iteratorNormalCompletion69 = (_step69 = _iterator71.next()).done); _iteratorNormalCompletion69 = true) {
+                var child = _step69.value;
+                child.selected = false;
+
+                this._filteredItems.push(child);
+              }
+            } catch (err) {
+              _didIteratorError69 = true;
+              _iteratorError69 = err;
+            } finally {
+              try {
+                if (!_iteratorNormalCompletion69 && _iterator71.return != null) {
+                  _iterator71.return();
+                }
+              } finally {
+                if (_didIteratorError69) {
+                  throw _iteratorError69;
+                }
+              }
+            }
+          }
+
+          this._filteredItems = _toConsumableArray(this._filteredItems.sort(
+          /**
+          * @param {?} a
+          * @param {?} b
+          * @return {?}
+          */
+          function (a, b) {
+            return a.index - b.index;
+          }));
+        }
+        /**
+         * @private
+         * @param {?} item
+         * @return {?}
+         */
+
+      }, {
+        key: "_hideSelected",
+        value: function _hideSelected(item) {
+          this._filteredItems = this._filteredItems.filter(
+          /**
+          * @param {?} x
+          * @return {?}
+          */
+          function (x) {
+            return x !== item;
+          });
+
+          if (item.parent) {
+            /** @type {?} */
+            var children = item.parent.children;
+
+            if (children.every(
+            /**
+            * @param {?} x
+            * @return {?}
+            */
+            function (x) {
+              return x.selected;
+            })) {
+              this._filteredItems = this._filteredItems.filter(
+              /**
+              * @param {?} x
+              * @return {?}
+              */
+              function (x) {
+                return x !== item.parent;
+              });
+            }
+          } else if (item.children) {
+            this._filteredItems = this.filteredItems.filter(
+            /**
+            * @param {?} x
+            * @return {?}
+            */
+            function (x) {
+              return x.parent !== item;
+            });
+          }
+        }
+        /**
+         * @private
+         * @param {?} search
+         * @param {?} opt
+         * @return {?}
+         */
+
+      }, {
+        key: "_defaultSearchFn",
+        value: function _defaultSearchFn(search, opt) {
+          /** @type {?} */
+          var label = stripSpecialChars(opt.label).toLocaleLowerCase();
+          return label.indexOf(search) > -1;
+        }
+        /**
+         * @private
+         * @param {?} steps
+         * @return {?}
+         */
+
+      }, {
+        key: "_getNextItemIndex",
+        value: function _getNextItemIndex(steps) {
+          if (steps > 0) {
+            return this._markedIndex === this._filteredItems.length - 1 ? 0 : this._markedIndex + 1;
+          }
+
+          return this._markedIndex <= 0 ? this._filteredItems.length - 1 : this._markedIndex - 1;
+        }
+        /**
+         * @private
+         * @param {?} steps
+         * @return {?}
+         */
+
+      }, {
+        key: "_stepToItem",
+        value: function _stepToItem(steps) {
+          if (this._filteredItems.length === 0 || this._filteredItems.every(
+          /**
+          * @param {?} x
+          * @return {?}
+          */
+          function (x) {
+            return x.disabled;
+          })) {
+            return;
+          }
+
+          this._markedIndex = this._getNextItemIndex(steps);
+
+          if (this.markedItem.disabled) {
+            this._stepToItem(steps);
+          }
+        }
+        /**
+         * @private
+         * @return {?}
+         */
+
+      }, {
+        key: "_getLastMarkedIndex",
+        value: function _getLastMarkedIndex() {
+          if (this._ngSelect.hideSelected) {
+            return -1;
+          }
+
+          if (this._markedIndex > -1 && this.markedItem === undefined) {
+            return -1;
+          }
+          /** @type {?} */
+
+
+          var selectedIndex = this._filteredItems.indexOf(this.lastSelectedItem);
+
+          if (this.lastSelectedItem && selectedIndex < 0) {
+            return -1;
+          }
+
+          return Math.max(this.markedIndex, selectedIndex);
+        }
+        /**
+         * @private
+         * @param {?} items
+         * @param {?} prop
+         * @return {?}
+         */
+
+      }, {
+        key: "_groupBy",
+        value: function _groupBy(items, prop) {
+          var _this777 = this;
+
+          /** @type {?} */
+          var groups = new Map();
+
+          if (items.length === 0) {
+            return groups;
+          } // Check if items are already grouped by given key.
+
+
+          if (Array.isArray(items[0].value[
+          /** @type {?} */
+          prop])) {
+            var _iteratorNormalCompletion70 = true;
+            var _didIteratorError70 = false;
+            var _iteratorError70 = undefined;
+
+            try {
+              for (var _iterator72 = items[Symbol.iterator](), _step70; !(_iteratorNormalCompletion70 = (_step70 = _iterator72.next()).done); _iteratorNormalCompletion70 = true) {
+                var item = _step70.value;
+
+                /** @type {?} */
+                var children = (item.value[
+                /** @type {?} */
+                prop] || []).map(
+                /**
+                * @param {?} x
+                * @param {?} index
+                * @return {?}
+                */
+                function (x, index) {
+                  return _this777.mapItem(x, index);
+                });
+                groups.set(item, children);
+              }
+            } catch (err) {
+              _didIteratorError70 = true;
+              _iteratorError70 = err;
+            } finally {
+              try {
+                if (!_iteratorNormalCompletion70 && _iterator72.return != null) {
+                  _iterator72.return();
+                }
+              } finally {
+                if (_didIteratorError70) {
+                  throw _iteratorError70;
+                }
+              }
+            }
+
+            return groups;
+          }
+          /** @type {?} */
+
+
+          var isFnKey = isFunction(this._ngSelect.groupBy);
+          /** @type {?} */
+
+          var keyFn =
+          /**
+          * @param {?} item
+          * @return {?}
+          */
+          function keyFn(item) {
+            /** @type {?} */
+            var key = isFnKey ?
+            /** @type {?} */
+            prop(item.value) : item.value[
+            /** @type {?} */
+            prop];
+            return isDefined(key) ? key : undefined;
+          }; // Group items by key.
+
+
+          var _iteratorNormalCompletion71 = true;
+          var _didIteratorError71 = false;
+          var _iteratorError71 = undefined;
+
+          try {
+            for (var _iterator73 = items[Symbol.iterator](), _step71; !(_iteratorNormalCompletion71 = (_step71 = _iterator73.next()).done); _iteratorNormalCompletion71 = true) {
+              var _item3 = _step71.value;
+
+              /** @type {?} */
+              var key = keyFn(_item3);
+              /** @type {?} */
+
+              var group = groups.get(key);
+
+              if (group) {
+                group.push(_item3);
+              } else {
+                groups.set(key, [_item3]);
+              }
+            }
+          } catch (err) {
+            _didIteratorError71 = true;
+            _iteratorError71 = err;
+          } finally {
+            try {
+              if (!_iteratorNormalCompletion71 && _iterator73.return != null) {
+                _iterator73.return();
+              }
+            } finally {
+              if (_didIteratorError71) {
+                throw _iteratorError71;
+              }
+            }
+          }
+
+          return groups;
+        }
+        /**
+         * @private
+         * @param {?} groups
+         * @return {?}
+         */
+
+      }, {
+        key: "_flatten",
+        value: function _flatten(groups) {
+          var _this778 = this;
+
+          /** @type {?} */
+          var isGroupByFn = isFunction(this._ngSelect.groupBy);
+          /** @type {?} */
+
+          var items = [];
+
+          var _loop10 = function _loop10() {
+            var key = _Array$from4[_i49];
+
+            /** @type {?} */
+            var i = items.length;
+
+            if (key === undefined) {
+              /** @type {?} */
+              var withoutGroup = groups.get(undefined) || [];
+              items.push.apply(items, _toConsumableArray(withoutGroup.map(
+              /**
+              * @param {?} x
+              * @return {?}
+              */
+              function (x) {
+                return Object.assign({}, x, {
+                  index: i++
+                });
+              })));
+              return "continue";
+            }
+            /** @type {?} */
+
+
+            var isObjectKey = isObject(key);
+            /** @type {?} */
+
+            var parent = {
+              label: isObjectKey ? '' : String(key),
+              children: undefined,
+              parent: null,
+              index: i++,
+              disabled: !_this778._ngSelect.selectableGroup,
+              htmlId: newId()
+            };
+            /** @type {?} */
+
+            var groupKey = isGroupByFn ? _this778._ngSelect.bindLabel :
+            /** @type {?} */
+            _this778._ngSelect.groupBy;
+            /** @type {?} */
+
+            var groupValue = _this778._ngSelect.groupValue ||
+            /**
+            * @return {?}
+            */
+            function () {
+              if (isObjectKey) {
+                return (
+                  /** @type {?} */
+                  key.value
+                );
+              }
+
+              return _defineProperty({}, groupKey, key);
+            };
+            /** @type {?} */
+
+
+            var children = groups.get(key).map(
+            /**
+            * @param {?} x
+            * @return {?}
+            */
+            function (x) {
+              x.parent = parent;
+              x.children = undefined;
+              x.index = i++;
+              return x;
+            });
+            parent.children = children;
+            parent.value = groupValue(key, children.map(
+            /**
+            * @param {?} x
+            * @return {?}
+            */
+            function (x) {
+              return x.value;
+            }));
+            items.push(parent);
+            items.push.apply(items, _toConsumableArray(children));
+          };
+
+          for (var _i49 = 0, _Array$from4 = Array.from(groups.keys()); _i49 < _Array$from4.length; _i49++) {
+            var _ret = _loop10();
+
+            if (_ret === "continue") continue;
+          }
+
+          return items;
+        }
+      }, {
+        key: "items",
+        get: function get() {
+          return this._items;
+        }
+        /**
+         * @return {?}
+         */
+
+      }, {
+        key: "filteredItems",
+        get: function get() {
+          return this._filteredItems;
+        }
+        /**
+         * @return {?}
+         */
+
+      }, {
+        key: "markedIndex",
+        get: function get() {
+          return this._markedIndex;
+        }
+        /**
+         * @return {?}
+         */
+
+      }, {
+        key: "selectedItems",
+        get: function get() {
+          return this._selectionModel.value;
+        }
+        /**
+         * @return {?}
+         */
+
+      }, {
+        key: "markedItem",
+        get: function get() {
+          return this._filteredItems[this._markedIndex];
+        }
+        /**
+         * @return {?}
+         */
+
+      }, {
+        key: "noItemsToSelect",
+        get: function get() {
+          return this._ngSelect.hideSelected && this._items.length === this.selectedItems.length;
+        }
+        /**
+         * @return {?}
+         */
+
+      }, {
+        key: "maxItemsSelected",
+        get: function get() {
+          return this._ngSelect.multiple && this._ngSelect.maxSelectedItems <= this.selectedItems.length;
+        }
+        /**
+         * @return {?}
+         */
+
+      }, {
+        key: "lastSelectedItem",
+        get: function get() {
+          /** @type {?} */
+          var i = this.selectedItems.length - 1;
+
+          for (; i >= 0; i--) {
+            /** @type {?} */
+            var item = this.selectedItems[i];
+
+            if (!item.disabled) {
+              return item;
+            }
+          }
+
+          return null;
+        }
+      }]);
+
+      return ItemsList;
+    }();
+
+    if (false) {}
+    /**
+     * @fileoverview added by tsickle
+     * @suppress {checkTypes,extraRequire,missingOverride,missingReturn,unusedPrivateMembers,uselessCode} checked by tsc
+     */
+
+    /**
+     * @record
+     */
+
+
+    function NgOption() {}
+
+    if (false) {}
+    /** @enum {number} */
+
+
+    var KeyCode = {
+      Tab: 9,
+      Enter: 13,
+      Esc: 27,
+      Space: 32,
+      ArrowUp: 38,
+      ArrowDown: 40,
+      Backspace: 8
+    };
+    KeyCode[KeyCode.Tab] = 'Tab';
+    KeyCode[KeyCode.Enter] = 'Enter';
+    KeyCode[KeyCode.Esc] = 'Esc';
+    KeyCode[KeyCode.Space] = 'Space';
+    KeyCode[KeyCode.ArrowUp] = 'ArrowUp';
+    KeyCode[KeyCode.ArrowDown] = 'ArrowDown';
+    KeyCode[KeyCode.Backspace] = 'Backspace';
+    /**
+     * @fileoverview added by tsickle
+     * @suppress {checkTypes,extraRequire,missingOverride,missingReturn,unusedPrivateMembers,uselessCode} checked by tsc
+     */
+
+    /**
+     * @record
+     */
+
+    function ItemsRangeResult() {}
+
+    if (false) {}
+    /**
+     * @record
+     */
+
+
+    function PanelDimensions() {}
+
+    if (false) {}
+
+    var NgDropdownPanelService =
+    /*#__PURE__*/
+    function () {
+      function NgDropdownPanelService() {
+        _classCallCheck(this, NgDropdownPanelService);
+
+        this._dimensions = {
+          itemHeight: 0,
+          panelHeight: 0,
+          itemsPerViewport: 0
+        };
+      }
+      /**
+       * @return {?}
+       */
+
+
+      _createClass2(NgDropdownPanelService, [{
+        key: "calculateItems",
+
+        /**
+         * @param {?} scrollPos
+         * @param {?} itemsLength
+         * @param {?} buffer
+         * @return {?}
+         */
+        value: function calculateItems(scrollPos, itemsLength, buffer) {
+          /** @type {?} */
+          var d = this._dimensions;
+          /** @type {?} */
+
+          var scrollHeight = d.itemHeight * itemsLength;
+          /** @type {?} */
+
+          var scrollTop = Math.max(0, scrollPos);
+          /** @type {?} */
+
+          var indexByScrollTop = scrollTop / scrollHeight * itemsLength;
+          /** @type {?} */
+
+          var end = Math.min(itemsLength, Math.ceil(indexByScrollTop) + (d.itemsPerViewport + 1));
+          /** @type {?} */
+
+          var maxStartEnd = end;
+          /** @type {?} */
+
+          var maxStart = Math.max(0, maxStartEnd - d.itemsPerViewport);
+          /** @type {?} */
+
+          var start = Math.min(maxStart, Math.floor(indexByScrollTop));
+          /** @type {?} */
+
+          var topPadding = d.itemHeight * Math.ceil(start) - d.itemHeight * Math.min(start, buffer);
+          topPadding = !isNaN(topPadding) ? topPadding : 0;
+          start = !isNaN(start) ? start : -1;
+          end = !isNaN(end) ? end : -1;
+          start -= buffer;
+          start = Math.max(0, start);
+          end += buffer;
+          end = Math.min(itemsLength, end);
+          return {
+            topPadding: topPadding,
+            scrollHeight: scrollHeight,
+            start: start,
+            end: end
+          };
+        }
+        /**
+         * @param {?} itemHeight
+         * @param {?} panelHeight
+         * @return {?}
+         */
+
+      }, {
+        key: "setDimensions",
+        value: function setDimensions(itemHeight, panelHeight) {
+          /** @type {?} */
+          var itemsPerViewport = Math.max(1, Math.floor(panelHeight / itemHeight));
+          this._dimensions = {
+            itemHeight: itemHeight,
+            panelHeight: panelHeight,
+            itemsPerViewport: itemsPerViewport
+          };
+        }
+        /**
+         * @param {?} itemTop
+         * @param {?} itemHeight
+         * @param {?} lastScroll
+         * @return {?}
+         */
+
+      }, {
+        key: "getScrollTo",
+        value: function getScrollTo(itemTop, itemHeight, lastScroll) {
+          var panelHeight = this.dimensions.panelHeight;
+          /** @type {?} */
+
+          var itemBottom = itemTop + itemHeight;
+          /** @type {?} */
+
+          var top = lastScroll;
+          /** @type {?} */
+
+          var bottom = top + panelHeight;
+
+          if (panelHeight >= itemBottom && lastScroll === itemTop) {
+            return null;
+          }
+
+          if (itemBottom > bottom) {
+            return top + itemBottom - bottom;
+          } else if (itemTop <= top) {
+            return itemTop;
+          }
+
+          return null;
+        }
+      }, {
+        key: "dimensions",
+        get: function get() {
+          return this._dimensions;
+        }
+      }]);
+
+      return NgDropdownPanelService;
+    }();
+
+    if (false) {}
+    /**
+     * @fileoverview added by tsickle
+     * @suppress {checkTypes,extraRequire,missingOverride,missingReturn,unusedPrivateMembers,uselessCode} checked by tsc
+     */
+
+    /** @type {?} */
+
+
+    var TOP_CSS_CLASS = 'ng-select-top';
+    /** @type {?} */
+
+    var BOTTOM_CSS_CLASS = 'ng-select-bottom';
+    /** @type {?} */
+
+    var SCROLL_SCHEDULER = typeof requestAnimationFrame !== 'undefined' ? rxjs__WEBPACK_IMPORTED_MODULE_3__["animationFrameScheduler"] : rxjs__WEBPACK_IMPORTED_MODULE_3__["asapScheduler"];
+
+    var NgDropdownPanelComponent =
+    /*#__PURE__*/
+    function () {
+      /**
+       * @param {?} _renderer
+       * @param {?} _zone
+       * @param {?} _panelService
+       * @param {?} _elementRef
+       * @param {?} _document
+       */
+      function NgDropdownPanelComponent(_renderer, _zone, _panelService, _elementRef, _document) {
+        _classCallCheck(this, NgDropdownPanelComponent);
+
+        this._renderer = _renderer;
+        this._zone = _zone;
+        this._panelService = _panelService;
+        this._document = _document;
+        this.items = [];
+        this.position = 'auto';
+        this.virtualScroll = false;
+        this.filterValue = null;
+        this.update = new _angular_core__WEBPACK_IMPORTED_MODULE_0__["EventEmitter"]();
+        this.scroll = new _angular_core__WEBPACK_IMPORTED_MODULE_0__["EventEmitter"]();
+        this.scrollToEnd = new _angular_core__WEBPACK_IMPORTED_MODULE_0__["EventEmitter"]();
+        this.outsideClick = new _angular_core__WEBPACK_IMPORTED_MODULE_0__["EventEmitter"]();
+        this._destroy$ = new rxjs__WEBPACK_IMPORTED_MODULE_3__["Subject"]();
+        this._scrollToEndFired = false;
+        this._updateScrollHeight = false;
+        this._lastScrollPosition = 0;
+        this._dropdown = _elementRef.nativeElement;
+      }
+      /**
+       * @return {?}
+       */
+
+
+      _createClass2(NgDropdownPanelComponent, [{
+        key: "handleMousedown",
+
+        /**
+         * @param {?} $event
+         * @return {?}
+         */
+        value: function handleMousedown($event) {
+          /** @type {?} */
+          var target =
+          /** @type {?} */
+          $event.target;
+
+          if (target.tagName === 'INPUT') {
+            return;
+          }
+
+          $event.preventDefault();
+        }
+        /**
+         * @return {?}
+         */
+
+      }, {
+        key: "ngOnInit",
+        value: function ngOnInit() {
+          this._select = this._dropdown.parentElement;
+          this._virtualPadding = this.paddingElementRef.nativeElement;
+          this._scrollablePanel = this.scrollElementRef.nativeElement;
+          this._contentPanel = this.contentElementRef.nativeElement;
+
+          this._handleScroll();
+
+          this._handleOutsideClick();
+
+          this._appendDropdown();
+        }
+        /**
+         * @param {?} changes
+         * @return {?}
+         */
+
+      }, {
+        key: "ngOnChanges",
+        value: function ngOnChanges(changes) {
+          if (changes.items) {
+            /** @type {?} */
+            var change = changes.items;
+
+            this._onItemsChange(change.currentValue, change.firstChange);
+          }
+        }
+        /**
+         * @return {?}
+         */
+
+      }, {
+        key: "ngOnDestroy",
+        value: function ngOnDestroy() {
+          this._destroy$.next();
+
+          this._destroy$.complete();
+
+          this._destroy$.unsubscribe();
+
+          if (this.appendTo) {
+            this._renderer.removeChild(this._dropdown.parentNode, this._dropdown);
+          }
+        }
+        /**
+         * @param {?} option
+         * @param {?=} startFromOption
+         * @return {?}
+         */
+
+      }, {
+        key: "scrollTo",
+        value: function scrollTo(option) {
+          var startFromOption = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : false;
+
+          if (!option) {
+            return;
+          }
+          /** @type {?} */
+
+
+          var index = this.items.indexOf(option);
+
+          if (index < 0 || index >= this.itemsLength) {
+            return;
+          }
+          /** @type {?} */
+
+
+          var scrollTo;
+
+          if (this.virtualScroll) {
+            /** @type {?} */
+            var itemHeight = this._panelService.dimensions.itemHeight;
+            scrollTo = this._panelService.getScrollTo(index * itemHeight, itemHeight, this._lastScrollPosition);
+          } else {
+            /** @type {?} */
+            var item = this._dropdown.querySelector("#".concat(option.htmlId));
+            /** @type {?} */
+
+
+            var lastScroll = startFromOption ? item.offsetTop : this._lastScrollPosition;
+            scrollTo = this._panelService.getScrollTo(item.offsetTop, item.clientHeight, lastScroll);
+          }
+
+          if (isDefined(scrollTo)) {
+            this._scrollablePanel.scrollTop = scrollTo;
+          }
+        }
+        /**
+         * @return {?}
+         */
+
+      }, {
+        key: "scrollToTag",
+        value: function scrollToTag() {
+          /** @type {?} */
+          var panel = this._scrollablePanel;
+          panel.scrollTop = panel.scrollHeight - panel.clientHeight;
+        }
+        /**
+         * @return {?}
+         */
+
+      }, {
+        key: "adjustPosition",
+        value: function adjustPosition() {
+          /** @type {?} */
+          var parent = this._parent.getBoundingClientRect();
+          /** @type {?} */
+
+
+          var select = this._select.getBoundingClientRect();
+
+          this._setOffset(parent, select);
+        }
+        /**
+         * @private
+         * @return {?}
+         */
+
+      }, {
+        key: "_handleDropdownPosition",
+        value: function _handleDropdownPosition() {
+          this._currentPosition = this._calculateCurrentPosition(this._dropdown);
+
+          if (this._currentPosition === 'top') {
+            this._renderer.addClass(this._dropdown, TOP_CSS_CLASS);
+
+            this._renderer.removeClass(this._dropdown, BOTTOM_CSS_CLASS);
+
+            this._renderer.addClass(this._select, TOP_CSS_CLASS);
+
+            this._renderer.removeClass(this._select, BOTTOM_CSS_CLASS);
+          } else {
+            this._renderer.addClass(this._dropdown, BOTTOM_CSS_CLASS);
+
+            this._renderer.removeClass(this._dropdown, TOP_CSS_CLASS);
+
+            this._renderer.addClass(this._select, BOTTOM_CSS_CLASS);
+
+            this._renderer.removeClass(this._select, TOP_CSS_CLASS);
+          }
+
+          if (this.appendTo) {
+            this._updatePosition();
+          }
+
+          this._dropdown.style.opacity = '1';
+        }
+        /**
+         * @private
+         * @return {?}
+         */
+
+      }, {
+        key: "_handleScroll",
+        value: function _handleScroll() {
+          var _this779 = this;
+
+          this._zone.runOutsideAngular(
+          /**
+          * @return {?}
+          */
+          function () {
+            Object(rxjs__WEBPACK_IMPORTED_MODULE_3__["fromEvent"])(_this779.scrollElementRef.nativeElement, 'scroll').pipe(Object(rxjs_operators__WEBPACK_IMPORTED_MODULE_2__["takeUntil"])(_this779._destroy$), Object(rxjs_operators__WEBPACK_IMPORTED_MODULE_2__["auditTime"])(0, SCROLL_SCHEDULER)).subscribe(
+            /**
+            * @param {?} e
+            * @return {?}
+            */
+            function (e) {
+              return _this779._onContentScrolled(e.target.scrollTop);
+            });
+          });
+        }
+        /**
+         * @private
+         * @return {?}
+         */
+
+      }, {
+        key: "_handleOutsideClick",
+        value: function _handleOutsideClick() {
+          var _this780 = this;
+
+          if (!this._document) {
+            return;
+          }
+
+          this._zone.runOutsideAngular(
+          /**
+          * @return {?}
+          */
+          function () {
+            Object(rxjs__WEBPACK_IMPORTED_MODULE_3__["merge"])(Object(rxjs__WEBPACK_IMPORTED_MODULE_3__["fromEvent"])(_this780._document, 'touchstart', {
+              capture: true
+            }), Object(rxjs__WEBPACK_IMPORTED_MODULE_3__["fromEvent"])(_this780._document, 'mousedown', {
+              capture: true
+            })).pipe(Object(rxjs_operators__WEBPACK_IMPORTED_MODULE_2__["takeUntil"])(_this780._destroy$)).subscribe(
+            /**
+            * @param {?} $event
+            * @return {?}
+            */
+            function ($event) {
+              return _this780._checkToClose($event);
+            });
+          });
+        }
+        /**
+         * @private
+         * @param {?} $event
+         * @return {?}
+         */
+
+      }, {
+        key: "_checkToClose",
+        value: function _checkToClose($event) {
+          var _this781 = this;
+
+          if (this._select.contains($event.target) || this._dropdown.contains($event.target)) {
+            return;
+          }
+          /** @type {?} */
+
+
+          var path = $event.path || $event.composedPath && $event.composedPath();
+
+          if ($event.target && $event.target.shadowRoot && path && path[0] && this._select.contains(path[0])) {
+            return;
+          }
+
+          this._zone.run(
+          /**
+          * @return {?}
+          */
+          function () {
+            return _this781.outsideClick.emit();
+          });
+        }
+        /**
+         * @private
+         * @param {?} items
+         * @param {?} firstChange
+         * @return {?}
+         */
+
+      }, {
+        key: "_onItemsChange",
+        value: function _onItemsChange(items, firstChange) {
+          this.items = items || [];
+          this._scrollToEndFired = false;
+          this.itemsLength = items.length;
+
+          if (this.virtualScroll) {
+            this._updateItemsRange(firstChange);
+          } else {
+            this._updateItems(firstChange);
+          }
+        }
+        /**
+         * @private
+         * @param {?} firstChange
+         * @return {?}
+         */
+
+      }, {
+        key: "_updateItems",
+        value: function _updateItems(firstChange) {
+          var _this782 = this;
+
+          this.update.emit(this.items);
+
+          if (firstChange === false) {
+            return;
+          }
+
+          this._zone.runOutsideAngular(
+          /**
+          * @return {?}
+          */
+          function () {
+            Promise.resolve().then(
+            /**
+            * @return {?}
+            */
+            function () {
+              /** @type {?} */
+              var panelHeight = _this782._scrollablePanel.clientHeight;
+
+              _this782._panelService.setDimensions(0, panelHeight);
+
+              _this782._handleDropdownPosition();
+
+              _this782.scrollTo(_this782.markedItem, firstChange);
+            });
+          });
+        }
+        /**
+         * @private
+         * @param {?} firstChange
+         * @return {?}
+         */
+
+      }, {
+        key: "_updateItemsRange",
+        value: function _updateItemsRange(firstChange) {
+          var _this783 = this;
+
+          this._zone.runOutsideAngular(
+          /**
+          * @return {?}
+          */
+          function () {
+            _this783._measureDimensions().then(
+            /**
+            * @return {?}
+            */
+            function () {
+              if (firstChange) {
+                _this783._renderItemsRange(_this783._startOffset);
+
+                _this783._handleDropdownPosition();
+              } else {
+                _this783._renderItemsRange();
+              }
+            });
+          });
+        }
+        /**
+         * @private
+         * @param {?} scrollTop
+         * @return {?}
+         */
+
+      }, {
+        key: "_onContentScrolled",
+        value: function _onContentScrolled(scrollTop) {
+          if (this.virtualScroll) {
+            this._renderItemsRange(scrollTop);
+          }
+
+          this._lastScrollPosition = scrollTop;
+
+          this._fireScrollToEnd(scrollTop);
+        }
+        /**
+         * @private
+         * @param {?} height
+         * @return {?}
+         */
+
+      }, {
+        key: "_updateVirtualHeight",
+        value: function _updateVirtualHeight(height) {
+          if (this._updateScrollHeight) {
+            this._virtualPadding.style.height = "".concat(height, "px");
+            this._updateScrollHeight = false;
+          }
+        }
+        /**
+         * @private
+         * @return {?}
+         */
+
+      }, {
+        key: "_onItemsLengthChanged",
+        value: function _onItemsLengthChanged() {
+          this._updateScrollHeight = true;
+        }
+        /**
+         * @private
+         * @param {?=} scrollTop
+         * @return {?}
+         */
+
+      }, {
+        key: "_renderItemsRange",
+        value: function _renderItemsRange() {
+          var _this784 = this;
+
+          var scrollTop = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : null;
+
+          if (scrollTop && this._lastScrollPosition === scrollTop) {
+            return;
+          }
+
+          scrollTop = scrollTop || this._scrollablePanel.scrollTop;
+          /** @type {?} */
+
+          var range = this._panelService.calculateItems(scrollTop, this.itemsLength, this.bufferAmount);
+
+          this._updateVirtualHeight(range.scrollHeight);
+
+          this._contentPanel.style.transform = "translateY(".concat(range.topPadding, "px)");
+
+          this._zone.run(
+          /**
+          * @return {?}
+          */
+          function () {
+            _this784.update.emit(_this784.items.slice(range.start, range.end));
+
+            _this784.scroll.emit({
+              start: range.start,
+              end: range.end
+            });
+          });
+
+          if (isDefined(scrollTop) && this._lastScrollPosition === 0) {
+            this._scrollablePanel.scrollTop = scrollTop;
+            this._lastScrollPosition = scrollTop;
+          }
+        }
+        /**
+         * @private
+         * @return {?}
+         */
+
+      }, {
+        key: "_measureDimensions",
+        value: function _measureDimensions() {
+          var _this785 = this;
+
+          if (this._panelService.dimensions.itemHeight > 0 || this.itemsLength === 0) {
+            return Promise.resolve(this._panelService.dimensions);
+          }
+
+          var _this$items = _slicedToArray(this.items, 1),
+              first = _this$items[0];
+
+          this.update.emit([first]);
+          return Promise.resolve().then(
+          /**
+          * @return {?}
+          */
+          function () {
+            /** @type {?} */
+            var option = _this785._dropdown.querySelector("#".concat(first.htmlId));
+            /** @type {?} */
+
+
+            var optionHeight = option.clientHeight;
+            _this785._virtualPadding.style.height = "".concat(optionHeight * _this785.itemsLength, "px");
+            /** @type {?} */
+
+            var panelHeight = _this785._scrollablePanel.clientHeight;
+
+            _this785._panelService.setDimensions(optionHeight, panelHeight);
+
+            return _this785._panelService.dimensions;
+          });
+        }
+        /**
+         * @private
+         * @param {?} scrollTop
+         * @return {?}
+         */
+
+      }, {
+        key: "_fireScrollToEnd",
+        value: function _fireScrollToEnd(scrollTop) {
+          var _this786 = this;
+
+          if (this._scrollToEndFired || scrollTop === 0) {
+            return;
+          }
+          /** @type {?} */
+
+
+          var padding = this.virtualScroll ? this._virtualPadding : this._contentPanel;
+
+          if (scrollTop + this._dropdown.clientHeight >= padding.clientHeight) {
+            this._zone.run(
+            /**
+            * @return {?}
+            */
+            function () {
+              return _this786.scrollToEnd.emit();
+            });
+
+            this._scrollToEndFired = true;
+          }
+        }
+        /**
+         * @private
+         * @param {?} dropdownEl
+         * @return {?}
+         */
+
+      }, {
+        key: "_calculateCurrentPosition",
+        value: function _calculateCurrentPosition(dropdownEl) {
+          if (this.position !== 'auto') {
+            return this.position;
+          }
+          /** @type {?} */
+
+
+          var selectRect = this._select.getBoundingClientRect();
+          /** @type {?} */
+
+
+          var scrollTop = document.documentElement.scrollTop || document.body.scrollTop;
+          /** @type {?} */
+
+          var offsetTop = selectRect.top + window.pageYOffset;
+          /** @type {?} */
+
+          var height = selectRect.height;
+          /** @type {?} */
+
+          var dropdownHeight = dropdownEl.getBoundingClientRect().height;
+
+          if (offsetTop + height + dropdownHeight > scrollTop + document.documentElement.clientHeight) {
+            return 'top';
+          } else {
+            return 'bottom';
+          }
+        }
+        /**
+         * @private
+         * @return {?}
+         */
+
+      }, {
+        key: "_appendDropdown",
+        value: function _appendDropdown() {
+          if (!this.appendTo) {
+            return;
+          }
+
+          this._parent = document.querySelector(this.appendTo);
+
+          if (!parent) {
+            throw new Error("appendTo selector ".concat(this.appendTo, " did not found any parent element"));
+          }
+
+          this._parent.appendChild(this._dropdown);
+        }
+        /**
+         * @private
+         * @return {?}
+         */
+
+      }, {
+        key: "_updatePosition",
+        value: function _updatePosition() {
+          /** @type {?} */
+          var select = this._select.getBoundingClientRect();
+          /** @type {?} */
+
+
+          var parent = this._parent.getBoundingClientRect();
+          /** @type {?} */
+
+
+          var offsetLeft = select.left - parent.left;
+
+          this._setOffset(parent, select);
+
+          this._dropdown.style.left = offsetLeft + 'px';
+          this._dropdown.style.width = select.width + 'px';
+          this._dropdown.style.minWidth = select.width + 'px';
+        }
+        /**
+         * @private
+         * @param {?} parent
+         * @param {?} select
+         * @return {?}
+         */
+
+      }, {
+        key: "_setOffset",
+        value: function _setOffset(parent, select) {
+          /** @type {?} */
+          var delta = select.height;
+
+          if (this._currentPosition === 'top') {
+            /** @type {?} */
+            var offsetBottom = parent.bottom - select.bottom;
+            this._dropdown.style.bottom = offsetBottom + delta + 'px';
+            this._dropdown.style.top = 'auto';
+          } else if (this._currentPosition === 'bottom') {
+            /** @type {?} */
+            var offsetTop = select.top - parent.top;
+            this._dropdown.style.top = offsetTop + delta + 'px';
+            this._dropdown.style.bottom = 'auto';
+          }
+        }
+      }, {
+        key: "currentPosition",
+        get: function get() {
+          return this._currentPosition;
+        }
+        /**
+         * @private
+         * @return {?}
+         */
+
+      }, {
+        key: "itemsLength",
+        get: function get() {
+          return this._itemsLength;
+        }
+        /**
+         * @private
+         * @param {?} value
+         * @return {?}
+         */
+        ,
+        set: function set(value) {
+          if (value !== this._itemsLength) {
+            this._itemsLength = value;
+
+            this._onItemsLengthChanged();
+          }
+        }
+        /**
+         * @private
+         * @return {?}
+         */
+
+      }, {
+        key: "_startOffset",
+        get: function get() {
+          if (this.markedItem) {
+            var _this$_panelService$d = this._panelService.dimensions,
+                itemHeight = _this$_panelService$d.itemHeight,
+                panelHeight = _this$_panelService$d.panelHeight;
+            /** @type {?} */
+
+            var offset = this.markedItem.index * itemHeight;
+            return panelHeight > offset ? 0 : offset;
+          }
+
+          return 0;
+        }
+      }]);
+
+      return NgDropdownPanelComponent;
+    }();
+
+    NgDropdownPanelComponent.decorators = [{
+      type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Component"],
+      args: [{
+        changeDetection: _angular_core__WEBPACK_IMPORTED_MODULE_0__["ChangeDetectionStrategy"].OnPush,
+        encapsulation: _angular_core__WEBPACK_IMPORTED_MODULE_0__["ViewEncapsulation"].None,
+        selector: 'ng-dropdown-panel',
+        template: "\n        <div *ngIf=\"headerTemplate\" class=\"ng-dropdown-header\">\n            <ng-container [ngTemplateOutlet]=\"headerTemplate\" [ngTemplateOutletContext]=\"{ searchTerm: filterValue }\"></ng-container>\n        </div>\n        <div #scroll class=\"ng-dropdown-panel-items scroll-host\">\n            <div #padding [class.total-padding]=\"virtualScroll\"></div>\n            <div #content [class.scrollable-content]=\"virtualScroll && items.length\">\n                <ng-content></ng-content>\n            </div>\n        </div>\n        <div *ngIf=\"footerTemplate\" class=\"ng-dropdown-footer\">\n            <ng-container [ngTemplateOutlet]=\"footerTemplate\" [ngTemplateOutletContext]=\"{ searchTerm: filterValue }\"></ng-container>\n        </div>\n    "
+      }]
+    }];
+    /** @nocollapse */
+
+    NgDropdownPanelComponent.ctorParameters = function () {
+      return [{
+        type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Renderer2"]
+      }, {
+        type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["NgZone"]
+      }, {
+        type: NgDropdownPanelService
+      }, {
+        type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["ElementRef"]
+      }, {
+        type: undefined,
+        decorators: [{
+          type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Optional"]
+        }, {
+          type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Inject"],
+          args: [_angular_common__WEBPACK_IMPORTED_MODULE_4__["DOCUMENT"]]
+        }]
+      }];
+    };
+
+    NgDropdownPanelComponent.propDecorators = {
+      items: [{
+        type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Input"]
+      }],
+      markedItem: [{
+        type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Input"]
+      }],
+      position: [{
+        type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Input"]
+      }],
+      appendTo: [{
+        type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Input"]
+      }],
+      bufferAmount: [{
+        type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Input"]
+      }],
+      virtualScroll: [{
+        type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Input"]
+      }],
+      headerTemplate: [{
+        type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Input"]
+      }],
+      footerTemplate: [{
+        type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Input"]
+      }],
+      filterValue: [{
+        type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Input"]
+      }],
+      update: [{
+        type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Output"]
+      }],
+      scroll: [{
+        type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Output"]
+      }],
+      scrollToEnd: [{
+        type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Output"]
+      }],
+      outsideClick: [{
+        type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Output"]
+      }],
+      contentElementRef: [{
+        type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["ViewChild"],
+        args: ['content', {
+          read: _angular_core__WEBPACK_IMPORTED_MODULE_0__["ElementRef"],
+          static: true
+        }]
+      }],
+      scrollElementRef: [{
+        type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["ViewChild"],
+        args: ['scroll', {
+          read: _angular_core__WEBPACK_IMPORTED_MODULE_0__["ElementRef"],
+          static: true
+        }]
+      }],
+      paddingElementRef: [{
+        type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["ViewChild"],
+        args: ['padding', {
+          read: _angular_core__WEBPACK_IMPORTED_MODULE_0__["ElementRef"],
+          static: true
+        }]
+      }],
+      handleMousedown: [{
+        type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["HostListener"],
+        args: ['mousedown', ['$event']]
+      }]
+    };
+
+    if (false) {}
+    /**
+     * @fileoverview added by tsickle
+     * @suppress {checkTypes,extraRequire,missingOverride,missingReturn,unusedPrivateMembers,uselessCode} checked by tsc
+     */
+
+
+    var NgOptionComponent =
+    /*#__PURE__*/
+    function () {
+      /**
+       * @param {?} elementRef
+       */
+      function NgOptionComponent(elementRef) {
+        _classCallCheck(this, NgOptionComponent);
+
+        this.elementRef = elementRef;
+        this.stateChange$ = new rxjs__WEBPACK_IMPORTED_MODULE_3__["Subject"]();
+        this._disabled = false;
+      }
+      /**
+       * @return {?}
+       */
+
+
+      _createClass2(NgOptionComponent, [{
+        key: "ngOnChanges",
+
+        /**
+         * @param {?} changes
+         * @return {?}
+         */
+        value: function ngOnChanges(changes) {
+          if (changes.disabled) {
+            this.stateChange$.next({
+              value: this.value,
+              disabled: this._disabled
+            });
+          }
+        }
+        /**
+         * @return {?}
+         */
+
+      }, {
+        key: "ngAfterViewChecked",
+        value: function ngAfterViewChecked() {
+          if (this.label !== this._previousLabel) {
+            this._previousLabel = this.label;
+            this.stateChange$.next({
+              value: this.value,
+              disabled: this._disabled,
+              label: this.elementRef.nativeElement.innerHTML
+            });
+          }
+        }
+        /**
+         * @return {?}
+         */
+
+      }, {
+        key: "ngOnDestroy",
+        value: function ngOnDestroy() {
+          this.stateChange$.complete();
+        }
+        /**
+         * @private
+         * @param {?} value
+         * @return {?}
+         */
+
+      }, {
+        key: "_isDisabled",
+        value: function _isDisabled(value) {
+          return value != null && "".concat(value) !== 'false';
+        }
+      }, {
+        key: "disabled",
+        get: function get() {
+          return this._disabled;
+        }
+        /**
+         * @param {?} value
+         * @return {?}
+         */
+        ,
+        set: function set(value) {
+          this._disabled = this._isDisabled(value);
+        }
+        /**
+         * @return {?}
+         */
+
+      }, {
+        key: "label",
+        get: function get() {
+          return (this.elementRef.nativeElement.textContent || '').trim();
+        }
+      }]);
+
+      return NgOptionComponent;
+    }();
+
+    NgOptionComponent.decorators = [{
+      type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Component"],
+      args: [{
+        selector: 'ng-option',
+        changeDetection: _angular_core__WEBPACK_IMPORTED_MODULE_0__["ChangeDetectionStrategy"].OnPush,
+        template: "<ng-content></ng-content>"
+      }]
+    }];
+    /** @nocollapse */
+
+    NgOptionComponent.ctorParameters = function () {
+      return [{
+        type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["ElementRef"]
+      }];
+    };
+
+    NgOptionComponent.propDecorators = {
+      value: [{
+        type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Input"]
+      }],
+      disabled: [{
+        type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Input"]
+      }]
+    };
+
+    if (false) {}
+    /**
+     * @fileoverview added by tsickle
+     * @suppress {checkTypes,extraRequire,missingOverride,missingReturn,unusedPrivateMembers,uselessCode} checked by tsc
+     */
+
+
+    var NgSelectConfig = function NgSelectConfig() {
+      _classCallCheck(this, NgSelectConfig);
+
+      this.notFoundText = 'No items found';
+      this.typeToSearchText = 'Type to search';
+      this.addTagText = 'Add item';
+      this.loadingText = 'Loading...';
+      this.clearAllText = 'Clear all';
+      this.disableVirtualScroll = true;
+      this.openOnEnter = true;
+      this.appearance = 'underline';
+    };
+
+    NgSelectConfig.decorators = [{
+      type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Injectable"],
+      args: [{
+        providedIn: 'root'
+      }]
+    }];
+    /** @nocollapse */
+
+    NgSelectConfig.ngInjectableDef = Object(_angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵdefineInjectable"])({
+      factory: function NgSelectConfig_Factory() {
+        return new NgSelectConfig();
+      },
+      token: NgSelectConfig,
+      providedIn: "root"
+    });
+
+    if (false) {}
+    /**
+     * @fileoverview added by tsickle
+     * @suppress {checkTypes,extraRequire,missingOverride,missingReturn,unusedPrivateMembers,uselessCode} checked by tsc
+     */
+
+    /** @type {?} */
+
+
+    var SELECTION_MODEL_FACTORY = new _angular_core__WEBPACK_IMPORTED_MODULE_0__["InjectionToken"]('ng-select-selection-model');
+
+    var NgSelectComponent =
+    /*#__PURE__*/
+    function () {
+      /**
+       * @param {?} classes
+       * @param {?} autoFocus
+       * @param {?} config
+       * @param {?} newSelectionModel
+       * @param {?} _elementRef
+       * @param {?} _cd
+       * @param {?} _console
+       */
+      function NgSelectComponent(classes, autoFocus, config, newSelectionModel, _elementRef, _cd, _console) {
+        var _this787 = this;
+
+        _classCallCheck(this, NgSelectComponent);
+
+        this.classes = classes;
+        this.autoFocus = autoFocus;
+        this._cd = _cd;
+        this._console = _console;
+        this.markFirst = true;
+        this.dropdownPosition = 'auto';
+        this.loading = false;
+        this.closeOnSelect = true;
+        this.hideSelected = false;
+        this.selectOnTab = false;
+        this.bufferAmount = 4;
+        this.selectableGroup = false;
+        this.selectableGroupAsModel = true;
+        this.searchFn = null;
+        this.trackByFn = null;
+        this.clearOnBackspace = true;
+        this.labelForId = null;
+        this.inputAttrs = {};
+        this.readonly = false;
+        this.searchWhileComposing = true;
+        this.minTermLength = 0;
+
+        this.keyDownFn =
+        /**
+        * @param {?} _
+        * @return {?}
+        */
+        function (_) {
+          return true;
+        };
+
+        this.multiple = false;
+        this.addTag = false;
+        this.searchable = true;
+        this.clearable = true;
+        this.isOpen = false; // output events
+
+        this.blurEvent = new _angular_core__WEBPACK_IMPORTED_MODULE_0__["EventEmitter"]();
+        this.focusEvent = new _angular_core__WEBPACK_IMPORTED_MODULE_0__["EventEmitter"]();
+        this.changeEvent = new _angular_core__WEBPACK_IMPORTED_MODULE_0__["EventEmitter"]();
+        this.openEvent = new _angular_core__WEBPACK_IMPORTED_MODULE_0__["EventEmitter"]();
+        this.closeEvent = new _angular_core__WEBPACK_IMPORTED_MODULE_0__["EventEmitter"]();
+        this.searchEvent = new _angular_core__WEBPACK_IMPORTED_MODULE_0__["EventEmitter"]();
+        this.clearEvent = new _angular_core__WEBPACK_IMPORTED_MODULE_0__["EventEmitter"]();
+        this.addEvent = new _angular_core__WEBPACK_IMPORTED_MODULE_0__["EventEmitter"]();
+        this.removeEvent = new _angular_core__WEBPACK_IMPORTED_MODULE_0__["EventEmitter"]();
+        this.scroll = new _angular_core__WEBPACK_IMPORTED_MODULE_0__["EventEmitter"]();
+        this.scrollToEnd = new _angular_core__WEBPACK_IMPORTED_MODULE_0__["EventEmitter"]();
+        this.viewPortItems = [];
+        this.searchTerm = null;
+        this.dropdownId = newId();
+        this.escapeHTML = true;
+        this._items = [];
+        this._defaultLabel = 'label';
+        this._pressedKeys = [];
+        this._isComposing = false;
+        this._destroy$ = new rxjs__WEBPACK_IMPORTED_MODULE_3__["Subject"]();
+        this._keyPress$ = new rxjs__WEBPACK_IMPORTED_MODULE_3__["Subject"]();
+
+        this._onChange =
+        /**
+        * @param {?} _
+        * @return {?}
+        */
+        function (_) {};
+
+        this._onTouched =
+        /**
+        * @return {?}
+        */
+        function () {};
+
+        this.clearItem =
+        /**
+        * @param {?} item
+        * @return {?}
+        */
+        function (item) {
+          /** @type {?} */
+          var option = _this787.selectedItems.find(
+          /**
+          * @param {?} x
+          * @return {?}
+          */
+          function (x) {
+            return x.value === item;
+          });
+
+          _this787.unselect(option);
+        };
+
+        this.trackByOption =
+        /**
+        * @param {?} _
+        * @param {?} item
+        * @return {?}
+        */
+        function (_, item) {
+          if (_this787.trackByFn) {
+            return _this787.trackByFn(item.value);
+          }
+
+          return item;
+        };
+
+        this._mergeGlobalConfig(config);
+
+        this.itemsList = new ItemsList(this, newSelectionModel());
+        this.element = _elementRef.nativeElement;
+      }
+      /**
+       * @return {?}
+       */
+
+
+      _createClass2(NgSelectComponent, [{
+        key: "ngOnInit",
+
+        /**
+         * @return {?}
+         */
+        value: function ngOnInit() {
+          this._handleKeyPresses();
+
+          this._setInputAttributes();
+        }
+        /**
+         * @param {?} changes
+         * @return {?}
+         */
+
+      }, {
+        key: "ngOnChanges",
+        value: function ngOnChanges(changes) {
+          if (changes.multiple) {
+            this.itemsList.clearSelected();
+          }
+
+          if (changes.items) {
+            this._setItems(changes.items.currentValue || []);
+          }
+
+          if (changes.isOpen) {
+            this._manualOpen = isDefined(changes.isOpen.currentValue);
+          }
+        }
+        /**
+         * @return {?}
+         */
+
+      }, {
+        key: "ngAfterViewInit",
+        value: function ngAfterViewInit() {
+          if (!this._itemsAreUsed) {
+            this.escapeHTML = false;
+
+            this._setItemsFromNgOptions();
+          }
+
+          if (isDefined(this.autoFocus)) {
+            this.focus();
+          }
+        }
+        /**
+         * @return {?}
+         */
+
+      }, {
+        key: "ngOnDestroy",
+        value: function ngOnDestroy() {
+          this._destroy$.next();
+
+          this._destroy$.complete();
+        }
+        /**
+         * @param {?} $event
+         * @return {?}
+         */
+
+      }, {
+        key: "handleKeyDown",
+        value: function handleKeyDown($event) {
+          /** @type {?} */
+          var keyCode = KeyCode[$event.which];
+
+          if (keyCode) {
+            if (this.keyDownFn($event) === false) {
+              return;
+            }
+
+            this.handleKeyCode($event);
+          } else if ($event.key && $event.key.length === 1) {
+            this._keyPress$.next($event.key.toLocaleLowerCase());
+          }
+        }
+        /**
+         * @param {?} $event
+         * @return {?}
+         */
+
+      }, {
+        key: "handleKeyCode",
+        value: function handleKeyCode($event) {
+          switch ($event.which) {
+            case KeyCode.ArrowDown:
+              this._handleArrowDown($event);
+
+              break;
+
+            case KeyCode.ArrowUp:
+              this._handleArrowUp($event);
+
+              break;
+
+            case KeyCode.Space:
+              this._handleSpace($event);
+
+              break;
+
+            case KeyCode.Enter:
+              this._handleEnter($event);
+
+              break;
+
+            case KeyCode.Tab:
+              this._handleTab($event);
+
+              break;
+
+            case KeyCode.Esc:
+              this.close();
+              $event.preventDefault();
+              break;
+
+            case KeyCode.Backspace:
+              this._handleBackspace();
+
+              break;
+          }
+        }
+        /**
+         * @param {?} $event
+         * @return {?}
+         */
+
+      }, {
+        key: "handleMousedown",
+        value: function handleMousedown($event) {
+          /** @type {?} */
+          var target =
+          /** @type {?} */
+          $event.target;
+
+          if (target.tagName !== 'INPUT') {
+            $event.preventDefault();
+          }
+
+          if (target.classList.contains('ng-clear-wrapper')) {
+            this.handleClearClick();
+            return;
+          }
+
+          if (target.classList.contains('ng-arrow-wrapper')) {
+            this.handleArrowClick();
+            return;
+          }
+
+          if (target.classList.contains('ng-value-icon')) {
+            return;
+          }
+
+          if (!this.focused) {
+            this.focus();
+          }
+
+          if (this.searchable) {
+            this.open();
+          } else {
+            this.toggle();
+          }
+        }
+        /**
+         * @return {?}
+         */
+
+      }, {
+        key: "handleArrowClick",
+        value: function handleArrowClick() {
+          if (this.isOpen) {
+            this.close();
+          } else {
+            this.open();
+          }
+        }
+        /**
+         * @return {?}
+         */
+
+      }, {
+        key: "handleClearClick",
+        value: function handleClearClick() {
+          if (this.hasValue) {
+            this.itemsList.clearSelected(true);
+
+            this._updateNgModel();
+          }
+
+          this._clearSearch();
+
+          this.focus();
+          this.clearEvent.emit();
+
+          this._onSelectionChanged();
+        }
+        /**
+         * @return {?}
+         */
+
+      }, {
+        key: "clearModel",
+        value: function clearModel() {
+          if (!this.clearable) {
+            return;
+          }
+
+          this.itemsList.clearSelected();
+
+          this._updateNgModel();
+        }
+        /**
+         * @param {?} value
+         * @return {?}
+         */
+
+      }, {
+        key: "writeValue",
+        value: function writeValue(value) {
+          this.itemsList.clearSelected();
+
+          this._handleWriteValue(value);
+
+          this._cd.markForCheck();
+        }
+        /**
+         * @param {?} fn
+         * @return {?}
+         */
+
+      }, {
+        key: "registerOnChange",
+        value: function registerOnChange(fn) {
+          this._onChange = fn;
+        }
+        /**
+         * @param {?} fn
+         * @return {?}
+         */
+
+      }, {
+        key: "registerOnTouched",
+        value: function registerOnTouched(fn) {
+          this._onTouched = fn;
+        }
+        /**
+         * @param {?} state
+         * @return {?}
+         */
+
+      }, {
+        key: "setDisabledState",
+        value: function setDisabledState(state) {
+          this._disabled = state;
+
+          this._cd.markForCheck();
+        }
+        /**
+         * @return {?}
+         */
+
+      }, {
+        key: "toggle",
+        value: function toggle() {
+          if (!this.isOpen) {
+            this.open();
+          } else {
+            this.close();
+          }
+        }
+        /**
+         * @return {?}
+         */
+
+      }, {
+        key: "open",
+        value: function open() {
+          if (this.disabled || this.isOpen || this.itemsList.maxItemsSelected || this._manualOpen) {
+            return;
+          }
+
+          if (!this._isTypeahead && !this.addTag && this.itemsList.noItemsToSelect) {
+            return;
+          }
+
+          this.isOpen = true;
+          this.itemsList.markSelectedOrDefault(this.markFirst);
+          this.openEvent.emit();
+
+          if (!this.searchTerm) {
+            this.focus();
+          }
+
+          this.detectChanges();
+        }
+        /**
+         * @return {?}
+         */
+
+      }, {
+        key: "close",
+        value: function close() {
+          if (!this.isOpen || this._manualOpen) {
+            return;
+          }
+
+          this.isOpen = false;
+
+          this._clearSearch();
+
+          this.itemsList.unmarkItem();
+
+          this._onTouched();
+
+          this.closeEvent.emit();
+
+          this._cd.markForCheck();
+        }
+        /**
+         * @param {?} item
+         * @return {?}
+         */
+
+      }, {
+        key: "toggleItem",
+        value: function toggleItem(item) {
+          if (!item || item.disabled || this.disabled) {
+            return;
+          }
+
+          if (this.multiple && item.selected) {
+            this.unselect(item);
+          } else {
+            this.select(item);
+          }
+
+          this._onSelectionChanged();
+        }
+        /**
+         * @param {?} item
+         * @return {?}
+         */
+
+      }, {
+        key: "select",
+        value: function select(item) {
+          if (!item.selected) {
+            this.itemsList.select(item);
+
+            if (this.clearSearchOnAdd) {
+              this._clearSearch();
+            }
+
+            this._updateNgModel();
+
+            if (this.multiple) {
+              this.addEvent.emit(item.value);
+            }
+          }
+
+          if (this.closeOnSelect || this.itemsList.noItemsToSelect) {
+            this.close();
+          }
+        }
+        /**
+         * @return {?}
+         */
+
+      }, {
+        key: "focus",
+        value: function focus() {
+          this.searchInput.nativeElement.focus();
+        }
+        /**
+         * @return {?}
+         */
+
+      }, {
+        key: "blur",
+        value: function blur() {
+          this.searchInput.nativeElement.blur();
+        }
+        /**
+         * @param {?} item
+         * @return {?}
+         */
+
+      }, {
+        key: "unselect",
+        value: function unselect(item) {
+          if (!item) {
+            return;
+          }
+
+          this.itemsList.unselect(item);
+          this.focus();
+
+          this._updateNgModel();
+
+          this.removeEvent.emit(item);
+        }
+        /**
+         * @return {?}
+         */
+
+      }, {
+        key: "selectTag",
+        value: function selectTag() {
+          var _this788 = this;
+
+          /** @type {?} */
+          var tag;
+
+          if (isFunction(this.addTag)) {
+            tag =
+            /** @type {?} */
+            this.addTag(this.searchTerm);
+          } else {
+            tag = this._primitive ? this.searchTerm : _defineProperty({}, this.bindLabel, this.searchTerm);
+          }
+          /** @type {?} */
+
+
+          var handleTag =
+          /**
+          * @param {?} item
+          * @return {?}
+          */
+          function handleTag(item) {
+            return _this788._isTypeahead || !_this788.isOpen ? _this788.itemsList.mapItem(item, null) : _this788.itemsList.addItem(item);
+          };
+
+          if (isPromise(tag)) {
+            tag.then(
+            /**
+            * @param {?} item
+            * @return {?}
+            */
+            function (item) {
+              return _this788.select(handleTag(item));
+            }).catch(
+            /**
+            * @return {?}
+            */
+            function () {});
+          } else if (tag) {
+            this.select(handleTag(tag));
+          }
+        }
+        /**
+         * @return {?}
+         */
+
+      }, {
+        key: "showClear",
+        value: function showClear() {
+          return this.clearable && (this.hasValue || this.searchTerm) && !this.disabled;
+        }
+        /**
+         * @return {?}
+         */
+
+      }, {
+        key: "showNoItemsFound",
+
+        /**
+         * @return {?}
+         */
+        value: function showNoItemsFound() {
+          /** @type {?} */
+          var empty = this.itemsList.filteredItems.length === 0;
+          return (empty && !this._isTypeahead && !this.loading || empty && this._isTypeahead && this._validTerm && !this.loading) && !this.showAddTag;
+        }
+        /**
+         * @return {?}
+         */
+
+      }, {
+        key: "showTypeToSearch",
+        value: function showTypeToSearch() {
+          /** @type {?} */
+          var empty = this.itemsList.filteredItems.length === 0;
+          return empty && this._isTypeahead && !this._validTerm && !this.loading;
+        }
+        /**
+         * @return {?}
+         */
+
+      }, {
+        key: "onCompositionStart",
+        value: function onCompositionStart() {
+          this._isComposing = true;
+        }
+        /**
+         * @param {?} term
+         * @return {?}
+         */
+
+      }, {
+        key: "onCompositionEnd",
+        value: function onCompositionEnd(term) {
+          this._isComposing = false;
+
+          if (this.searchWhileComposing) {
+            return;
+          }
+
+          this.filter(term);
+        }
+        /**
+         * @param {?} term
+         * @return {?}
+         */
+
+      }, {
+        key: "filter",
+        value: function filter(term) {
+          if (this._isComposing && !this.searchWhileComposing) {
+            return;
+          }
+
+          this.searchTerm = term;
+
+          if (this._isTypeahead && (this._validTerm || this.minTermLength === 0)) {
+            this.typeahead.next(term);
+          }
+
+          if (!this._isTypeahead) {
+            this.itemsList.filter(this.searchTerm);
+
+            if (this.isOpen) {
+              this.itemsList.markSelectedOrDefault(this.markFirst);
+            }
+          }
+
+          this.searchEvent.emit({
+            term: term,
+            items: this.itemsList.filteredItems.map(
+            /**
+            * @param {?} x
+            * @return {?}
+            */
+            function (x) {
+              return x.value;
+            })
+          });
+          this.open();
+        }
+        /**
+         * @param {?} $event
+         * @return {?}
+         */
+
+      }, {
+        key: "onInputFocus",
+        value: function onInputFocus($event) {
+          if (this.focused) {
+            return;
+          }
+
+          this.element.classList.add('ng-select-focused');
+          this.focusEvent.emit($event);
+          this.focused = true;
+        }
+        /**
+         * @param {?} $event
+         * @return {?}
+         */
+
+      }, {
+        key: "onInputBlur",
+        value: function onInputBlur($event) {
+          this.element.classList.remove('ng-select-focused');
+          this.blurEvent.emit($event);
+
+          if (!this.isOpen && !this.disabled) {
+            this._onTouched();
+          }
+
+          this.focused = false;
+        }
+        /**
+         * @param {?} item
+         * @return {?}
+         */
+
+      }, {
+        key: "onItemHover",
+        value: function onItemHover(item) {
+          if (item.disabled) {
+            return;
+          }
+
+          this.itemsList.markItem(item);
+        }
+        /**
+         * @return {?}
+         */
+
+      }, {
+        key: "detectChanges",
+        value: function detectChanges() {
+          if (!
+          /** @type {?} */
+          this._cd.destroyed) {
+            this._cd.detectChanges();
+          }
+        }
+        /**
+         * @private
+         * @param {?} items
+         * @return {?}
+         */
+
+      }, {
+        key: "_setItems",
+        value: function _setItems(items) {
+          /** @type {?} */
+          var firstItem = items[0];
+          this.bindLabel = this.bindLabel || this._defaultLabel;
+          this._primitive = isDefined(firstItem) ? !isObject(firstItem) : this._primitive || this.bindLabel === this._defaultLabel;
+          this.itemsList.setItems(items);
+
+          if (items.length > 0 && this.hasValue) {
+            this.itemsList.mapSelectedItems();
+          }
+
+          if (this.isOpen && isDefined(this.searchTerm) && !this._isTypeahead) {
+            this.itemsList.filter(this.searchTerm);
+          }
+
+          if (this._isTypeahead || this.isOpen) {
+            this.itemsList.markSelectedOrDefault(this.markFirst);
+          }
+        }
+        /**
+         * @private
+         * @return {?}
+         */
+
+      }, {
+        key: "_setItemsFromNgOptions",
+        value: function _setItemsFromNgOptions() {
+          var _this789 = this;
+
+          /** @type {?} */
+          var mapNgOptions =
+          /**
+          * @param {?} options
+          * @return {?}
+          */
+          function mapNgOptions(options) {
+            _this789.items = options.map(
+            /**
+            * @param {?} option
+            * @return {?}
+            */
+            function (option) {
+              return {
+                $ngOptionValue: option.value,
+                $ngOptionLabel: option.elementRef.nativeElement.innerHTML,
+                disabled: option.disabled
+              };
+            });
+
+            _this789.itemsList.setItems(_this789.items);
+
+            if (_this789.hasValue) {
+              _this789.itemsList.mapSelectedItems();
+            }
+
+            _this789.detectChanges();
+          };
+          /** @type {?} */
+
+
+          var handleOptionChange =
+          /**
+          * @return {?}
+          */
+          function handleOptionChange() {
+            /** @type {?} */
+            var changedOrDestroyed = Object(rxjs__WEBPACK_IMPORTED_MODULE_3__["merge"])(_this789.ngOptions.changes, _this789._destroy$);
+            Object(rxjs__WEBPACK_IMPORTED_MODULE_3__["merge"]).apply(void 0, _toConsumableArray(_this789.ngOptions.map(
+            /**
+            * @param {?} option
+            * @return {?}
+            */
+            function (option) {
+              return option.stateChange$;
+            }))).pipe(Object(rxjs_operators__WEBPACK_IMPORTED_MODULE_2__["takeUntil"])(changedOrDestroyed)).subscribe(
+            /**
+            * @param {?} option
+            * @return {?}
+            */
+            function (option) {
+              /** @type {?} */
+              var item = _this789.itemsList.findItem(option.value);
+
+              item.disabled = option.disabled;
+              item.label = option.label || item.label;
+
+              _this789._cd.detectChanges();
+            });
+          };
+
+          this.ngOptions.changes.pipe(Object(rxjs_operators__WEBPACK_IMPORTED_MODULE_2__["startWith"])(this.ngOptions), Object(rxjs_operators__WEBPACK_IMPORTED_MODULE_2__["takeUntil"])(this._destroy$)).subscribe(
+          /**
+          * @param {?} options
+          * @return {?}
+          */
+          function (options) {
+            _this789.bindLabel = _this789._defaultLabel;
+            mapNgOptions(options);
+            handleOptionChange();
+          });
+        }
+        /**
+         * @private
+         * @param {?} value
+         * @return {?}
+         */
+
+      }, {
+        key: "_isValidWriteValue",
+        value: function _isValidWriteValue(value) {
+          var _this790 = this;
+
+          if (!isDefined(value) || this.multiple && value === '' || Array.isArray(value) && value.length === 0) {
+            return false;
+          }
+          /** @type {?} */
+
+
+          var validateBinding =
+          /**
+          * @param {?} item
+          * @return {?}
+          */
+          function validateBinding(item) {
+            if (!isDefined(_this790.compareWith) && isObject(item) && _this790.bindValue) {
+              _this790._console.warn("Binding object(".concat(JSON.stringify(item), ") with bindValue is not allowed."));
+
+              return false;
+            }
+
+            return true;
+          };
+
+          if (this.multiple) {
+            if (!Array.isArray(value)) {
+              this._console.warn('Multiple select ngModel should be array.');
+
+              return false;
+            }
+
+            return value.every(
+            /**
+            * @param {?} item
+            * @return {?}
+            */
+            function (item) {
+              return validateBinding(item);
+            });
+          } else {
+            return validateBinding(value);
+          }
+        }
+        /**
+         * @private
+         * @param {?} ngModel
+         * @return {?}
+         */
+
+      }, {
+        key: "_handleWriteValue",
+        value: function _handleWriteValue(ngModel) {
+          var _this791 = this;
+
+          if (!this._isValidWriteValue(ngModel)) {
+            return;
+          }
+          /** @type {?} */
+
+
+          var select =
+          /**
+          * @param {?} val
+          * @return {?}
+          */
+          function select(val) {
+            /** @type {?} */
+            var item = _this791.itemsList.findItem(val);
+
+            if (item) {
+              _this791.itemsList.select(item);
+            } else {
+              /** @type {?} */
+              var isValObject = isObject(val);
+              /** @type {?} */
+
+              var isPrimitive = !isValObject && !_this791.bindValue;
+
+              if (isValObject || isPrimitive) {
+                _this791.itemsList.select(_this791.itemsList.mapItem(val, null));
+              } else if (_this791.bindValue) {
+                var _item4;
+
+                item = (_item4 = {}, _defineProperty(_item4, _this791.bindLabel, null), _defineProperty(_item4, _this791.bindValue, val), _item4);
+
+                _this791.itemsList.select(_this791.itemsList.mapItem(item, null));
+              }
+            }
+          };
+
+          if (this.multiple) {
+            /** @type {?} */
+            ngModel.forEach(
+            /**
+            * @param {?} item
+            * @return {?}
+            */
+            function (item) {
+              return select(item);
+            });
+          } else {
+            select(ngModel);
+          }
+        }
+        /**
+         * @private
+         * @return {?}
+         */
+
+      }, {
+        key: "_handleKeyPresses",
+        value: function _handleKeyPresses() {
+          var _this792 = this;
+
+          if (this.searchable) {
+            return;
+          }
+
+          this._keyPress$.pipe(Object(rxjs_operators__WEBPACK_IMPORTED_MODULE_2__["takeUntil"])(this._destroy$), Object(rxjs_operators__WEBPACK_IMPORTED_MODULE_2__["tap"])(
+          /**
+          * @param {?} letter
+          * @return {?}
+          */
+          function (letter) {
+            return _this792._pressedKeys.push(letter);
+          }), Object(rxjs_operators__WEBPACK_IMPORTED_MODULE_2__["debounceTime"])(200), Object(rxjs_operators__WEBPACK_IMPORTED_MODULE_2__["filter"])(
+          /**
+          * @return {?}
+          */
+          function () {
+            return _this792._pressedKeys.length > 0;
+          }), Object(rxjs_operators__WEBPACK_IMPORTED_MODULE_2__["map"])(
+          /**
+          * @return {?}
+          */
+          function () {
+            return _this792._pressedKeys.join('');
+          })).subscribe(
+          /**
+          * @param {?} term
+          * @return {?}
+          */
+          function (term) {
+            /** @type {?} */
+            var item = _this792.itemsList.findByLabel(term);
+
+            if (item) {
+              if (_this792.isOpen) {
+                _this792.itemsList.markItem(item);
+
+                _this792._cd.markForCheck();
+              } else {
+                _this792.select(item);
+              }
+            }
+
+            _this792._pressedKeys = [];
+          });
+        }
+        /**
+         * @private
+         * @return {?}
+         */
+
+      }, {
+        key: "_setInputAttributes",
+        value: function _setInputAttributes() {
+          /** @type {?} */
+          var input = this.searchInput.nativeElement;
+          /** @type {?} */
+
+          var attributes = Object.assign({
+            type: 'text',
+            autocorrect: 'off',
+            autocapitalize: 'off',
+            autocomplete: this.labelForId ? 'off' : this.dropdownId
+          }, this.inputAttrs);
+
+          for (var _i50 = 0, _Object$keys7 = Object.keys(attributes); _i50 < _Object$keys7.length; _i50++) {
+            var key = _Object$keys7[_i50];
+            input.setAttribute(key, attributes[key]);
+          }
+        }
+        /**
+         * @private
+         * @return {?}
+         */
+
+      }, {
+        key: "_updateNgModel",
+        value: function _updateNgModel() {
+          /** @type {?} */
+          var model = [];
+          var _iteratorNormalCompletion72 = true;
+          var _didIteratorError72 = false;
+          var _iteratorError72 = undefined;
+
+          try {
+            for (var _iterator74 = this.selectedItems[Symbol.iterator](), _step72; !(_iteratorNormalCompletion72 = (_step72 = _iterator74.next()).done); _iteratorNormalCompletion72 = true) {
+              var item = _step72.value;
+
+              if (this.bindValue) {
+                /** @type {?} */
+                var value = null;
+
+                if (item.children) {
+                  /** @type {?} */
+                  var groupKey = this.groupValue ? this.bindValue :
+                  /** @type {?} */
+                  this.groupBy;
+                  value = item.value[groupKey ||
+                  /** @type {?} */
+                  this.groupBy];
+                } else {
+                  value = this.itemsList.resolveNested(item.value, this.bindValue);
+                }
+
+                model.push(value);
+              } else {
+                model.push(item.value);
+              }
+            }
+            /** @type {?} */
+
+          } catch (err) {
+            _didIteratorError72 = true;
+            _iteratorError72 = err;
+          } finally {
+            try {
+              if (!_iteratorNormalCompletion72 && _iterator74.return != null) {
+                _iterator74.return();
+              }
+            } finally {
+              if (_didIteratorError72) {
+                throw _iteratorError72;
+              }
+            }
+          }
+
+          var selected = this.selectedItems.map(
+          /**
+          * @param {?} x
+          * @return {?}
+          */
+          function (x) {
+            return x.value;
+          });
+
+          if (this.multiple) {
+            this._onChange(model);
+
+            this.changeEvent.emit(selected);
+          } else {
+            this._onChange(isDefined(model[0]) ? model[0] : null);
+
+            this.changeEvent.emit(selected[0]);
+          }
+
+          this._cd.markForCheck();
+        }
+        /**
+         * @private
+         * @return {?}
+         */
+
+      }, {
+        key: "_clearSearch",
+        value: function _clearSearch() {
+          if (!this.searchTerm) {
+            return;
+          }
+
+          this._changeSearch(null);
+
+          this.itemsList.resetFilteredItems();
+        }
+        /**
+         * @private
+         * @param {?} searchTerm
+         * @return {?}
+         */
+
+      }, {
+        key: "_changeSearch",
+        value: function _changeSearch(searchTerm) {
+          this.searchTerm = searchTerm;
+
+          if (this._isTypeahead) {
+            this.typeahead.next(searchTerm);
+          }
+        }
+        /**
+         * @private
+         * @return {?}
+         */
+
+      }, {
+        key: "_scrollToMarked",
+        value: function _scrollToMarked() {
+          if (!this.isOpen || !this.dropdownPanel) {
+            return;
+          }
+
+          this.dropdownPanel.scrollTo(this.itemsList.markedItem);
+        }
+        /**
+         * @private
+         * @return {?}
+         */
+
+      }, {
+        key: "_scrollToTag",
+        value: function _scrollToTag() {
+          if (!this.isOpen || !this.dropdownPanel) {
+            return;
+          }
+
+          this.dropdownPanel.scrollToTag();
+        }
+        /**
+         * @private
+         * @return {?}
+         */
+
+      }, {
+        key: "_onSelectionChanged",
+        value: function _onSelectionChanged() {
+          if (this.isOpen && this.multiple && this.appendTo) {
+            // Make sure items are rendered.
+            this._cd.detectChanges();
+
+            this.dropdownPanel.adjustPosition();
+          }
+        }
+        /**
+         * @private
+         * @param {?} $event
+         * @return {?}
+         */
+
+      }, {
+        key: "_handleTab",
+        value: function _handleTab($event) {
+          if (this.isOpen === false && !this.addTag) {
+            return;
+          }
+
+          if (this.selectOnTab) {
+            if (this.itemsList.markedItem) {
+              this.toggleItem(this.itemsList.markedItem);
+              $event.preventDefault();
+            } else if (this.showAddTag) {
+              this.selectTag();
+              $event.preventDefault();
+            } else {
+              this.close();
+            }
+          } else {
+            this.close();
+          }
+        }
+        /**
+         * @private
+         * @param {?} $event
+         * @return {?}
+         */
+
+      }, {
+        key: "_handleEnter",
+        value: function _handleEnter($event) {
+          if (this.isOpen || this._manualOpen) {
+            if (this.itemsList.markedItem) {
+              this.toggleItem(this.itemsList.markedItem);
+            } else if (this.showAddTag) {
+              this.selectTag();
+            }
+          } else if (this.openOnEnter) {
+            this.open();
+          } else {
+            return;
+          }
+
+          $event.preventDefault();
+        }
+        /**
+         * @private
+         * @param {?} $event
+         * @return {?}
+         */
+
+      }, {
+        key: "_handleSpace",
+        value: function _handleSpace($event) {
+          if (this.isOpen || this._manualOpen) {
+            return;
+          }
+
+          this.open();
+          $event.preventDefault();
+        }
+        /**
+         * @private
+         * @param {?} $event
+         * @return {?}
+         */
+
+      }, {
+        key: "_handleArrowDown",
+        value: function _handleArrowDown($event) {
+          if (this._nextItemIsTag(+1)) {
+            this.itemsList.unmarkItem();
+
+            this._scrollToTag();
+          } else {
+            this.itemsList.markNextItem();
+
+            this._scrollToMarked();
+          }
+
+          this.open();
+          $event.preventDefault();
+        }
+        /**
+         * @private
+         * @param {?} $event
+         * @return {?}
+         */
+
+      }, {
+        key: "_handleArrowUp",
+        value: function _handleArrowUp($event) {
+          if (!this.isOpen) {
+            return;
+          }
+
+          if (this._nextItemIsTag(-1)) {
+            this.itemsList.unmarkItem();
+
+            this._scrollToTag();
+          } else {
+            this.itemsList.markPreviousItem();
+
+            this._scrollToMarked();
+          }
+
+          $event.preventDefault();
+        }
+        /**
+         * @private
+         * @param {?} nextStep
+         * @return {?}
+         */
+
+      }, {
+        key: "_nextItemIsTag",
+        value: function _nextItemIsTag(nextStep) {
+          /** @type {?} */
+          var nextIndex = this.itemsList.markedIndex + nextStep;
+          return this.addTag && this.searchTerm && this.itemsList.markedItem && (nextIndex < 0 || nextIndex === this.itemsList.filteredItems.length);
+        }
+        /**
+         * @private
+         * @return {?}
+         */
+
+      }, {
+        key: "_handleBackspace",
+        value: function _handleBackspace() {
+          if (this.searchTerm || !this.clearable || !this.clearOnBackspace || !this.hasValue) {
+            return;
+          }
+
+          if (this.multiple) {
+            this.unselect(this.itemsList.lastSelectedItem);
+          } else {
+            this.clearModel();
+          }
+        }
+        /**
+         * @private
+         * @return {?}
+         */
+
+      }, {
+        key: "_mergeGlobalConfig",
+
+        /**
+         * @private
+         * @param {?} config
+         * @return {?}
+         */
+        value: function _mergeGlobalConfig(config) {
+          this.placeholder = this.placeholder || config.placeholder;
+          this.notFoundText = this.notFoundText || config.notFoundText;
+          this.typeToSearchText = this.typeToSearchText || config.typeToSearchText;
+          this.addTagText = this.addTagText || config.addTagText;
+          this.loadingText = this.loadingText || config.loadingText;
+          this.clearAllText = this.clearAllText || config.clearAllText;
+          this.virtualScroll = isDefined(this.virtualScroll) ? this.virtualScroll : isDefined(config.disableVirtualScroll) ? !config.disableVirtualScroll : false;
+          this.openOnEnter = isDefined(this.openOnEnter) ? this.openOnEnter : config.openOnEnter;
+          this.appendTo = this.appendTo || config.appendTo;
+          this.bindValue = this.bindValue || config.bindValue;
+          this.appearance = this.appearance || config.appearance;
+        }
+      }, {
+        key: "items",
+        get: function get() {
+          return this._items;
+        },
+
+        /**
+         * @param {?} value
+         * @return {?}
+         */
+        set: function set(value) {
+          this._itemsAreUsed = true;
+          this._items = value;
+        }
+      }, {
+        key: "compareWith",
+
+        /**
+         * @return {?}
+         */
+        get: function get() {
+          return this._compareWith;
+        }
+        /**
+         * @param {?} fn
+         * @return {?}
+         */
+        ,
+        set: function set(fn) {
+          if (!isFunction(fn)) {
+            throw Error('`compareWith` must be a function.');
+          }
+
+          this._compareWith = fn;
+        }
+        /**
+         * @return {?}
+         */
+
+      }, {
+        key: "clearSearchOnAdd",
+        get: function get() {
+          return isDefined(this._clearSearchOnAdd) ? this._clearSearchOnAdd : this.closeOnSelect;
+        },
+
+        /**
+         * @param {?} value
+         * @return {?}
+         */
+        set: function set(value) {
+          this._clearSearchOnAdd = value;
+        }
+      }, {
+        key: "disabled",
+
+        /**
+         * @return {?}
+         */
+        get: function get() {
+          return this.readonly || this._disabled;
+        }
+      }, {
+        key: "filtered",
+
+        /**
+         * @return {?}
+         */
+        get: function get() {
+          return !!this.searchTerm && this.searchable || this._isComposing;
+        }
+      }, {
+        key: "selectedItems",
+
+        /**
+         * @return {?}
+         */
+        get: function get() {
+          return this.itemsList.selectedItems;
+        }
+        /**
+         * @return {?}
+         */
+
+      }, {
+        key: "selectedValues",
+        get: function get() {
+          return this.selectedItems.map(
+          /**
+          * @param {?} x
+          * @return {?}
+          */
+          function (x) {
+            return x.value;
+          });
+        }
+        /**
+         * @return {?}
+         */
+
+      }, {
+        key: "hasValue",
+        get: function get() {
+          return this.selectedItems.length > 0;
+        }
+        /**
+         * @return {?}
+         */
+
+      }, {
+        key: "currentPanelPosition",
+        get: function get() {
+          if (this.dropdownPanel) {
+            return this.dropdownPanel.currentPosition;
+          }
+
+          return undefined;
+        }
+      }, {
+        key: "showAddTag",
+        get: function get() {
+          if (!this._validTerm) {
+            return false;
+          }
+          /** @type {?} */
+
+
+          var term = this.searchTerm.toLowerCase().trim();
+          return this.addTag && !this.itemsList.filteredItems.some(
+          /**
+          * @param {?} x
+          * @return {?}
+          */
+          function (x) {
+            return x.label.toLowerCase() === term;
+          }) && (!this.hideSelected && this.isOpen || !this.selectedItems.some(
+          /**
+          * @param {?} x
+          * @return {?}
+          */
+          function (x) {
+            return x.label.toLowerCase() === term;
+          })) && !this.loading;
+        }
+      }, {
+        key: "_isTypeahead",
+        get: function get() {
+          return this.typeahead && this.typeahead.observers.length > 0;
+        }
+        /**
+         * @private
+         * @return {?}
+         */
+
+      }, {
+        key: "_validTerm",
+        get: function get() {
+          /** @type {?} */
+          var term = this.searchTerm && this.searchTerm.trim();
+          return term && term.length >= this.minTermLength;
+        }
+      }]);
+
+      return NgSelectComponent;
+    }();
+
+    NgSelectComponent.decorators = [{
+      type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Component"],
+      args: [{
+        selector: 'ng-select',
+        template: "<div\n    (mousedown)=\"handleMousedown($event)\"\n    [class.ng-appearance-outline]=\"appearance === 'outline'\"\n    [class.ng-has-value]=\"hasValue\"\n    class=\"ng-select-container\">\n\n    <div class=\"ng-value-container\">\n        <div class=\"ng-placeholder\">{{placeholder}}</div>\n\n        <ng-container *ngIf=\"!multiLabelTemplate && selectedItems.length > 0\">\n            <div [class.ng-value-disabled]=\"item.disabled\" class=\"ng-value\" *ngFor=\"let item of selectedItems; trackBy: trackByOption\">\n                <ng-template #defaultLabelTemplate>\n                    <span class=\"ng-value-icon left\" (click)=\"unselect(item);\" aria-hidden=\"true\">\xD7</span>\n                    <span class=\"ng-value-label\" [ngItemLabel]=\"item.label\" [escape]=\"escapeHTML\"></span>\n                </ng-template>\n\n                <ng-template\n                    [ngTemplateOutlet]=\"labelTemplate || defaultLabelTemplate\"\n                    [ngTemplateOutletContext]=\"{ item: item.value, clear: clearItem, label: item.label }\">\n                </ng-template>\n            </div>\n        </ng-container>\n\n        <ng-template *ngIf=\"multiLabelTemplate && selectedValues.length > 0\"\n                [ngTemplateOutlet]=\"multiLabelTemplate\"\n                [ngTemplateOutletContext]=\"{ items: selectedValues, clear: clearItem }\">\n        </ng-template>\n\n        <div class=\"ng-input\">\n            <input #searchInput\n                   [attr.id]=\"labelForId\"\n                   [attr.tabindex]=\"tabIndex\"\n                   [readOnly]=\"!searchable || itemsList.maxItemsSelected\"\n                   [disabled]=\"disabled\"\n                   [value]=\"searchTerm ? searchTerm : ''\"\n                   (input)=\"filter(searchInput.value)\"\n                   (compositionstart)=\"onCompositionStart()\"\n                   (compositionend)=\"onCompositionEnd(searchInput.value)\"\n                   (focus)=\"onInputFocus($event)\"\n                   (blur)=\"onInputBlur($event)\"\n                   (change)=\"$event.stopPropagation()\"\n                   role=\"combobox\"\n                   [attr.aria-expanded]=\"isOpen\"\n                   [attr.aria-owns]=\"isOpen ? dropdownId : null\"\n                   [attr.aria-activedescendant]=\"isOpen ? itemsList?.markedItem?.htmlId : null\">\n        </div>\n    </div>\n\n    <ng-container *ngIf=\"loading\">\n        <ng-template #defaultLoadingSpinnerTemplate>\n            <div class=\"ng-spinner-loader\"></div>\n        </ng-template>\n\n        <ng-template\n            [ngTemplateOutlet]=\"loadingSpinnerTemplate || defaultLoadingSpinnerTemplate\">\n        </ng-template>\n    </ng-container>\n\n    <span *ngIf=\"showClear()\" class=\"ng-clear-wrapper\" title=\"{{clearAllText}}\">\n        <span class=\"ng-clear\" aria-hidden=\"true\">\xD7</span>\n    </span>\n\n    <span class=\"ng-arrow-wrapper\">\n        <span class=\"ng-arrow\"></span>\n    </span>\n</div>\n\n<ng-dropdown-panel *ngIf=\"isOpen\"\n                   class=\"ng-dropdown-panel\"\n                   [virtualScroll]=\"virtualScroll\"\n                   [bufferAmount]=\"bufferAmount\"\n                   [appendTo]=\"appendTo\"\n                   [position]=\"dropdownPosition\"\n                   [headerTemplate]=\"headerTemplate\"\n                   [footerTemplate]=\"footerTemplate\"\n                   [filterValue]=\"searchTerm\"\n                   [items]=\"itemsList.filteredItems\"\n                   [markedItem]=\"itemsList.markedItem\"\n                   (update)=\"viewPortItems = $event\"\n                   (scroll)=\"scroll.emit($event)\"\n                   (scrollToEnd)=\"scrollToEnd.emit($event)\"\n                   (outsideClick)=\"close()\"\n                   [class.ng-select-multiple]=\"multiple\"\n                   [ngClass]=\"appendTo ? classes : null\"\n                   [id]=\"dropdownId\">\n\n    <ng-container>\n        <div class=\"ng-option\" [attr.role]=\"item.children ? 'group' : 'option'\" (click)=\"toggleItem(item)\" (mouseover)=\"onItemHover(item)\"\n                *ngFor=\"let item of viewPortItems; trackBy: trackByOption\"\n                [class.ng-option-disabled]=\"item.disabled\"\n                [class.ng-option-selected]=\"item.selected\"\n                [class.ng-optgroup]=\"item.children\"\n                [class.ng-option]=\"!item.children\"\n                [class.ng-option-child]=\"!!item.parent\"\n                [class.ng-option-marked]=\"item === itemsList.markedItem\"\n                [attr.aria-selected]=\"item.selected\"\n                [attr.id]=\"item?.htmlId\">\n\n            <ng-template #defaultOptionTemplate>\n                <span class=\"ng-option-label\" [ngItemLabel]=\"item.label\" [escape]=\"escapeHTML\"></span>\n            </ng-template>\n\n            <ng-template\n                [ngTemplateOutlet]=\"item.children ? (optgroupTemplate || defaultOptionTemplate) : (optionTemplate || defaultOptionTemplate)\"\n                [ngTemplateOutletContext]=\"{ item: item.value, item$:item, index: item.index, searchTerm: searchTerm }\">\n            </ng-template>\n        </div>\n\n        <div class=\"ng-option\" [class.ng-option-marked]=\"!itemsList.markedItem\" (mouseover)=\"itemsList.unmarkItem()\" role=\"option\" (click)=\"selectTag()\" *ngIf=\"showAddTag\">\n            <ng-template #defaultTagTemplate>\n                <span><span class=\"ng-tag-label\">{{addTagText}}</span>\"{{searchTerm}}\"</span>\n            </ng-template>\n\n            <ng-template\n                [ngTemplateOutlet]=\"tagTemplate || defaultTagTemplate\"\n                [ngTemplateOutletContext]=\"{ searchTerm: searchTerm }\">\n            </ng-template>\n        </div>\n    </ng-container>\n\n    <ng-container *ngIf=\"showNoItemsFound()\">\n        <ng-template #defaultNotFoundTemplate>\n            <div class=\"ng-option ng-option-disabled\">{{notFoundText}}</div>\n        </ng-template>\n\n        <ng-template\n            [ngTemplateOutlet]=\"notFoundTemplate || defaultNotFoundTemplate\"\n            [ngTemplateOutletContext]=\"{ searchTerm: searchTerm }\">\n        </ng-template>\n    </ng-container>\n\n    <ng-container *ngIf=\"showTypeToSearch()\">\n        <ng-template #defaultTypeToSearchTemplate>\n            <div class=\"ng-option ng-option-disabled\">{{typeToSearchText}}</div>\n        </ng-template>\n\n        <ng-template\n            [ngTemplateOutlet]=\"typeToSearchTemplate || defaultTypeToSearchTemplate\">\n        </ng-template>\n    </ng-container>\n\n    <ng-container *ngIf=\"loading && itemsList.filteredItems.length === 0\">\n        <ng-template #defaultLoadingTextTemplate>\n            <div class=\"ng-option ng-option-disabled\">{{loadingText}}</div>\n        </ng-template>\n\n        <ng-template\n            [ngTemplateOutlet]=\"loadingTextTemplate || defaultLoadingTextTemplate\"\n            [ngTemplateOutletContext]=\"{ searchTerm: searchTerm }\">\n        </ng-template>\n    </ng-container>\n\n</ng-dropdown-panel>\n",
+        providers: [{
+          provide: _angular_forms__WEBPACK_IMPORTED_MODULE_1__["NG_VALUE_ACCESSOR"],
+          useExisting: Object(_angular_core__WEBPACK_IMPORTED_MODULE_0__["forwardRef"])(
+          /**
+          * @return {?}
+          */
+          function () {
+            return NgSelectComponent;
+          }),
+          multi: true
+        }, NgDropdownPanelService],
+        encapsulation: _angular_core__WEBPACK_IMPORTED_MODULE_0__["ViewEncapsulation"].None,
+        changeDetection: _angular_core__WEBPACK_IMPORTED_MODULE_0__["ChangeDetectionStrategy"].OnPush,
+        host: {
+          'role': 'listbox',
+          'class': 'ng-select',
+          '[class.ng-select-single]': '!multiple'
+        },
+        styles: [".ng-select{position:relative;display:block;box-sizing:border-box}.ng-select div,.ng-select input,.ng-select span{box-sizing:border-box}.ng-select [hidden]{display:none}.ng-select.ng-select-searchable .ng-select-container .ng-value-container .ng-input{opacity:1}.ng-select.ng-select-opened .ng-select-container{z-index:1001}.ng-select.ng-select-disabled .ng-select-container .ng-value-container .ng-placeholder,.ng-select.ng-select-disabled .ng-select-container .ng-value-container .ng-value{-webkit-user-select:none;-moz-user-select:none;-ms-user-select:none;user-select:none;cursor:default}.ng-select.ng-select-disabled .ng-arrow-wrapper{cursor:default}.ng-select.ng-select-filtered .ng-placeholder{display:none}.ng-select .ng-select-container{cursor:default;display:-webkit-box;display:flex;outline:0;overflow:hidden;position:relative;width:100%}.ng-select .ng-select-container .ng-value-container{display:-webkit-box;display:flex;-webkit-box-flex:1;flex:1}.ng-select .ng-select-container .ng-value-container .ng-input{opacity:0}.ng-select .ng-select-container .ng-value-container .ng-input>input{box-sizing:content-box;background:none;border:0;box-shadow:none;outline:0;cursor:default;width:100%}.ng-select .ng-select-container .ng-value-container .ng-input>input::-ms-clear{display:none}.ng-select .ng-select-container .ng-value-container .ng-input>input[readonly]{-webkit-user-select:none;-moz-user-select:none;-ms-user-select:none;user-select:none;width:0;padding:0}.ng-select.ng-select-single.ng-select-filtered .ng-select-container .ng-value-container .ng-value{visibility:hidden}.ng-select.ng-select-single .ng-select-container .ng-value-container,.ng-select.ng-select-single .ng-select-container .ng-value-container .ng-value{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.ng-select.ng-select-single .ng-select-container .ng-value-container .ng-value .ng-value-icon{display:none}.ng-select.ng-select-single .ng-select-container .ng-value-container .ng-input{position:absolute;left:0;width:100%}.ng-select.ng-select-multiple.ng-select-disabled>.ng-select-container .ng-value-container .ng-value .ng-value-icon{display:none}.ng-select.ng-select-multiple .ng-select-container .ng-value-container{flex-wrap:wrap}.ng-select.ng-select-multiple .ng-select-container .ng-value-container .ng-value{white-space:nowrap}.ng-select.ng-select-multiple .ng-select-container .ng-value-container .ng-value.ng-value-disabled .ng-value-icon{display:none}.ng-select.ng-select-multiple .ng-select-container .ng-value-container .ng-value .ng-value-icon{cursor:pointer}.ng-select.ng-select-multiple .ng-select-container .ng-value-container .ng-input{-webkit-box-flex:1;flex:1;z-index:2}.ng-select.ng-select-multiple .ng-select-container .ng-value-container .ng-placeholder{position:absolute;z-index:1}.ng-select .ng-clear-wrapper{cursor:pointer;position:relative;width:17px;-webkit-user-select:none;-moz-user-select:none;-ms-user-select:none;user-select:none}.ng-select .ng-clear-wrapper .ng-clear{display:inline-block;font-size:18px;line-height:1;pointer-events:none}.ng-select .ng-spinner-loader{border-radius:50%;width:17px;height:17px;margin-right:5px;font-size:10px;position:relative;text-indent:-9999em;border-top:2px solid rgba(66,66,66,.2);border-right:2px solid rgba(66,66,66,.2);border-bottom:2px solid rgba(66,66,66,.2);border-left:2px solid #424242;-webkit-transform:translateZ(0);transform:translateZ(0);-webkit-animation:.8s linear infinite load8;animation:.8s linear infinite load8}.ng-select .ng-spinner-loader:after{border-radius:50%;width:17px;height:17px}@-webkit-keyframes load8{0%{-webkit-transform:rotate(0);transform:rotate(0)}100%{-webkit-transform:rotate(360deg);transform:rotate(360deg)}}@keyframes load8{0%{-webkit-transform:rotate(0);transform:rotate(0)}100%{-webkit-transform:rotate(360deg);transform:rotate(360deg)}}.ng-select .ng-arrow-wrapper{cursor:pointer;position:relative;text-align:center;-webkit-user-select:none;-moz-user-select:none;-ms-user-select:none;user-select:none}.ng-select .ng-arrow-wrapper .ng-arrow{pointer-events:none;display:inline-block;height:0;width:0;position:relative}.ng-dropdown-panel{box-sizing:border-box;position:absolute;opacity:0;width:100%;z-index:1050;-webkit-overflow-scrolling:touch}.ng-dropdown-panel .ng-dropdown-panel-items{display:block;height:auto;box-sizing:border-box;max-height:240px;overflow-y:auto}.ng-dropdown-panel .ng-dropdown-panel-items .ng-optgroup{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.ng-dropdown-panel .ng-dropdown-panel-items .ng-option{box-sizing:border-box;cursor:pointer;display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.ng-dropdown-panel .ng-dropdown-panel-items .ng-option .highlighted{font-weight:700;text-decoration:underline}.ng-dropdown-panel .ng-dropdown-panel-items .ng-option.disabled{cursor:default}.ng-dropdown-panel .scroll-host{overflow:hidden;overflow-y:auto;position:relative;display:block;-webkit-overflow-scrolling:touch}.ng-dropdown-panel .scrollable-content{top:0;left:0;width:100%;height:100%;position:absolute}.ng-dropdown-panel .total-padding{width:1px;opacity:0}"]
+      }]
+    }];
+    /** @nocollapse */
+
+    NgSelectComponent.ctorParameters = function () {
+      return [{
+        type: String,
+        decorators: [{
+          type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Attribute"],
+          args: ['class']
+        }]
+      }, {
+        type: undefined,
+        decorators: [{
+          type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Attribute"],
+          args: ['autofocus']
+        }]
+      }, {
+        type: NgSelectConfig
+      }, {
+        type: undefined,
+        decorators: [{
+          type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Inject"],
+          args: [SELECTION_MODEL_FACTORY]
+        }]
+      }, {
+        type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["ElementRef"]
+      }, {
+        type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["ChangeDetectorRef"]
+      }, {
+        type: ConsoleService
+      }];
+    };
+
+    NgSelectComponent.propDecorators = {
+      bindLabel: [{
+        type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Input"]
+      }],
+      bindValue: [{
+        type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Input"]
+      }],
+      markFirst: [{
+        type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Input"]
+      }],
+      placeholder: [{
+        type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Input"]
+      }],
+      notFoundText: [{
+        type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Input"]
+      }],
+      typeToSearchText: [{
+        type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Input"]
+      }],
+      addTagText: [{
+        type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Input"]
+      }],
+      loadingText: [{
+        type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Input"]
+      }],
+      clearAllText: [{
+        type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Input"]
+      }],
+      appearance: [{
+        type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Input"]
+      }],
+      dropdownPosition: [{
+        type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Input"]
+      }],
+      appendTo: [{
+        type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Input"]
+      }],
+      loading: [{
+        type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Input"]
+      }],
+      closeOnSelect: [{
+        type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Input"]
+      }],
+      hideSelected: [{
+        type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Input"]
+      }],
+      selectOnTab: [{
+        type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Input"]
+      }],
+      openOnEnter: [{
+        type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Input"]
+      }],
+      maxSelectedItems: [{
+        type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Input"]
+      }],
+      groupBy: [{
+        type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Input"]
+      }],
+      groupValue: [{
+        type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Input"]
+      }],
+      bufferAmount: [{
+        type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Input"]
+      }],
+      virtualScroll: [{
+        type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Input"]
+      }],
+      selectableGroup: [{
+        type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Input"]
+      }],
+      selectableGroupAsModel: [{
+        type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Input"]
+      }],
+      searchFn: [{
+        type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Input"]
+      }],
+      trackByFn: [{
+        type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Input"]
+      }],
+      clearOnBackspace: [{
+        type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Input"]
+      }],
+      labelForId: [{
+        type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Input"]
+      }],
+      inputAttrs: [{
+        type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Input"]
+      }],
+      tabIndex: [{
+        type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Input"]
+      }],
+      readonly: [{
+        type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Input"]
+      }],
+      searchWhileComposing: [{
+        type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Input"]
+      }],
+      minTermLength: [{
+        type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Input"]
+      }],
+      keyDownFn: [{
+        type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Input"]
+      }],
+      typeahead: [{
+        type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Input"]
+      }, {
+        type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["HostBinding"],
+        args: ['class.ng-select-typeahead']
+      }],
+      multiple: [{
+        type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Input"]
+      }, {
+        type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["HostBinding"],
+        args: ['class.ng-select-multiple']
+      }],
+      addTag: [{
+        type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Input"]
+      }, {
+        type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["HostBinding"],
+        args: ['class.ng-select-taggable']
+      }],
+      searchable: [{
+        type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Input"]
+      }, {
+        type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["HostBinding"],
+        args: ['class.ng-select-searchable']
+      }],
+      clearable: [{
+        type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Input"]
+      }, {
+        type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["HostBinding"],
+        args: ['class.ng-select-clearable']
+      }],
+      isOpen: [{
+        type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Input"]
+      }, {
+        type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["HostBinding"],
+        args: ['class.ng-select-opened']
+      }],
+      items: [{
+        type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Input"]
+      }],
+      compareWith: [{
+        type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Input"]
+      }],
+      clearSearchOnAdd: [{
+        type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Input"]
+      }],
+      blurEvent: [{
+        type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Output"],
+        args: ['blur']
+      }],
+      focusEvent: [{
+        type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Output"],
+        args: ['focus']
+      }],
+      changeEvent: [{
+        type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Output"],
+        args: ['change']
+      }],
+      openEvent: [{
+        type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Output"],
+        args: ['open']
+      }],
+      closeEvent: [{
+        type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Output"],
+        args: ['close']
+      }],
+      searchEvent: [{
+        type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Output"],
+        args: ['search']
+      }],
+      clearEvent: [{
+        type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Output"],
+        args: ['clear']
+      }],
+      addEvent: [{
+        type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Output"],
+        args: ['add']
+      }],
+      removeEvent: [{
+        type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Output"],
+        args: ['remove']
+      }],
+      scroll: [{
+        type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Output"],
+        args: ['scroll']
+      }],
+      scrollToEnd: [{
+        type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Output"],
+        args: ['scrollToEnd']
+      }],
+      optionTemplate: [{
+        type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["ContentChild"],
+        args: [NgOptionTemplateDirective, {
+          read: _angular_core__WEBPACK_IMPORTED_MODULE_0__["TemplateRef"],
+          static: false
+        }]
+      }],
+      optgroupTemplate: [{
+        type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["ContentChild"],
+        args: [NgOptgroupTemplateDirective, {
+          read: _angular_core__WEBPACK_IMPORTED_MODULE_0__["TemplateRef"],
+          static: false
+        }]
+      }],
+      labelTemplate: [{
+        type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["ContentChild"],
+        args: [NgLabelTemplateDirective, {
+          read: _angular_core__WEBPACK_IMPORTED_MODULE_0__["TemplateRef"],
+          static: false
+        }]
+      }],
+      multiLabelTemplate: [{
+        type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["ContentChild"],
+        args: [NgMultiLabelTemplateDirective, {
+          read: _angular_core__WEBPACK_IMPORTED_MODULE_0__["TemplateRef"],
+          static: false
+        }]
+      }],
+      headerTemplate: [{
+        type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["ContentChild"],
+        args: [NgHeaderTemplateDirective, {
+          read: _angular_core__WEBPACK_IMPORTED_MODULE_0__["TemplateRef"],
+          static: false
+        }]
+      }],
+      footerTemplate: [{
+        type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["ContentChild"],
+        args: [NgFooterTemplateDirective, {
+          read: _angular_core__WEBPACK_IMPORTED_MODULE_0__["TemplateRef"],
+          static: false
+        }]
+      }],
+      notFoundTemplate: [{
+        type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["ContentChild"],
+        args: [NgNotFoundTemplateDirective, {
+          read: _angular_core__WEBPACK_IMPORTED_MODULE_0__["TemplateRef"],
+          static: false
+        }]
+      }],
+      typeToSearchTemplate: [{
+        type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["ContentChild"],
+        args: [NgTypeToSearchTemplateDirective, {
+          read: _angular_core__WEBPACK_IMPORTED_MODULE_0__["TemplateRef"],
+          static: false
+        }]
+      }],
+      loadingTextTemplate: [{
+        type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["ContentChild"],
+        args: [NgLoadingTextTemplateDirective, {
+          read: _angular_core__WEBPACK_IMPORTED_MODULE_0__["TemplateRef"],
+          static: false
+        }]
+      }],
+      tagTemplate: [{
+        type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["ContentChild"],
+        args: [NgTagTemplateDirective, {
+          read: _angular_core__WEBPACK_IMPORTED_MODULE_0__["TemplateRef"],
+          static: false
+        }]
+      }],
+      loadingSpinnerTemplate: [{
+        type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["ContentChild"],
+        args: [NgLoadingSpinnerTemplateDirective, {
+          read: _angular_core__WEBPACK_IMPORTED_MODULE_0__["TemplateRef"],
+          static: false
+        }]
+      }],
+      dropdownPanel: [{
+        type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["ViewChild"],
+        args: [Object(_angular_core__WEBPACK_IMPORTED_MODULE_0__["forwardRef"])(
+        /**
+        * @return {?}
+        */
+        function () {
+          return NgDropdownPanelComponent;
+        }), {
+          static: false
+        }]
+      }],
+      searchInput: [{
+        type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["ViewChild"],
+        args: ['searchInput', {
+          static: true
+        }]
+      }],
+      ngOptions: [{
+        type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["ContentChildren"],
+        args: [NgOptionComponent, {
+          descendants: true
+        }]
+      }],
+      disabled: [{
+        type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["HostBinding"],
+        args: ['class.ng-select-disabled']
+      }],
+      filtered: [{
+        type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["HostBinding"],
+        args: ['class.ng-select-filtered']
+      }],
+      handleKeyDown: [{
+        type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["HostListener"],
+        args: ['keydown', ['$event']]
+      }]
+    };
+
+    if (false) {}
+    /**
+     * @fileoverview added by tsickle
+     * @suppress {checkTypes,extraRequire,missingOverride,missingReturn,unusedPrivateMembers,uselessCode} checked by tsc
+     */
+
+    /**
+     * @return {?}
+     */
+
+
+    function DefaultSelectionModelFactory() {
+      return new DefaultSelectionModel();
+    }
+    /**
+     * @record
+     */
+
+
+    function SelectionModel() {}
+
+    if (false) {}
+
+    var DefaultSelectionModel =
+    /*#__PURE__*/
+    function () {
+      function DefaultSelectionModel() {
+        _classCallCheck(this, DefaultSelectionModel);
+
+        this._selected = [];
+      }
+      /**
+       * @return {?}
+       */
+
+
+      _createClass2(DefaultSelectionModel, [{
+        key: "select",
+
+        /**
+         * @param {?} item
+         * @param {?} multiple
+         * @param {?} groupAsModel
+         * @return {?}
+         */
+        value: function select(item, multiple, groupAsModel) {
+          item.selected = true;
+
+          if (!item.children || !multiple && groupAsModel) {
+            this._selected.push(item);
+          }
+
+          if (multiple) {
+            if (item.parent) {
+              /** @type {?} */
+              var childrenCount = item.parent.children.length;
+              /** @type {?} */
+
+              var selectedCount = item.parent.children.filter(
+              /**
+              * @param {?} x
+              * @return {?}
+              */
+              function (x) {
+                return x.selected;
+              }).length;
+              item.parent.selected = childrenCount === selectedCount;
+            } else if (item.children) {
+              this._setChildrenSelectedState(item.children, true);
+
+              this._removeChildren(item);
+
+              if (groupAsModel && this._activeChildren(item)) {
+                this._selected = [].concat(_toConsumableArray(this._selected.filter(
+                /**
+                * @param {?} x
+                * @return {?}
+                */
+                function (x) {
+                  return x.parent !== item;
+                })), [item]);
+              } else {
+                this._selected = [].concat(_toConsumableArray(this._selected), _toConsumableArray(item.children.filter(
+                /**
+                * @param {?} x
+                * @return {?}
+                */
+                function (x) {
+                  return !x.disabled;
+                })));
+              }
+            }
+          }
+        }
+        /**
+         * @param {?} item
+         * @param {?} multiple
+         * @return {?}
+         */
+
+      }, {
+        key: "unselect",
+        value: function unselect(item, multiple) {
+          this._selected = this._selected.filter(
+          /**
+          * @param {?} x
+          * @return {?}
+          */
+          function (x) {
+            return x !== item;
+          });
+          item.selected = false;
+
+          if (multiple) {
+            if (item.parent && item.parent.selected) {
+              var _this$_selected;
+
+              /** @type {?} */
+              var children = item.parent.children;
+
+              this._removeParent(item.parent);
+
+              this._removeChildren(item.parent);
+
+              (_this$_selected = this._selected).push.apply(_this$_selected, _toConsumableArray(children.filter(
+              /**
+              * @param {?} x
+              * @return {?}
+              */
+              function (x) {
+                return x !== item && !x.disabled;
+              })));
+
+              item.parent.selected = false;
+            } else if (item.children) {
+              this._setChildrenSelectedState(item.children, false);
+
+              this._removeChildren(item);
+            }
+          }
+        }
+        /**
+         * @param {?} keepDisabled
+         * @return {?}
+         */
+
+      }, {
+        key: "clear",
+        value: function clear(keepDisabled) {
+          this._selected = keepDisabled ? this._selected.filter(
+          /**
+          * @param {?} x
+          * @return {?}
+          */
+          function (x) {
+            return x.disabled;
+          }) : [];
+        }
+        /**
+         * @private
+         * @param {?} children
+         * @param {?} selected
+         * @return {?}
+         */
+
+      }, {
+        key: "_setChildrenSelectedState",
+        value: function _setChildrenSelectedState(children, selected) {
+          var _iteratorNormalCompletion73 = true;
+          var _didIteratorError73 = false;
+          var _iteratorError73 = undefined;
+
+          try {
+            for (var _iterator75 = children[Symbol.iterator](), _step73; !(_iteratorNormalCompletion73 = (_step73 = _iterator75.next()).done); _iteratorNormalCompletion73 = true) {
+              var child = _step73.value;
+
+              if (child.disabled) {
+                continue;
+              }
+
+              child.selected = selected;
+            }
+          } catch (err) {
+            _didIteratorError73 = true;
+            _iteratorError73 = err;
+          } finally {
+            try {
+              if (!_iteratorNormalCompletion73 && _iterator75.return != null) {
+                _iterator75.return();
+              }
+            } finally {
+              if (_didIteratorError73) {
+                throw _iteratorError73;
+              }
+            }
+          }
+
+          ;
+        }
+        /**
+         * @private
+         * @param {?} parent
+         * @return {?}
+         */
+
+      }, {
+        key: "_removeChildren",
+        value: function _removeChildren(parent) {
+          this._selected = [].concat(_toConsumableArray(this._selected.filter(
+          /**
+          * @param {?} x
+          * @return {?}
+          */
+          function (x) {
+            return x.parent !== parent;
+          })), _toConsumableArray(parent.children.filter(
+          /**
+          * @param {?} x
+          * @return {?}
+          */
+          function (x) {
+            return x.parent === parent && x.disabled && x.selected;
+          })));
+        }
+        /**
+         * @private
+         * @param {?} parent
+         * @return {?}
+         */
+
+      }, {
+        key: "_removeParent",
+        value: function _removeParent(parent) {
+          this._selected = this._selected.filter(
+          /**
+          * @param {?} x
+          * @return {?}
+          */
+          function (x) {
+            return x !== parent;
+          });
+        }
+        /**
+         * @private
+         * @param {?} item
+         * @return {?}
+         */
+
+      }, {
+        key: "_activeChildren",
+        value: function _activeChildren(item) {
+          return item.children.every(
+          /**
+          * @param {?} x
+          * @return {?}
+          */
+          function (x) {
+            return !x.disabled || x.selected;
+          });
+        }
+      }, {
+        key: "value",
+        get: function get() {
+          return this._selected;
+        }
+      }]);
+
+      return DefaultSelectionModel;
+    }();
+
+    if (false) {}
+    /**
+     * @fileoverview added by tsickle
+     * @suppress {checkTypes,extraRequire,missingOverride,missingReturn,unusedPrivateMembers,uselessCode} checked by tsc
+     */
+
+
+    var ɵ0 = DefaultSelectionModelFactory;
+
+    var NgSelectModule = function NgSelectModule() {
+      _classCallCheck(this, NgSelectModule);
+    };
+
+    NgSelectModule.decorators = [{
+      type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["NgModule"],
+      args: [{
+        declarations: [NgDropdownPanelComponent, NgOptionComponent, NgSelectComponent, NgOptgroupTemplateDirective, NgOptionTemplateDirective, NgLabelTemplateDirective, NgMultiLabelTemplateDirective, NgHeaderTemplateDirective, NgFooterTemplateDirective, NgNotFoundTemplateDirective, NgTypeToSearchTemplateDirective, NgLoadingTextTemplateDirective, NgTagTemplateDirective, NgLoadingSpinnerTemplateDirective, NgItemLabelDirective],
+        imports: [_angular_common__WEBPACK_IMPORTED_MODULE_4__["CommonModule"]],
+        exports: [NgSelectComponent, NgOptionComponent, NgOptgroupTemplateDirective, NgOptionTemplateDirective, NgLabelTemplateDirective, NgMultiLabelTemplateDirective, NgHeaderTemplateDirective, NgFooterTemplateDirective, NgNotFoundTemplateDirective, NgTypeToSearchTemplateDirective, NgLoadingTextTemplateDirective, NgTagTemplateDirective, NgLoadingSpinnerTemplateDirective],
+        providers: [{
+          provide: SELECTION_MODEL_FACTORY,
+          useValue: ɵ0
+        }]
+      }]
+    }];
+    /**
+     * @fileoverview added by tsickle
+     * @suppress {checkTypes,extraRequire,missingOverride,missingReturn,unusedPrivateMembers,uselessCode} checked by tsc
+     */
+
+    /**
+     * @fileoverview added by tsickle
+     * @suppress {checkTypes,extraRequire,missingOverride,missingReturn,unusedPrivateMembers,uselessCode} checked by tsc
+     */
+    //# sourceMappingURL=ng-select-ng-select.js.map
+
+    /***/
+  },
+
+  /***/
   "./node_modules/@ngrx/effects/fesm2015/effects.js":
   /*!********************************************************!*\
     !*** ./node_modules/@ngrx/effects/fesm2015/effects.js ***!
@@ -219671,10 +225747,10 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
       * @param {?} __1
       * @return {?}
       */
-      function (acc, _ref85) {
-        var propertyName = _ref85.propertyName,
-            dispatch = _ref85.dispatch,
-            resubscribeOnError = _ref85.resubscribeOnError;
+      function (acc, _ref87) {
+        var propertyName = _ref87.propertyName,
+            dispatch = _ref87.dispatch,
+            resubscribeOnError = _ref87.resubscribeOnError;
         acc[propertyName] = {
           dispatch: dispatch,
           resubscribeOnError: resubscribeOnError
@@ -219724,10 +225800,10 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
       * @param {?} __0
       * @return {?}
       */
-      function (_ref86) {
-        var propertyName = _ref86.propertyName,
-            dispatch = _ref86.dispatch,
-            resubscribeOnError = _ref86.resubscribeOnError;
+      function (_ref88) {
+        var propertyName = _ref88.propertyName,
+            dispatch = _ref88.dispatch,
+            resubscribeOnError = _ref88.resubscribeOnError;
 
         /** @type {?} */
         var observable$ = typeof sourceInstance[propertyName] === 'function' ? sourceInstance[propertyName]() : sourceInstance[propertyName];
@@ -219798,17 +225874,17 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
        * @param {?=} source
        */
       function Actions(source) {
-        var _this773;
+        var _this793;
 
         _classCallCheck(this, Actions);
 
-        _this773 = _possibleConstructorReturn(this, _getPrototypeOf2(Actions).call(this));
+        _this793 = _possibleConstructorReturn(this, _getPrototypeOf2(Actions).call(this));
 
         if (source) {
-          _this773.source = source;
+          _this793.source = source;
         }
 
-        return _this773;
+        return _this793;
       }
       /**
        * @template R
@@ -219852,7 +225928,7 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
 
 
     function ofType() {
-      for (var _len42 = arguments.length, allowedTypes = new Array(_len42), _key44 = 0; _key44 < _len42; _key44++) {
+      for (var _len43 = arguments.length, allowedTypes = new Array(_len43), _key44 = 0; _key44 < _len43; _key44++) {
         allowedTypes[_key44] = arguments[_key44];
       }
 
@@ -219918,10 +225994,10 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
      */
 
 
-    function getEffectName(_ref87) {
-      var propertyName = _ref87.propertyName,
-          sourceInstance = _ref87.sourceInstance,
-          sourceName = _ref87.sourceName;
+    function getEffectName(_ref89) {
+      var propertyName = _ref89.propertyName,
+          sourceInstance = _ref89.sourceInstance,
+          sourceName = _ref89.sourceName;
 
       /** @type {?} */
       var isMethod = typeof sourceInstance[propertyName] === 'function';
@@ -219970,14 +226046,14 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
        * @param {?} store
        */
       function EffectSources(errorHandler, store) {
-        var _this774;
+        var _this794;
 
         _classCallCheck(this, EffectSources);
 
-        _this774 = _possibleConstructorReturn(this, _getPrototypeOf2(EffectSources).call(this));
-        _this774.errorHandler = errorHandler;
-        _this774.store = store;
-        return _this774;
+        _this794 = _possibleConstructorReturn(this, _getPrototypeOf2(EffectSources).call(this));
+        _this794.errorHandler = errorHandler;
+        _this794.store = store;
+        return _this794;
       }
       /**
        * @param {?} effectSourceInstance
@@ -220002,7 +226078,7 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
       }, {
         key: "toActions",
         value: function toActions() {
-          var _this775 = this;
+          var _this795 = this;
 
           return this.pipe(Object(rxjs_operators__WEBPACK_IMPORTED_MODULE_2__["groupBy"])(getSourceForInstance), Object(rxjs_operators__WEBPACK_IMPORTED_MODULE_2__["mergeMap"])(
           /**
@@ -220017,13 +226093,13 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
           * @return {?}
           */
           function (source$) {
-            return source$.pipe(Object(rxjs_operators__WEBPACK_IMPORTED_MODULE_2__["exhaustMap"])(resolveEffectSource(_this775.errorHandler)), Object(rxjs_operators__WEBPACK_IMPORTED_MODULE_2__["map"])(
+            return source$.pipe(Object(rxjs_operators__WEBPACK_IMPORTED_MODULE_2__["exhaustMap"])(resolveEffectSource(_this795.errorHandler)), Object(rxjs_operators__WEBPACK_IMPORTED_MODULE_2__["map"])(
             /**
             * @param {?} output
             * @return {?}
             */
             function (output) {
-              reportInvalidActions(output, _this775.errorHandler);
+              reportInvalidActions(output, _this795.errorHandler);
               return output.notification;
             }), Object(rxjs_operators__WEBPACK_IMPORTED_MODULE_2__["filter"])(
             /**
@@ -220403,7 +226479,7 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
      */
 
     function createSourceInstances() {
-      for (var _len43 = arguments.length, instances = new Array(_len43), _key45 = 0; _key45 < _len43; _key45++) {
+      for (var _len44 = arguments.length, instances = new Array(_len44), _key45 = 0; _key45 < _len44; _key45++) {
         instances[_key45] = arguments[_key45];
       }
 
@@ -220438,7 +226514,7 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
     function act(
     /** Allow to take either config object or project/error functions */
     configOrProject, errorFn) {
-      var _ref88 = typeof configOrProject === 'function' ? {
+      var _ref90 = typeof configOrProject === 'function' ? {
         project: configOrProject,
         error:
         /** @type {?} */
@@ -220449,11 +226525,11 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
       } : Object.assign({}, configOrProject, {
         operator: configOrProject.operator || rxjs_operators__WEBPACK_IMPORTED_MODULE_2__["concatMap"]
       }),
-          project = _ref88.project,
-          error = _ref88.error,
-          complete = _ref88.complete,
-          operator = _ref88.operator,
-          unsubscribe = _ref88.unsubscribe;
+          project = _ref90.project,
+          error = _ref90.error,
+          complete = _ref90.complete,
+          operator = _ref90.operator,
+          unsubscribe = _ref90.unsubscribe;
 
       return (
         /**
@@ -220864,7 +226940,7 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
       }, {
         key: "serializeRoute",
         value: function serializeRoute(route) {
-          var _this776 = this;
+          var _this796 = this;
 
           /** @type {?} */
           var children = route.children.map(
@@ -220873,7 +226949,7 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
           * @return {?}
           */
           function (c) {
-            return _this776.serializeRoute(c);
+            return _this796.serializeRoute(c);
           });
           return {
             params: route.params,
@@ -220946,7 +227022,7 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
       }, {
         key: "serializeRoute",
         value: function serializeRoute(route) {
-          var _this777 = this;
+          var _this797 = this;
 
           /** @type {?} */
           var children = route.children.map(
@@ -220955,7 +227031,7 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
           * @return {?}
           */
           function (c) {
-            return _this777.serializeRoute(c);
+            return _this797.serializeRoute(c);
           });
           return {
             params: route.params,
@@ -221109,7 +227185,7 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
          * @return {?}
          */
         value: function setUpStoreStateListener() {
-          var _this778 = this;
+          var _this798 = this;
 
           this.store.pipe(Object(_ngrx_store__WEBPACK_IMPORTED_MODULE_0__["select"])(
           /** @type {?} */
@@ -221118,12 +227194,12 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
           * @param {?} __0
           * @return {?}
           */
-          function (_ref89) {
-            var _ref90 = _slicedToArray(_ref89, 2),
-                routerStoreState = _ref90[0],
-                storeState = _ref90[1];
+          function (_ref91) {
+            var _ref92 = _slicedToArray(_ref91, 2),
+                routerStoreState = _ref92[0],
+                storeState = _ref92[1];
 
-            _this778.navigateIfNeeded(routerStoreState, storeState);
+            _this798.navigateIfNeeded(routerStoreState, storeState);
           });
         }
         /**
@@ -221136,7 +227212,7 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
       }, {
         key: "navigateIfNeeded",
         value: function navigateIfNeeded(routerStoreState, storeState) {
-          var _this779 = this;
+          var _this799 = this;
 
           if (!routerStoreState || !routerStoreState.state) {
             return;
@@ -221163,7 +227239,7 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
             * @return {?}
             */
             function (error) {
-              _this779.errorHandler.handleError(error);
+              _this799.errorHandler.handleError(error);
             });
           }
         }
@@ -221175,7 +227251,7 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
       }, {
         key: "setUpRouterEventsListener",
         value: function setUpRouterEventsListener() {
-          var _this780 = this;
+          var _this800 = this;
 
           /** @type {?} */
           var dispatchNavLate = this.config.navigationActionTiming === NavigationActionTiming.PostActivation;
@@ -221187,45 +227263,45 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
           * @param {?} __0
           * @return {?}
           */
-          function (_ref91) {
-            var _ref92 = _slicedToArray(_ref91, 2),
-                event = _ref92[0],
-                storeState = _ref92[1];
+          function (_ref93) {
+            var _ref94 = _slicedToArray(_ref93, 2),
+                event = _ref94[0],
+                storeState = _ref94[1];
 
-            _this780.lastEvent = event;
+            _this800.lastEvent = event;
 
             if (event instanceof _angular_router__WEBPACK_IMPORTED_MODULE_2__["NavigationStart"]) {
-              _this780.routerState = _this780.serializer.serialize(_this780.router.routerState.snapshot);
+              _this800.routerState = _this800.serializer.serialize(_this800.router.routerState.snapshot);
 
-              if (_this780.trigger !== RouterTrigger.STORE) {
-                _this780.storeState = storeState;
+              if (_this800.trigger !== RouterTrigger.STORE) {
+                _this800.storeState = storeState;
 
-                _this780.dispatchRouterRequest(event);
+                _this800.dispatchRouterRequest(event);
               }
             } else if (event instanceof _angular_router__WEBPACK_IMPORTED_MODULE_2__["RoutesRecognized"]) {
               routesRecognized = event;
 
-              if (!dispatchNavLate && _this780.trigger !== RouterTrigger.STORE) {
-                _this780.dispatchRouterNavigation(event);
+              if (!dispatchNavLate && _this800.trigger !== RouterTrigger.STORE) {
+                _this800.dispatchRouterNavigation(event);
               }
             } else if (event instanceof _angular_router__WEBPACK_IMPORTED_MODULE_2__["NavigationCancel"]) {
-              _this780.dispatchRouterCancel(event);
+              _this800.dispatchRouterCancel(event);
 
-              _this780.reset();
+              _this800.reset();
             } else if (event instanceof _angular_router__WEBPACK_IMPORTED_MODULE_2__["NavigationError"]) {
-              _this780.dispatchRouterError(event);
+              _this800.dispatchRouterError(event);
 
-              _this780.reset();
+              _this800.reset();
             } else if (event instanceof _angular_router__WEBPACK_IMPORTED_MODULE_2__["NavigationEnd"]) {
-              if (_this780.trigger !== RouterTrigger.STORE) {
+              if (_this800.trigger !== RouterTrigger.STORE) {
                 if (dispatchNavLate) {
-                  _this780.dispatchRouterNavigation(routesRecognized);
+                  _this800.dispatchRouterNavigation(routesRecognized);
                 }
 
-                _this780.dispatchRouterNavigated(event);
+                _this800.dispatchRouterNavigated(event);
               }
 
-              _this780.reset();
+              _this800.reset();
             }
           });
         }
@@ -222237,7 +228313,7 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
       _createClass2(DevtoolsExtension, [{
         key: "notify",
         value: function notify(action, state) {
-          var _this781 = this;
+          var _this801 = this;
 
           if (!this.devtoolsExtension) {
             return;
@@ -222280,7 +228356,7 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
             * @return {?}
             */
             function () {
-              return _this781.extensionConnection.send(sanitizedAction, sanitizedState);
+              return _this801.extensionConnection.send(sanitizedAction, sanitizedState);
             });
           } else {
             // Requires full state update
@@ -222296,7 +228372,7 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
             * @return {?}
             */
             function () {
-              return _this781.devtoolsExtension.send(null, sanitizedLiftedState, _this781.getExtensionConfig(_this781.config));
+              return _this801.devtoolsExtension.send(null, sanitizedLiftedState, _this801.getExtensionConfig(_this801.config));
             });
           }
         }
@@ -222308,7 +228384,7 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
       }, {
         key: "createChangesObservable",
         value: function createChangesObservable() {
-          var _this782 = this;
+          var _this802 = this;
 
           if (!this.devtoolsExtension) {
             return Object(rxjs__WEBPACK_IMPORTED_MODULE_2__["empty"])();
@@ -222321,9 +228397,9 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
           */
           function (subscriber) {
             /** @type {?} */
-            var connection = _this782.devtoolsExtension.connect(_this782.getExtensionConfig(_this782.config));
+            var connection = _this802.devtoolsExtension.connect(_this802.getExtensionConfig(_this802.config));
 
-            _this782.extensionConnection = connection;
+            _this802.extensionConnection = connection;
             connection.init();
             connection.subscribe(
             /**
@@ -222344,7 +228420,7 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
       }, {
         key: "createActionStreams",
         value: function createActionStreams() {
-          var _this783 = this;
+          var _this803 = this;
 
           // Listens to all changes
 
@@ -222388,7 +228464,7 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
           * @return {?}
           */
           function (change) {
-            return _this783.unwrapAction(change.payload);
+            return _this803.unwrapAction(change.payload);
           }), Object(rxjs_operators__WEBPACK_IMPORTED_MODULE_3__["concatMap"])(
           /**
           * @param {?} action
@@ -222404,7 +228480,7 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
               // lazy loaded reducers time to instantiate.
               // As soon as there is no UPDATE action within 1 second,
               // it is assumed that all reducers are loaded.
-              return _this783.dispatcher.pipe(Object(rxjs_operators__WEBPACK_IMPORTED_MODULE_3__["filter"])(
+              return _this803.dispatcher.pipe(Object(rxjs_operators__WEBPACK_IMPORTED_MODULE_3__["filter"])(
               /**
               * @param {?} action
               * @return {?}
@@ -222444,7 +228520,7 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
           * @return {?}
           */
           function (change) {
-            return _this783.unwrapAction(change.payload);
+            return _this803.unwrapAction(change.payload);
           }));
           /** @type {?} */
 
@@ -222720,17 +228796,17 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
             * @return {?}
             */
             function (liftedState, liftedAction) {
-              var _ref93 = liftedState || initialLiftedState,
-                  monitorState = _ref93.monitorState,
-                  actionsById = _ref93.actionsById,
-                  nextActionId = _ref93.nextActionId,
-                  stagedActionIds = _ref93.stagedActionIds,
-                  skippedActionIds = _ref93.skippedActionIds,
-                  committedState = _ref93.committedState,
-                  currentStateIndex = _ref93.currentStateIndex,
-                  computedStates = _ref93.computedStates,
-                  isLocked = _ref93.isLocked,
-                  isPaused = _ref93.isPaused;
+              var _ref95 = liftedState || initialLiftedState,
+                  monitorState = _ref95.monitorState,
+                  actionsById = _ref95.actionsById,
+                  nextActionId = _ref95.nextActionId,
+                  stagedActionIds = _ref95.stagedActionIds,
+                  skippedActionIds = _ref95.skippedActionIds,
+                  committedState = _ref95.committedState,
+                  currentStateIndex = _ref95.currentStateIndex,
+                  computedStates = _ref95.computedStates,
+                  isLocked = _ref95.isLocked,
+                  isPaused = _ref95.isPaused;
 
               if (!liftedState) {
                 // Prevent mutating initialLiftedState
@@ -223147,7 +229223,7 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
        * @param {?} config
        */
       function StoreDevtools(dispatcher, actions$, reducers$, extension, scannedActions, errorHandler, initialState, config) {
-        var _this784 = this;
+        var _this804 = this;
 
         _classCallCheck(this, StoreDevtools);
 
@@ -223173,12 +229249,12 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
         * @param {?} __1
         * @return {?}
         */
-        function (_ref94, _ref95) {
-          var liftedState = _ref94.state;
+        function (_ref96, _ref97) {
+          var liftedState = _ref96.state;
 
-          var _ref96 = _slicedToArray(_ref95, 2),
-              action = _ref96[0],
-              reducer = _ref96[1];
+          var _ref98 = _slicedToArray(_ref97, 2),
+              action = _ref98[0],
+              reducer = _ref98[1];
 
           /** @type {?} */
           var reducedLiftedState = reducer(liftedState, action); // On full state update
@@ -223204,9 +229280,9 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
         * @param {?} __0
         * @return {?}
         */
-        function (_ref97) {
-          var state = _ref97.state,
-              action = _ref97.action;
+        function (_ref99) {
+          var state = _ref99.state,
+              action = _ref99.action;
           liftedStateSubject.next(state);
 
           if (action.type === PERFORM_ACTION) {
@@ -223224,7 +229300,7 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
         * @return {?}
         */
         function () {
-          _this784.refresh();
+          _this804.refresh();
         });
         /** @type {?} */
 
@@ -224379,9 +230455,9 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
 
           var nextState = {};
 
-          for (var _i48 = 0; _i48 < finalReducerKeys.length; _i48++) {
+          for (var _i51 = 0; _i51 < finalReducerKeys.length; _i51++) {
             /** @type {?} */
-            var _key46 = finalReducerKeys[_i48];
+            var _key46 = finalReducerKeys[_i51];
             /** @type {?} */
 
             var reducer = finalReducers[_key46];
@@ -224432,7 +230508,7 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
 
 
     function compose() {
-      for (var _len44 = arguments.length, functions = new Array(_len44), _key47 = 0; _key47 < _len44; _key47++) {
+      for (var _len45 = arguments.length, functions = new Array(_len45), _key47 = 0; _key47 < _len45; _key47++) {
         functions[_key47] = arguments[_key47];
       }
 
@@ -224602,16 +230678,16 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
        * @param {?} reducerFactory
        */
       function ReducerManager(dispatcher, initialState, reducers, reducerFactory) {
-        var _this785;
+        var _this805;
 
         _classCallCheck(this, ReducerManager);
 
-        _this785 = _possibleConstructorReturn(this, _getPrototypeOf2(ReducerManager).call(this, reducerFactory(reducers, initialState)));
-        _this785.dispatcher = dispatcher;
-        _this785.initialState = initialState;
-        _this785.reducers = reducers;
-        _this785.reducerFactory = reducerFactory;
-        return _this785;
+        _this805 = _possibleConstructorReturn(this, _getPrototypeOf2(ReducerManager).call(this, reducerFactory(reducers, initialState)));
+        _this805.dispatcher = dispatcher;
+        _this805.initialState = initialState;
+        _this805.reducers = reducers;
+        _this805.reducerFactory = reducerFactory;
+        return _this805;
       }
       /**
        * @param {?} feature
@@ -224639,12 +230715,12 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
           * @param {?} __1
           * @return {?}
           */
-          function (reducerDict, _ref98) {
-            var reducers = _ref98.reducers,
-                reducerFactory = _ref98.reducerFactory,
-                metaReducers = _ref98.metaReducers,
-                initialState = _ref98.initialState,
-                key = _ref98.key;
+          function (reducerDict, _ref100) {
+            var reducers = _ref100.reducers,
+                reducerFactory = _ref100.reducerFactory,
+                metaReducers = _ref100.metaReducers,
+                initialState = _ref100.initialState,
+                key = _ref100.key;
 
             /** @type {?} */
             var reducer = typeof reducers === 'function' ? createFeatureReducerFactory(metaReducers)(reducers, initialState) : createReducerFactory(reducerFactory, metaReducers)(reducers, initialState);
@@ -224722,7 +230798,7 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
       }, {
         key: "removeReducers",
         value: function removeReducers(featureKeys) {
-          var _this786 = this;
+          var _this806 = this;
 
           featureKeys.forEach(
           /**
@@ -224730,9 +230806,9 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
           * @return {?}
           */
           function (key) {
-            _this786.reducers =
+            _this806.reducers =
             /** @type {?} */
-            omit(_this786.reducers, key)
+            omit(_this806.reducers, key)
             /*TODO(#823)*/
             ;
           });
@@ -224882,11 +230958,11 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
        * @param {?} initialState
        */
       function State(actions$, reducer$, scannedActions, initialState) {
-        var _this787;
+        var _this807;
 
         _classCallCheck(this, State);
 
-        _this787 = _possibleConstructorReturn(this, _getPrototypeOf2(State).call(this, initialState));
+        _this807 = _possibleConstructorReturn(this, _getPrototypeOf2(State).call(this, initialState));
         /** @type {?} */
 
         var actionsOnQueue$ = actions$.pipe(Object(rxjs_operators__WEBPACK_IMPORTED_MODULE_2__["observeOn"])(rxjs__WEBPACK_IMPORTED_MODULE_1__["queueScheduler"]));
@@ -224901,20 +230977,20 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
         /** @type {?} */
 
         var stateAndAction$ = withLatestReducer$.pipe(Object(rxjs_operators__WEBPACK_IMPORTED_MODULE_2__["scan"])(reduceState, seed));
-        _this787.stateSubscription = stateAndAction$.subscribe(
+        _this807.stateSubscription = stateAndAction$.subscribe(
         /**
         * @param {?} __0
         * @return {?}
         */
-        function (_ref99) {
-          var state = _ref99.state,
-              action = _ref99.action;
+        function (_ref101) {
+          var state = _ref101.state,
+              action = _ref101.action;
 
-          _this787.next(state);
+          _this807.next(state);
 
           scannedActions.next(action);
         });
-        return _this787;
+        return _this807;
       }
       /**
        * @return {?}
@@ -224966,10 +231042,10 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
         state: undefined
       };
 
-      var _ref100 = arguments.length > 1 ? arguments[1] : undefined,
-          _ref101 = _slicedToArray(_ref100, 2),
-          action = _ref101[0],
-          reducer = _ref101[1];
+      var _ref102 = arguments.length > 1 ? arguments[1] : undefined,
+          _ref103 = _slicedToArray(_ref102, 2),
+          action = _ref103[0],
+          reducer = _ref103[1];
 
       var state = stateActionPair.state;
       return {
@@ -225004,15 +231080,15 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
        * @param {?} reducerManager
        */
       function Store(state$, actionsObserver, reducerManager) {
-        var _this788;
+        var _this808;
 
         _classCallCheck(this, Store);
 
-        _this788 = _possibleConstructorReturn(this, _getPrototypeOf2(Store).call(this));
-        _this788.actionsObserver = actionsObserver;
-        _this788.reducerManager = reducerManager;
-        _this788.source = state$;
-        return _this788;
+        _this808 = _possibleConstructorReturn(this, _getPrototypeOf2(Store).call(this));
+        _this808.actionsObserver = actionsObserver;
+        _this808.reducerManager = reducerManager;
+        _this808.source = state$;
+        return _this808;
       }
       /**
        * @template Props, K
@@ -225025,7 +231101,7 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
       _createClass2(Store, [{
         key: "select",
         value: function select(pathOrMapFn) {
-          for (var _len45 = arguments.length, paths = new Array(_len45 > 1 ? _len45 - 1 : 0), _key48 = 1; _key48 < _len45; _key48++) {
+          for (var _len46 = arguments.length, paths = new Array(_len46 > 1 ? _len46 - 1 : 0), _key48 = 1; _key48 < _len46; _key48++) {
             paths[_key48 - 1] = arguments[_key48];
           }
 
@@ -225143,7 +231219,7 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
      */
 
     function _select2(pathOrMapFn, propsOrPath) {
-      for (var _len46 = arguments.length, paths = new Array(_len46 > 2 ? _len46 - 2 : 0), _key49 = 2; _key49 < _len46; _key49++) {
+      for (var _len47 = arguments.length, paths = new Array(_len47 > 2 ? _len47 - 2 : 0), _key49 = 2; _key49 < _len47; _key49++) {
         paths[_key49 - 2] = arguments[_key49];
       }
 
@@ -225372,7 +231448,7 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
         * @return {?}
         */
         function () {
-          for (var _len47 = arguments.length, input = new Array(_len47), _key50 = 0; _key50 < _len47; _key50++) {
+          for (var _len48 = arguments.length, input = new Array(_len48), _key50 = 0; _key50 < _len48; _key50++) {
             input[_key50] = arguments[_key50];
           }
 
@@ -225412,7 +231488,7 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
           * @return {?}
           */
           function () {
-            for (var _len48 = arguments.length, selectors = new Array(_len48), _key51 = 0; _key51 < _len48; _key51++) {
+            for (var _len49 = arguments.length, selectors = new Array(_len49), _key51 = 0; _key51 < _len49; _key51++) {
               selectors[_key51] = arguments[_key51];
             }
 
@@ -225810,9 +231886,9 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
      */
 
 
-    function createSerializationCheckMetaReducer(_ref102) {
-      var strictActionSerializability = _ref102.strictActionSerializability,
-          strictStateSerializability = _ref102.strictStateSerializability;
+    function createSerializationCheckMetaReducer(_ref104) {
+      var strictActionSerializability = _ref104.strictActionSerializability,
+          strictStateSerializability = _ref104.strictStateSerializability;
       return (
         /**
         * @param {?} reducer
@@ -225832,9 +231908,9 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
      */
 
 
-    function createImmutabilityCheckMetaReducer(_ref103) {
-      var strictActionImmutability = _ref103.strictActionImmutability,
-          strictStateImmutability = _ref103.strictStateImmutability;
+    function createImmutabilityCheckMetaReducer(_ref105) {
+      var strictActionImmutability = _ref105.strictActionImmutability,
+          strictStateImmutability = _ref105.strictStateImmutability;
       return (
         /**
         * @param {?} reducer
@@ -226236,7 +232312,7 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
 
 
     function on() {
-      for (var _len49 = arguments.length, args = new Array(_len49), _key52 = 0; _key52 < _len49; _key52++) {
+      for (var _len50 = arguments.length, args = new Array(_len50), _key52 = 0; _key52 < _len50; _key52++) {
         args[_key52] = arguments[_key52];
       }
 
@@ -226306,19 +232382,19 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
       /** @type {?} */
       var map = new Map();
 
-      for (var _len50 = arguments.length, ons = new Array(_len50 > 1 ? _len50 - 1 : 0), _key53 = 1; _key53 < _len50; _key53++) {
+      for (var _len51 = arguments.length, ons = new Array(_len51 > 1 ? _len51 - 1 : 0), _key53 = 1; _key53 < _len51; _key53++) {
         ons[_key53 - 1] = arguments[_key53];
       }
 
-      var _loop10 = function _loop10() {
-        var on = _ons[_i49];
-        var _iteratorNormalCompletion67 = true;
-        var _didIteratorError67 = false;
-        var _iteratorError67 = undefined;
+      var _loop11 = function _loop11() {
+        var on = _ons[_i52];
+        var _iteratorNormalCompletion74 = true;
+        var _didIteratorError74 = false;
+        var _iteratorError74 = undefined;
 
         try {
-          for (var _iterator69 = on.types[Symbol.iterator](), _step67; !(_iteratorNormalCompletion67 = (_step67 = _iterator69.next()).done); _iteratorNormalCompletion67 = true) {
-            var type = _step67.value;
+          for (var _iterator76 = on.types[Symbol.iterator](), _step74; !(_iteratorNormalCompletion74 = (_step74 = _iterator76.next()).done); _iteratorNormalCompletion74 = true) {
+            var type = _step74.value;
 
             if (map.has(type)) {
               (function () {
@@ -226345,23 +232421,23 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
             }
           }
         } catch (err) {
-          _didIteratorError67 = true;
-          _iteratorError67 = err;
+          _didIteratorError74 = true;
+          _iteratorError74 = err;
         } finally {
           try {
-            if (!_iteratorNormalCompletion67 && _iterator69.return != null) {
-              _iterator69.return();
+            if (!_iteratorNormalCompletion74 && _iterator76.return != null) {
+              _iterator76.return();
             }
           } finally {
-            if (_didIteratorError67) {
-              throw _iteratorError67;
+            if (_didIteratorError74) {
+              throw _iteratorError74;
             }
           }
         }
       };
 
-      for (var _i49 = 0, _ons = ons; _i49 < _ons.length; _i49++) {
-        _loop10();
+      for (var _i52 = 0, _ons = ons; _i52 < _ons.length; _i52++) {
+        _loop11();
       }
 
       return (
@@ -226518,7 +232594,7 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
       }, {
         key: "complete",
         value: function complete() {
-          var _this789 = this;
+          var _this809 = this;
 
           if (this._pendingRequests === 0 && this._value === 0) {
             return;
@@ -226535,7 +232611,7 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
 
 
             setTimeout(function () {
-              return _this789.set(0);
+              return _this809.set(0);
             }, 500);
           }
         }
@@ -226549,7 +232625,7 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
       }, {
         key: "set",
         value: function set(n) {
-          var _this790 = this;
+          var _this810 = this;
 
           if (!Object(_angular_common__WEBPACK_IMPORTED_MODULE_3__["isPlatformBrowser"])(this.platformId)) {
             this._pendingRequests = 0;
@@ -226574,7 +232650,7 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
 
           if (this._value > 0 && this._value < 100) {
             this._incTimeout = setTimeout(function () {
-              return _this790.increment();
+              return _this810.increment();
             }, 250);
           }
         }
@@ -226803,13 +232879,13 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
        * @param {?} loadingBar
        */
       function LoadingBarRouterModule(router, loadingBar) {
-        var _this791 = this;
+        var _this811 = this;
 
         _classCallCheck(this, LoadingBarRouterModule);
 
         router.events.subscribe(function (event) {
           /** @type {?} */
-          var state = _this791.getCurrentNavigationState(router);
+          var state = _this811.getCurrentNavigationState(router);
 
           if (state && state.ignoreLoadingBar) {
             return;
@@ -226876,6 +232952,2206 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
      * @suppress {checkTypes,extraRequire,missingReturn,unusedPrivateMembers,uselessCode} checked by tsc
      */
     //# sourceMappingURL=ngx-loading-bar-router.js.map
+
+    /***/
+
+  },
+
+  /***/
+  "./node_modules/@ngx-translate/core/fesm2015/ngx-translate-core.js":
+  /*!*************************************************************************!*\
+    !*** ./node_modules/@ngx-translate/core/fesm2015/ngx-translate-core.js ***!
+    \*************************************************************************/
+
+  /*! exports provided: DEFAULT_LANGUAGE, FakeMissingTranslationHandler, MissingTranslationHandler, TranslateCompiler, TranslateDefaultParser, TranslateDirective, TranslateFakeCompiler, TranslateFakeLoader, TranslateLoader, TranslateModule, TranslateParser, TranslatePipe, TranslateService, TranslateStore, USE_DEFAULT_LANG, USE_EXTEND, USE_STORE */
+
+  /***/
+  function node_modulesNgxTranslateCoreFesm2015NgxTranslateCoreJs(module, __webpack_exports__, __webpack_require__) {
+    "use strict";
+
+    __webpack_require__.r(__webpack_exports__);
+    /* harmony export (binding) */
+
+
+    __webpack_require__.d(__webpack_exports__, "DEFAULT_LANGUAGE", function () {
+      return DEFAULT_LANGUAGE;
+    });
+    /* harmony export (binding) */
+
+
+    __webpack_require__.d(__webpack_exports__, "FakeMissingTranslationHandler", function () {
+      return FakeMissingTranslationHandler;
+    });
+    /* harmony export (binding) */
+
+
+    __webpack_require__.d(__webpack_exports__, "MissingTranslationHandler", function () {
+      return MissingTranslationHandler;
+    });
+    /* harmony export (binding) */
+
+
+    __webpack_require__.d(__webpack_exports__, "TranslateCompiler", function () {
+      return TranslateCompiler;
+    });
+    /* harmony export (binding) */
+
+
+    __webpack_require__.d(__webpack_exports__, "TranslateDefaultParser", function () {
+      return TranslateDefaultParser;
+    });
+    /* harmony export (binding) */
+
+
+    __webpack_require__.d(__webpack_exports__, "TranslateDirective", function () {
+      return TranslateDirective;
+    });
+    /* harmony export (binding) */
+
+
+    __webpack_require__.d(__webpack_exports__, "TranslateFakeCompiler", function () {
+      return TranslateFakeCompiler;
+    });
+    /* harmony export (binding) */
+
+
+    __webpack_require__.d(__webpack_exports__, "TranslateFakeLoader", function () {
+      return TranslateFakeLoader;
+    });
+    /* harmony export (binding) */
+
+
+    __webpack_require__.d(__webpack_exports__, "TranslateLoader", function () {
+      return TranslateLoader;
+    });
+    /* harmony export (binding) */
+
+
+    __webpack_require__.d(__webpack_exports__, "TranslateModule", function () {
+      return TranslateModule;
+    });
+    /* harmony export (binding) */
+
+
+    __webpack_require__.d(__webpack_exports__, "TranslateParser", function () {
+      return TranslateParser;
+    });
+    /* harmony export (binding) */
+
+
+    __webpack_require__.d(__webpack_exports__, "TranslatePipe", function () {
+      return TranslatePipe;
+    });
+    /* harmony export (binding) */
+
+
+    __webpack_require__.d(__webpack_exports__, "TranslateService", function () {
+      return TranslateService;
+    });
+    /* harmony export (binding) */
+
+
+    __webpack_require__.d(__webpack_exports__, "TranslateStore", function () {
+      return TranslateStore;
+    });
+    /* harmony export (binding) */
+
+
+    __webpack_require__.d(__webpack_exports__, "USE_DEFAULT_LANG", function () {
+      return USE_DEFAULT_LANG;
+    });
+    /* harmony export (binding) */
+
+
+    __webpack_require__.d(__webpack_exports__, "USE_EXTEND", function () {
+      return USE_EXTEND;
+    });
+    /* harmony export (binding) */
+
+
+    __webpack_require__.d(__webpack_exports__, "USE_STORE", function () {
+      return USE_STORE;
+    });
+    /* harmony import */
+
+
+    var _angular_core__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(
+    /*! @angular/core */
+    "./node_modules/@angular/core/fesm2015/core.js");
+    /* harmony import */
+
+
+    var rxjs__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(
+    /*! rxjs */
+    "./node_modules/rxjs/_esm2015/index.js");
+    /* harmony import */
+
+
+    var rxjs_operators__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(
+    /*! rxjs/operators */
+    "./node_modules/rxjs/_esm2015/operators/index.js");
+    /**
+     * @fileoverview added by tsickle
+     * @suppress {checkTypes,extraRequire,missingOverride,missingReturn,unusedPrivateMembers,uselessCode} checked by tsc
+     */
+
+    /**
+     * @abstract
+     */
+
+
+    var TranslateLoader = function TranslateLoader() {
+      _classCallCheck(this, TranslateLoader);
+    };
+
+    if (false) {}
+    /**
+     * This loader is just a placeholder that does nothing, in case you don't need a loader at all
+     */
+
+
+    var TranslateFakeLoader =
+    /*#__PURE__*/
+    function (_TranslateLoader) {
+      _inherits(TranslateFakeLoader, _TranslateLoader);
+
+      function TranslateFakeLoader() {
+        _classCallCheck(this, TranslateFakeLoader);
+
+        return _possibleConstructorReturn(this, _getPrototypeOf2(TranslateFakeLoader).apply(this, arguments));
+      }
+
+      _createClass2(TranslateFakeLoader, [{
+        key: "getTranslation",
+
+        /**
+         * @param {?} lang
+         * @return {?}
+         */
+        value: function getTranslation(lang) {
+          return Object(rxjs__WEBPACK_IMPORTED_MODULE_1__["of"])({});
+        }
+      }]);
+
+      return TranslateFakeLoader;
+    }(TranslateLoader);
+
+    TranslateFakeLoader.decorators = [{
+      type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Injectable"]
+    }];
+    /**
+     * @fileoverview added by tsickle
+     * @suppress {checkTypes,extraRequire,missingOverride,missingReturn,unusedPrivateMembers,uselessCode} checked by tsc
+     */
+
+    /**
+     * @record
+     */
+
+    function MissingTranslationHandlerParams() {}
+
+    if (false) {}
+    /**
+     * @abstract
+     */
+
+
+    var MissingTranslationHandler = function MissingTranslationHandler() {
+      _classCallCheck(this, MissingTranslationHandler);
+    };
+
+    if (false) {}
+    /**
+     * This handler is just a placeholder that does nothing, in case you don't need a missing translation handler at all
+     */
+
+
+    var FakeMissingTranslationHandler =
+    /*#__PURE__*/
+    function () {
+      function FakeMissingTranslationHandler() {
+        _classCallCheck(this, FakeMissingTranslationHandler);
+      }
+
+      _createClass2(FakeMissingTranslationHandler, [{
+        key: "handle",
+
+        /**
+         * @param {?} params
+         * @return {?}
+         */
+        value: function handle(params) {
+          return params.key;
+        }
+      }]);
+
+      return FakeMissingTranslationHandler;
+    }();
+
+    FakeMissingTranslationHandler.decorators = [{
+      type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Injectable"]
+    }];
+    /**
+     * @fileoverview added by tsickle
+     * @suppress {checkTypes,extraRequire,missingOverride,missingReturn,unusedPrivateMembers,uselessCode} checked by tsc
+     */
+
+    /* tslint:disable */
+
+    /**
+     * Determines if two objects or two values are equivalent.
+     *
+     * Two objects or values are considered equivalent if at least one of the following is true:
+     *
+     * * Both objects or values pass `===` comparison.
+     * * Both objects or values are of the same type and all of their properties are equal by
+     *   comparing them with `equals`.
+     *
+     * @param {?} o1 Object or value to compare.
+     * @param {?} o2 Object or value to compare.
+     * @return {?} true if arguments are equal.
+     */
+
+    function equals(o1, o2) {
+      if (o1 === o2) return true;
+      if (o1 === null || o2 === null) return false;
+      if (o1 !== o1 && o2 !== o2) return true; // NaN === NaN
+      // NaN === NaN
+
+      /** @type {?} */
+
+      var t1 = typeof o1;
+      /** @type {?} */
+
+      var t2 = typeof o2;
+      /** @type {?} */
+
+      var length;
+      /** @type {?} */
+
+      var key;
+      /** @type {?} */
+
+      var keySet;
+
+      if (t1 == t2 && t1 == 'object') {
+        if (Array.isArray(o1)) {
+          if (!Array.isArray(o2)) return false;
+
+          if ((length = o1.length) == o2.length) {
+            for (key = 0; key < length; key++) {
+              if (!equals(o1[key], o2[key])) return false;
+            }
+
+            return true;
+          }
+        } else {
+          if (Array.isArray(o2)) {
+            return false;
+          }
+
+          keySet = Object.create(null);
+
+          for (key in o1) {
+            if (!equals(o1[key], o2[key])) {
+              return false;
+            }
+
+            keySet[key] = true;
+          }
+
+          for (key in o2) {
+            if (!(key in keySet) && typeof o2[key] !== 'undefined') {
+              return false;
+            }
+          }
+
+          return true;
+        }
+      }
+
+      return false;
+    }
+    /* tslint:enable */
+
+    /**
+     * @param {?} value
+     * @return {?}
+     */
+
+
+    function isDefined(value) {
+      return typeof value !== 'undefined' && value !== null;
+    }
+    /**
+     * @param {?} item
+     * @return {?}
+     */
+
+
+    function isObject(item) {
+      return item && typeof item === 'object' && !Array.isArray(item);
+    }
+    /**
+     * @param {?} target
+     * @param {?} source
+     * @return {?}
+     */
+
+
+    function mergeDeep(target, source) {
+      /** @type {?} */
+      var output = Object.assign({}, target);
+
+      if (isObject(target) && isObject(source)) {
+        Object.keys(source).forEach(
+        /**
+        * @param {?} key
+        * @return {?}
+        */
+        function (key) {
+          if (isObject(source[key])) {
+            if (!(key in target)) {
+              Object.assign(output, _defineProperty({}, key, source[key]));
+            } else {
+              output[key] = mergeDeep(target[key], source[key]);
+            }
+          } else {
+            Object.assign(output, _defineProperty({}, key, source[key]));
+          }
+        });
+      }
+
+      return output;
+    }
+    /**
+     * @fileoverview added by tsickle
+     * @suppress {checkTypes,extraRequire,missingOverride,missingReturn,unusedPrivateMembers,uselessCode} checked by tsc
+     */
+
+    /**
+     * @abstract
+     */
+
+
+    var TranslateParser = function TranslateParser() {
+      _classCallCheck(this, TranslateParser);
+    };
+
+    if (false) {}
+
+    var TranslateDefaultParser =
+    /*#__PURE__*/
+    function (_TranslateParser) {
+      _inherits(TranslateDefaultParser, _TranslateParser);
+
+      function TranslateDefaultParser() {
+        var _this812;
+
+        _classCallCheck(this, TranslateDefaultParser);
+
+        _this812 = _possibleConstructorReturn(this, _getPrototypeOf2(TranslateDefaultParser).apply(this, arguments));
+        _this812.templateMatcher = /{{\s?([^{}\s]*)\s?}}/g;
+        return _this812;
+      }
+      /**
+       * @param {?} expr
+       * @param {?=} params
+       * @return {?}
+       */
+
+
+      _createClass2(TranslateDefaultParser, [{
+        key: "interpolate",
+        value: function interpolate(expr, params) {
+          /** @type {?} */
+          var result;
+
+          if (typeof expr === 'string') {
+            result = this.interpolateString(expr, params);
+          } else if (typeof expr === 'function') {
+            result = this.interpolateFunction(expr, params);
+          } else {
+            // this should not happen, but an unrelated TranslateService test depends on it
+            result =
+            /** @type {?} */
+            expr;
+          }
+
+          return result;
+        }
+        /**
+         * @param {?} target
+         * @param {?} key
+         * @return {?}
+         */
+
+      }, {
+        key: "getValue",
+        value: function getValue(target, key) {
+          /** @type {?} */
+          var keys = typeof key === 'string' ? key.split('.') : [key];
+          key = '';
+
+          do {
+            key += keys.shift();
+
+            if (isDefined(target) && isDefined(target[key]) && (typeof target[key] === 'object' || !keys.length)) {
+              target = target[key];
+              key = '';
+            } else if (!keys.length) {
+              target = undefined;
+            } else {
+              key += '.';
+            }
+          } while (keys.length);
+
+          return target;
+        }
+        /**
+         * @private
+         * @param {?} fn
+         * @param {?=} params
+         * @return {?}
+         */
+
+      }, {
+        key: "interpolateFunction",
+        value: function interpolateFunction(fn, params) {
+          return fn(params);
+        }
+        /**
+         * @private
+         * @param {?} expr
+         * @param {?=} params
+         * @return {?}
+         */
+
+      }, {
+        key: "interpolateString",
+        value: function interpolateString(expr, params) {
+          var _this813 = this;
+
+          if (!params) {
+            return expr;
+          }
+
+          return expr.replace(this.templateMatcher,
+          /**
+          * @param {?} substring
+          * @param {?} b
+          * @return {?}
+          */
+          function (substring, b) {
+            /** @type {?} */
+            var r = _this813.getValue(params, b);
+
+            return isDefined(r) ? r : substring;
+          });
+        }
+      }]);
+
+      return TranslateDefaultParser;
+    }(TranslateParser);
+
+    TranslateDefaultParser.decorators = [{
+      type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Injectable"]
+    }];
+
+    if (false) {}
+    /**
+     * @fileoverview added by tsickle
+     * @suppress {checkTypes,extraRequire,missingOverride,missingReturn,unusedPrivateMembers,uselessCode} checked by tsc
+     */
+
+    /**
+     * @abstract
+     */
+
+
+    var TranslateCompiler = function TranslateCompiler() {
+      _classCallCheck(this, TranslateCompiler);
+    };
+
+    if (false) {}
+    /**
+     * This compiler is just a placeholder that does nothing, in case you don't need a compiler at all
+     */
+
+
+    var TranslateFakeCompiler =
+    /*#__PURE__*/
+    function (_TranslateCompiler) {
+      _inherits(TranslateFakeCompiler, _TranslateCompiler);
+
+      function TranslateFakeCompiler() {
+        _classCallCheck(this, TranslateFakeCompiler);
+
+        return _possibleConstructorReturn(this, _getPrototypeOf2(TranslateFakeCompiler).apply(this, arguments));
+      }
+
+      _createClass2(TranslateFakeCompiler, [{
+        key: "compile",
+
+        /**
+         * @param {?} value
+         * @param {?} lang
+         * @return {?}
+         */
+        value: function compile(value, lang) {
+          return value;
+        }
+        /**
+         * @param {?} translations
+         * @param {?} lang
+         * @return {?}
+         */
+
+      }, {
+        key: "compileTranslations",
+        value: function compileTranslations(translations, lang) {
+          return translations;
+        }
+      }]);
+
+      return TranslateFakeCompiler;
+    }(TranslateCompiler);
+
+    TranslateFakeCompiler.decorators = [{
+      type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Injectable"]
+    }];
+    /**
+     * @fileoverview added by tsickle
+     * @suppress {checkTypes,extraRequire,missingOverride,missingReturn,unusedPrivateMembers,uselessCode} checked by tsc
+     */
+
+    var TranslateStore = function TranslateStore() {
+      _classCallCheck(this, TranslateStore);
+
+      /**
+       * The lang currently used
+       */
+      this.currentLang = this.defaultLang;
+      /**
+       * a list of translations per lang
+       */
+
+      this.translations = {};
+      /**
+       * an array of langs
+       */
+
+      this.langs = [];
+      /**
+       * An EventEmitter to listen to translation change events
+       * onTranslationChange.subscribe((params: TranslationChangeEvent) => {
+       *     // do something
+       * });
+       */
+
+      this.onTranslationChange = new _angular_core__WEBPACK_IMPORTED_MODULE_0__["EventEmitter"]();
+      /**
+       * An EventEmitter to listen to lang change events
+       * onLangChange.subscribe((params: LangChangeEvent) => {
+       *     // do something
+       * });
+       */
+
+      this.onLangChange = new _angular_core__WEBPACK_IMPORTED_MODULE_0__["EventEmitter"]();
+      /**
+       * An EventEmitter to listen to default lang change events
+       * onDefaultLangChange.subscribe((params: DefaultLangChangeEvent) => {
+       *     // do something
+       * });
+       */
+
+      this.onDefaultLangChange = new _angular_core__WEBPACK_IMPORTED_MODULE_0__["EventEmitter"]();
+    };
+
+    if (false) {}
+    /**
+     * @fileoverview added by tsickle
+     * @suppress {checkTypes,extraRequire,missingOverride,missingReturn,unusedPrivateMembers,uselessCode} checked by tsc
+     */
+
+    /** @type {?} */
+
+
+    var USE_STORE = new _angular_core__WEBPACK_IMPORTED_MODULE_0__["InjectionToken"]('USE_STORE');
+    /** @type {?} */
+
+    var USE_DEFAULT_LANG = new _angular_core__WEBPACK_IMPORTED_MODULE_0__["InjectionToken"]('USE_DEFAULT_LANG');
+    /** @type {?} */
+
+    var DEFAULT_LANGUAGE = new _angular_core__WEBPACK_IMPORTED_MODULE_0__["InjectionToken"]('DEFAULT_LANGUAGE');
+    /** @type {?} */
+
+    var USE_EXTEND = new _angular_core__WEBPACK_IMPORTED_MODULE_0__["InjectionToken"]('USE_EXTEND');
+    /**
+     * @record
+     */
+
+    function TranslationChangeEvent() {}
+
+    if (false) {}
+    /**
+     * @record
+     */
+
+
+    function LangChangeEvent() {}
+
+    if (false) {}
+    /**
+     * @record
+     */
+
+
+    function DefaultLangChangeEvent() {}
+
+    if (false) {}
+
+    var TranslateService =
+    /*#__PURE__*/
+    function () {
+      /**
+       *
+       * @param {?} store an instance of the store (that is supposed to be unique)
+       * @param {?} currentLoader An instance of the loader currently used
+       * @param {?} compiler An instance of the compiler currently used
+       * @param {?} parser An instance of the parser currently used
+       * @param {?} missingTranslationHandler A handler for missing translations.
+       * @param {?=} useDefaultLang whether we should use default language translation when current language translation is missing.
+       * @param {?=} isolate whether this service should use the store or not
+       * @param {?=} extend To make a child module extend (and use) translations from parent modules.
+       * @param {?=} defaultLanguage Set the default language using configuration
+       */
+      function TranslateService(store, currentLoader, compiler, parser, missingTranslationHandler) {
+        var useDefaultLang = arguments.length > 5 && arguments[5] !== undefined ? arguments[5] : true;
+        var isolate = arguments.length > 6 && arguments[6] !== undefined ? arguments[6] : false;
+        var extend = arguments.length > 7 && arguments[7] !== undefined ? arguments[7] : false;
+        var defaultLanguage = arguments.length > 8 ? arguments[8] : undefined;
+
+        _classCallCheck(this, TranslateService);
+
+        this.store = store;
+        this.currentLoader = currentLoader;
+        this.compiler = compiler;
+        this.parser = parser;
+        this.missingTranslationHandler = missingTranslationHandler;
+        this.useDefaultLang = useDefaultLang;
+        this.isolate = isolate;
+        this.extend = extend;
+        this.pending = false;
+        this._onTranslationChange = new _angular_core__WEBPACK_IMPORTED_MODULE_0__["EventEmitter"]();
+        this._onLangChange = new _angular_core__WEBPACK_IMPORTED_MODULE_0__["EventEmitter"]();
+        this._onDefaultLangChange = new _angular_core__WEBPACK_IMPORTED_MODULE_0__["EventEmitter"]();
+        this._langs = [];
+        this._translations = {};
+        this._translationRequests = {};
+        /** set the default language from configuration */
+
+        if (defaultLanguage) {
+          this.setDefaultLang(defaultLanguage);
+        }
+      }
+      /**
+       * An EventEmitter to listen to translation change events
+       * onTranslationChange.subscribe((params: TranslationChangeEvent) => {
+       *     // do something
+       * });
+       * @return {?}
+       */
+
+
+      _createClass2(TranslateService, [{
+        key: "setDefaultLang",
+
+        /**
+         * Sets the default language to use as a fallback
+         * @param {?} lang
+         * @return {?}
+         */
+        value: function setDefaultLang(lang) {
+          var _this814 = this;
+
+          if (lang === this.defaultLang) {
+            return;
+          }
+          /** @type {?} */
+
+
+          var pending = this.retrieveTranslations(lang);
+
+          if (typeof pending !== "undefined") {
+            // on init set the defaultLang immediately
+            if (this.defaultLang == null) {
+              this.defaultLang = lang;
+            }
+
+            pending.pipe(Object(rxjs_operators__WEBPACK_IMPORTED_MODULE_2__["take"])(1)).subscribe(
+            /**
+            * @param {?} res
+            * @return {?}
+            */
+            function (res) {
+              _this814.changeDefaultLang(lang);
+            });
+          } else {
+            // we already have this language
+            this.changeDefaultLang(lang);
+          }
+        }
+        /**
+         * Gets the default language used
+         * @return {?}
+         */
+
+      }, {
+        key: "getDefaultLang",
+        value: function getDefaultLang() {
+          return this.defaultLang;
+        }
+        /**
+         * Changes the lang currently used
+         * @param {?} lang
+         * @return {?}
+         */
+
+      }, {
+        key: "use",
+        value: function use(lang) {
+          var _this815 = this;
+
+          // don't change the language if the language given is already selected
+          if (lang === this.currentLang) {
+            return Object(rxjs__WEBPACK_IMPORTED_MODULE_1__["of"])(this.translations[lang]);
+          }
+          /** @type {?} */
+
+
+          var pending = this.retrieveTranslations(lang);
+
+          if (typeof pending !== "undefined") {
+            // on init set the currentLang immediately
+            if (!this.currentLang) {
+              this.currentLang = lang;
+            }
+
+            pending.pipe(Object(rxjs_operators__WEBPACK_IMPORTED_MODULE_2__["take"])(1)).subscribe(
+            /**
+            * @param {?} res
+            * @return {?}
+            */
+            function (res) {
+              _this815.changeLang(lang);
+            });
+            return pending;
+          } else {
+            // we have this language, return an Observable
+            this.changeLang(lang);
+            return Object(rxjs__WEBPACK_IMPORTED_MODULE_1__["of"])(this.translations[lang]);
+          }
+        }
+        /**
+         * Retrieves the given translations
+         * @private
+         * @param {?} lang
+         * @return {?}
+         */
+
+      }, {
+        key: "retrieveTranslations",
+        value: function retrieveTranslations(lang) {
+          /** @type {?} */
+          var pending; // if this language is unavailable or extend is true, ask for it
+
+          if (typeof this.translations[lang] === "undefined" || this.extend) {
+            this._translationRequests[lang] = this._translationRequests[lang] || this.getTranslation(lang);
+            pending = this._translationRequests[lang];
+          }
+
+          return pending;
+        }
+        /**
+         * Gets an object of translations for a given language with the current loader
+         * and passes it through the compiler
+         * @param {?} lang
+         * @return {?}
+         */
+
+      }, {
+        key: "getTranslation",
+        value: function getTranslation(lang) {
+          var _this816 = this;
+
+          this.pending = true;
+          /** @type {?} */
+
+          var loadingTranslations = this.currentLoader.getTranslation(lang).pipe(Object(rxjs_operators__WEBPACK_IMPORTED_MODULE_2__["shareReplay"])(1), Object(rxjs_operators__WEBPACK_IMPORTED_MODULE_2__["take"])(1));
+          this.loadingTranslations = loadingTranslations.pipe(Object(rxjs_operators__WEBPACK_IMPORTED_MODULE_2__["map"])(
+          /**
+          * @param {?} res
+          * @return {?}
+          */
+          function (res) {
+            return _this816.compiler.compileTranslations(res, lang);
+          }), Object(rxjs_operators__WEBPACK_IMPORTED_MODULE_2__["shareReplay"])(1), Object(rxjs_operators__WEBPACK_IMPORTED_MODULE_2__["take"])(1));
+          this.loadingTranslations.subscribe({
+            next:
+            /**
+            * @param {?} res
+            * @return {?}
+            */
+            function next(res) {
+              _this816.translations[lang] = _this816.extend && _this816.translations[lang] ? Object.assign(Object.assign({}, res), _this816.translations[lang]) : res;
+
+              _this816.updateLangs();
+
+              _this816.pending = false;
+            },
+            error:
+            /**
+            * @param {?} err
+            * @return {?}
+            */
+            function error(err) {
+              _this816.pending = false;
+            }
+          });
+          return loadingTranslations;
+        }
+        /**
+         * Manually sets an object of translations for a given language
+         * after passing it through the compiler
+         * @param {?} lang
+         * @param {?} translations
+         * @param {?=} shouldMerge
+         * @return {?}
+         */
+
+      }, {
+        key: "setTranslation",
+        value: function setTranslation(lang, translations) {
+          var shouldMerge = arguments.length > 2 && arguments[2] !== undefined ? arguments[2] : false;
+          translations = this.compiler.compileTranslations(translations, lang);
+
+          if ((shouldMerge || this.extend) && this.translations[lang]) {
+            this.translations[lang] = mergeDeep(this.translations[lang], translations);
+          } else {
+            this.translations[lang] = translations;
+          }
+
+          this.updateLangs();
+          this.onTranslationChange.emit({
+            lang: lang,
+            translations: this.translations[lang]
+          });
+        }
+        /**
+         * Returns an array of currently available langs
+         * @return {?}
+         */
+
+      }, {
+        key: "getLangs",
+        value: function getLangs() {
+          return this.langs;
+        }
+        /**
+         * Add available langs
+         * @param {?} langs
+         * @return {?}
+         */
+
+      }, {
+        key: "addLangs",
+        value: function addLangs(langs) {
+          var _this817 = this;
+
+          langs.forEach(
+          /**
+          * @param {?} lang
+          * @return {?}
+          */
+          function (lang) {
+            if (_this817.langs.indexOf(lang) === -1) {
+              _this817.langs.push(lang);
+            }
+          });
+        }
+        /**
+         * Update the list of available langs
+         * @private
+         * @return {?}
+         */
+
+      }, {
+        key: "updateLangs",
+        value: function updateLangs() {
+          this.addLangs(Object.keys(this.translations));
+        }
+        /**
+         * Returns the parsed result of the translations
+         * @param {?} translations
+         * @param {?} key
+         * @param {?=} interpolateParams
+         * @return {?}
+         */
+
+      }, {
+        key: "getParsedResult",
+        value: function getParsedResult(translations, key, interpolateParams) {
+          /** @type {?} */
+          var res;
+
+          if (key instanceof Array) {
+            /** @type {?} */
+            var result = {};
+            /** @type {?} */
+
+            var observables = false;
+            var _iteratorNormalCompletion75 = true;
+            var _didIteratorError75 = false;
+            var _iteratorError75 = undefined;
+
+            try {
+              for (var _iterator77 = key[Symbol.iterator](), _step75; !(_iteratorNormalCompletion75 = (_step75 = _iterator77.next()).done); _iteratorNormalCompletion75 = true) {
+                var k = _step75.value;
+                result[k] = this.getParsedResult(translations, k, interpolateParams);
+
+                if (Object(rxjs__WEBPACK_IMPORTED_MODULE_1__["isObservable"])(result[k])) {
+                  observables = true;
+                }
+              }
+            } catch (err) {
+              _didIteratorError75 = true;
+              _iteratorError75 = err;
+            } finally {
+              try {
+                if (!_iteratorNormalCompletion75 && _iterator77.return != null) {
+                  _iterator77.return();
+                }
+              } finally {
+                if (_didIteratorError75) {
+                  throw _iteratorError75;
+                }
+              }
+            }
+
+            if (observables) {
+              /** @type {?} */
+              var sources = key.map(
+              /**
+              * @param {?} k
+              * @return {?}
+              */
+              function (k) {
+                return Object(rxjs__WEBPACK_IMPORTED_MODULE_1__["isObservable"])(result[k]) ? result[k] : Object(rxjs__WEBPACK_IMPORTED_MODULE_1__["of"])(
+                /** @type {?} */
+                result[k]);
+              });
+              return Object(rxjs__WEBPACK_IMPORTED_MODULE_1__["forkJoin"])(sources).pipe(Object(rxjs_operators__WEBPACK_IMPORTED_MODULE_2__["map"])(
+              /**
+              * @param {?} arr
+              * @return {?}
+              */
+              function (arr) {
+                /** @type {?} */
+                var obj = {};
+                arr.forEach(
+                /**
+                * @param {?} value
+                * @param {?} index
+                * @return {?}
+                */
+                function (value, index) {
+                  obj[key[index]] = value;
+                });
+                return obj;
+              }));
+            }
+
+            return result;
+          }
+
+          if (translations) {
+            res = this.parser.interpolate(this.parser.getValue(translations, key), interpolateParams);
+          }
+
+          if (typeof res === "undefined" && this.defaultLang != null && this.defaultLang !== this.currentLang && this.useDefaultLang) {
+            res = this.parser.interpolate(this.parser.getValue(this.translations[this.defaultLang], key), interpolateParams);
+          }
+
+          if (typeof res === "undefined") {
+            /** @type {?} */
+            var params = {
+              key: key,
+              translateService: this
+            };
+
+            if (typeof interpolateParams !== 'undefined') {
+              params.interpolateParams = interpolateParams;
+            }
+
+            res = this.missingTranslationHandler.handle(params);
+          }
+
+          return typeof res !== "undefined" ? res : key;
+        }
+        /**
+         * Gets the translated value of a key (or an array of keys)
+         * @param {?} key
+         * @param {?=} interpolateParams
+         * @return {?} the translated key, or an object of translated keys
+         */
+
+      }, {
+        key: "get",
+        value: function get(key, interpolateParams) {
+          var _this818 = this;
+
+          if (!isDefined(key) || !key.length) {
+            throw new Error("Parameter \"key\" required");
+          } // check if we are loading a new translation to use
+
+
+          if (this.pending) {
+            return this.loadingTranslations.pipe(Object(rxjs_operators__WEBPACK_IMPORTED_MODULE_2__["concatMap"])(
+            /**
+            * @param {?} res
+            * @return {?}
+            */
+            function (res) {
+              res = _this818.getParsedResult(res, key, interpolateParams);
+              return Object(rxjs__WEBPACK_IMPORTED_MODULE_1__["isObservable"])(res) ? res : Object(rxjs__WEBPACK_IMPORTED_MODULE_1__["of"])(res);
+            }));
+          } else {
+            /** @type {?} */
+            var res = this.getParsedResult(this.translations[this.currentLang], key, interpolateParams);
+            return Object(rxjs__WEBPACK_IMPORTED_MODULE_1__["isObservable"])(res) ? res : Object(rxjs__WEBPACK_IMPORTED_MODULE_1__["of"])(res);
+          }
+        }
+        /**
+         * Returns a stream of translated values of a key (or an array of keys) which updates
+         * whenever the translation changes.
+         * @param {?} key
+         * @param {?=} interpolateParams
+         * @return {?} A stream of the translated key, or an object of translated keys
+         */
+
+      }, {
+        key: "getStreamOnTranslationChange",
+        value: function getStreamOnTranslationChange(key, interpolateParams) {
+          var _this819 = this;
+
+          if (!isDefined(key) || !key.length) {
+            throw new Error("Parameter \"key\" required");
+          }
+
+          return Object(rxjs__WEBPACK_IMPORTED_MODULE_1__["concat"])(Object(rxjs__WEBPACK_IMPORTED_MODULE_1__["defer"])(
+          /**
+          * @return {?}
+          */
+          function () {
+            return _this819.get(key, interpolateParams);
+          }), this.onTranslationChange.pipe(Object(rxjs_operators__WEBPACK_IMPORTED_MODULE_2__["switchMap"])(
+          /**
+          * @param {?} event
+          * @return {?}
+          */
+          function (event) {
+            /** @type {?} */
+            var res = _this819.getParsedResult(event.translations, key, interpolateParams);
+
+            if (typeof res.subscribe === 'function') {
+              return res;
+            } else {
+              return Object(rxjs__WEBPACK_IMPORTED_MODULE_1__["of"])(res);
+            }
+          })));
+        }
+        /**
+         * Returns a stream of translated values of a key (or an array of keys) which updates
+         * whenever the language changes.
+         * @param {?} key
+         * @param {?=} interpolateParams
+         * @return {?} A stream of the translated key, or an object of translated keys
+         */
+
+      }, {
+        key: "stream",
+        value: function stream(key, interpolateParams) {
+          var _this820 = this;
+
+          if (!isDefined(key) || !key.length) {
+            throw new Error("Parameter \"key\" required");
+          }
+
+          return Object(rxjs__WEBPACK_IMPORTED_MODULE_1__["concat"])(Object(rxjs__WEBPACK_IMPORTED_MODULE_1__["defer"])(
+          /**
+          * @return {?}
+          */
+          function () {
+            return _this820.get(key, interpolateParams);
+          }), this.onLangChange.pipe(Object(rxjs_operators__WEBPACK_IMPORTED_MODULE_2__["switchMap"])(
+          /**
+          * @param {?} event
+          * @return {?}
+          */
+          function (event) {
+            /** @type {?} */
+            var res = _this820.getParsedResult(event.translations, key, interpolateParams);
+
+            return Object(rxjs__WEBPACK_IMPORTED_MODULE_1__["isObservable"])(res) ? res : Object(rxjs__WEBPACK_IMPORTED_MODULE_1__["of"])(res);
+          })));
+        }
+        /**
+         * Returns a translation instantly from the internal state of loaded translation.
+         * All rules regarding the current language, the preferred language of even fallback languages will be used except any promise handling.
+         * @param {?} key
+         * @param {?=} interpolateParams
+         * @return {?}
+         */
+
+      }, {
+        key: "instant",
+        value: function instant(key, interpolateParams) {
+          if (!isDefined(key) || !key.length) {
+            throw new Error("Parameter \"key\" required");
+          }
+          /** @type {?} */
+
+
+          var res = this.getParsedResult(this.translations[this.currentLang], key, interpolateParams);
+
+          if (Object(rxjs__WEBPACK_IMPORTED_MODULE_1__["isObservable"])(res)) {
+            if (key instanceof Array) {
+              /** @type {?} */
+              var obj = {};
+              key.forEach(
+              /**
+              * @param {?} value
+              * @param {?} index
+              * @return {?}
+              */
+              function (value, index) {
+                obj[key[index]] = key[index];
+              });
+              return obj;
+            }
+
+            return key;
+          } else {
+            return res;
+          }
+        }
+        /**
+         * Sets the translated value of a key, after compiling it
+         * @param {?} key
+         * @param {?} value
+         * @param {?=} lang
+         * @return {?}
+         */
+
+      }, {
+        key: "set",
+        value: function set(key, value) {
+          var lang = arguments.length > 2 && arguments[2] !== undefined ? arguments[2] : this.currentLang;
+          this.translations[lang][key] = this.compiler.compile(value, lang);
+          this.updateLangs();
+          this.onTranslationChange.emit({
+            lang: lang,
+            translations: this.translations[lang]
+          });
+        }
+        /**
+         * Changes the current lang
+         * @private
+         * @param {?} lang
+         * @return {?}
+         */
+
+      }, {
+        key: "changeLang",
+        value: function changeLang(lang) {
+          this.currentLang = lang;
+          this.onLangChange.emit({
+            lang: lang,
+            translations: this.translations[lang]
+          }); // if there is no default lang, use the one that we just set
+
+          if (this.defaultLang == null) {
+            this.changeDefaultLang(lang);
+          }
+        }
+        /**
+         * Changes the default lang
+         * @private
+         * @param {?} lang
+         * @return {?}
+         */
+
+      }, {
+        key: "changeDefaultLang",
+        value: function changeDefaultLang(lang) {
+          this.defaultLang = lang;
+          this.onDefaultLangChange.emit({
+            lang: lang,
+            translations: this.translations[lang]
+          });
+        }
+        /**
+         * Allows to reload the lang file from the file
+         * @param {?} lang
+         * @return {?}
+         */
+
+      }, {
+        key: "reloadLang",
+        value: function reloadLang(lang) {
+          this.resetLang(lang);
+          return this.getTranslation(lang);
+        }
+        /**
+         * Deletes inner translation
+         * @param {?} lang
+         * @return {?}
+         */
+
+      }, {
+        key: "resetLang",
+        value: function resetLang(lang) {
+          this._translationRequests[lang] = undefined;
+          this.translations[lang] = undefined;
+        }
+        /**
+         * Returns the language code name from the browser, e.g. "de"
+         * @return {?}
+         */
+
+      }, {
+        key: "getBrowserLang",
+        value: function getBrowserLang() {
+          if (typeof window === 'undefined' || typeof window.navigator === 'undefined') {
+            return undefined;
+          }
+          /** @type {?} */
+
+
+          var browserLang = window.navigator.languages ? window.navigator.languages[0] : null;
+          browserLang = browserLang || window.navigator.language || window.navigator.browserLanguage || window.navigator.userLanguage;
+
+          if (typeof browserLang === 'undefined') {
+            return undefined;
+          }
+
+          if (browserLang.indexOf('-') !== -1) {
+            browserLang = browserLang.split('-')[0];
+          }
+
+          if (browserLang.indexOf('_') !== -1) {
+            browserLang = browserLang.split('_')[0];
+          }
+
+          return browserLang;
+        }
+        /**
+         * Returns the culture language code name from the browser, e.g. "de-DE"
+         * @return {?}
+         */
+
+      }, {
+        key: "getBrowserCultureLang",
+        value: function getBrowserCultureLang() {
+          if (typeof window === 'undefined' || typeof window.navigator === 'undefined') {
+            return undefined;
+          }
+          /** @type {?} */
+
+
+          var browserCultureLang = window.navigator.languages ? window.navigator.languages[0] : null;
+          browserCultureLang = browserCultureLang || window.navigator.language || window.navigator.browserLanguage || window.navigator.userLanguage;
+          return browserCultureLang;
+        }
+      }, {
+        key: "onTranslationChange",
+        get: function get() {
+          return this.isolate ? this._onTranslationChange : this.store.onTranslationChange;
+        }
+        /**
+         * An EventEmitter to listen to lang change events
+         * onLangChange.subscribe((params: LangChangeEvent) => {
+         *     // do something
+         * });
+         * @return {?}
+         */
+
+      }, {
+        key: "onLangChange",
+        get: function get() {
+          return this.isolate ? this._onLangChange : this.store.onLangChange;
+        }
+        /**
+         * An EventEmitter to listen to default lang change events
+         * onDefaultLangChange.subscribe((params: DefaultLangChangeEvent) => {
+         *     // do something
+         * });
+         * @return {?}
+         */
+
+      }, {
+        key: "onDefaultLangChange",
+        get: function get() {
+          return this.isolate ? this._onDefaultLangChange : this.store.onDefaultLangChange;
+        }
+        /**
+         * The default lang to fallback when translations are missing on the current lang
+         * @return {?}
+         */
+
+      }, {
+        key: "defaultLang",
+        get: function get() {
+          return this.isolate ? this._defaultLang : this.store.defaultLang;
+        }
+        /**
+         * @param {?} defaultLang
+         * @return {?}
+         */
+        ,
+        set: function set(defaultLang) {
+          if (this.isolate) {
+            this._defaultLang = defaultLang;
+          } else {
+            this.store.defaultLang = defaultLang;
+          }
+        }
+        /**
+         * The lang currently used
+         * @return {?}
+         */
+
+      }, {
+        key: "currentLang",
+        get: function get() {
+          return this.isolate ? this._currentLang : this.store.currentLang;
+        }
+        /**
+         * @param {?} currentLang
+         * @return {?}
+         */
+        ,
+        set: function set(currentLang) {
+          if (this.isolate) {
+            this._currentLang = currentLang;
+          } else {
+            this.store.currentLang = currentLang;
+          }
+        }
+        /**
+         * an array of langs
+         * @return {?}
+         */
+
+      }, {
+        key: "langs",
+        get: function get() {
+          return this.isolate ? this._langs : this.store.langs;
+        }
+        /**
+         * @param {?} langs
+         * @return {?}
+         */
+        ,
+        set: function set(langs) {
+          if (this.isolate) {
+            this._langs = langs;
+          } else {
+            this.store.langs = langs;
+          }
+        }
+        /**
+         * a list of translations per lang
+         * @return {?}
+         */
+
+      }, {
+        key: "translations",
+        get: function get() {
+          return this.isolate ? this._translations : this.store.translations;
+        }
+        /**
+         * @param {?} translations
+         * @return {?}
+         */
+        ,
+        set: function set(translations) {
+          if (this.isolate) {
+            this._translations = translations;
+          } else {
+            this.store.translations = translations;
+          }
+        }
+      }]);
+
+      return TranslateService;
+    }();
+
+    TranslateService.decorators = [{
+      type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Injectable"]
+    }];
+    /** @nocollapse */
+
+    TranslateService.ctorParameters = function () {
+      return [{
+        type: TranslateStore
+      }, {
+        type: TranslateLoader
+      }, {
+        type: TranslateCompiler
+      }, {
+        type: TranslateParser
+      }, {
+        type: MissingTranslationHandler
+      }, {
+        type: Boolean,
+        decorators: [{
+          type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Inject"],
+          args: [USE_DEFAULT_LANG]
+        }]
+      }, {
+        type: Boolean,
+        decorators: [{
+          type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Inject"],
+          args: [USE_STORE]
+        }]
+      }, {
+        type: Boolean,
+        decorators: [{
+          type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Inject"],
+          args: [USE_EXTEND]
+        }]
+      }, {
+        type: String,
+        decorators: [{
+          type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Inject"],
+          args: [DEFAULT_LANGUAGE]
+        }]
+      }];
+    };
+
+    if (false) {}
+    /**
+     * @fileoverview added by tsickle
+     * @suppress {checkTypes,extraRequire,missingOverride,missingReturn,unusedPrivateMembers,uselessCode} checked by tsc
+     */
+
+
+    var TranslateDirective =
+    /*#__PURE__*/
+    function () {
+      /**
+       * @param {?} translateService
+       * @param {?} element
+       * @param {?} _ref
+       */
+      function TranslateDirective(translateService, element, _ref) {
+        var _this821 = this;
+
+        _classCallCheck(this, TranslateDirective);
+
+        this.translateService = translateService;
+        this.element = element;
+        this._ref = _ref; // subscribe to onTranslationChange event, in case the translations of the current lang change
+
+        if (!this.onTranslationChangeSub) {
+          this.onTranslationChangeSub = this.translateService.onTranslationChange.subscribe(
+          /**
+          * @param {?} event
+          * @return {?}
+          */
+          function (event) {
+            if (event.lang === _this821.translateService.currentLang) {
+              _this821.checkNodes(true, event.translations);
+            }
+          });
+        } // subscribe to onLangChange event, in case the language changes
+
+
+        if (!this.onLangChangeSub) {
+          this.onLangChangeSub = this.translateService.onLangChange.subscribe(
+          /**
+          * @param {?} event
+          * @return {?}
+          */
+          function (event) {
+            _this821.checkNodes(true, event.translations);
+          });
+        } // subscribe to onDefaultLangChange event, in case the default language changes
+
+
+        if (!this.onDefaultLangChangeSub) {
+          this.onDefaultLangChangeSub = this.translateService.onDefaultLangChange.subscribe(
+          /**
+          * @param {?} event
+          * @return {?}
+          */
+          function (event) {
+            _this821.checkNodes(true);
+          });
+        }
+      }
+      /**
+       * @param {?} key
+       * @return {?}
+       */
+
+
+      _createClass2(TranslateDirective, [{
+        key: "ngAfterViewChecked",
+
+        /**
+         * @return {?}
+         */
+        value: function ngAfterViewChecked() {
+          this.checkNodes();
+        }
+        /**
+         * @param {?=} forceUpdate
+         * @param {?=} translations
+         * @return {?}
+         */
+
+      }, {
+        key: "checkNodes",
+        value: function checkNodes() {
+          var forceUpdate = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : false;
+          var translations = arguments.length > 1 ? arguments[1] : undefined;
+
+          /** @type {?} */
+          var nodes = this.element.nativeElement.childNodes; // if the element is empty
+
+          if (!nodes.length) {
+            // we add the key as content
+            this.setContent(this.element.nativeElement, this.key);
+            nodes = this.element.nativeElement.childNodes;
+          }
+
+          for (var i = 0; i < nodes.length; ++i) {
+            /** @type {?} */
+            var node = nodes[i];
+
+            if (node.nodeType === 3) {
+              // node type 3 is a text node
+              // node type 3 is a text node
+
+              /** @type {?} */
+              var key = void 0;
+
+              if (forceUpdate) {
+                node.lastKey = null;
+              }
+
+              if (isDefined(node.lookupKey)) {
+                key = node.lookupKey;
+              } else if (this.key) {
+                key = this.key;
+              } else {
+                /** @type {?} */
+                var content = this.getContent(node);
+                /** @type {?} */
+
+                var trimmedContent = content.trim();
+
+                if (trimmedContent.length) {
+                  node.lookupKey = trimmedContent; // we want to use the content as a key, not the translation value
+
+                  if (content !== node.currentValue) {
+                    key = trimmedContent; // the content was changed from the user, we'll use it as a reference if needed
+
+                    node.originalContent = content || node.originalContent;
+                  } else if (node.originalContent) {
+                    // the content seems ok, but the lang has changed
+                    // the current content is the translation, not the key, use the last real content as key
+                    key = node.originalContent.trim();
+                  } else if (content !== node.currentValue) {
+                    // we want to use the content as a key, not the translation value
+                    key = trimmedContent; // the content was changed from the user, we'll use it as a reference if needed
+
+                    node.originalContent = content || node.originalContent;
+                  }
+                }
+              }
+
+              this.updateValue(key, node, translations);
+            }
+          }
+        }
+        /**
+         * @param {?} key
+         * @param {?} node
+         * @param {?} translations
+         * @return {?}
+         */
+
+      }, {
+        key: "updateValue",
+        value: function updateValue(key, node, translations) {
+          var _this822 = this;
+
+          if (key) {
+            if (node.lastKey === key && this.lastParams === this.currentParams) {
+              return;
+            }
+
+            this.lastParams = this.currentParams;
+            /** @type {?} */
+
+            var onTranslation =
+            /**
+            * @param {?} res
+            * @return {?}
+            */
+            function onTranslation(res) {
+              if (res !== key) {
+                node.lastKey = key;
+              }
+
+              if (!node.originalContent) {
+                node.originalContent = _this822.getContent(node);
+              }
+
+              node.currentValue = isDefined(res) ? res : node.originalContent || key; // we replace in the original content to preserve spaces that we might have trimmed
+
+              _this822.setContent(node, _this822.key ? node.currentValue : node.originalContent.replace(key, node.currentValue));
+
+              _this822._ref.markForCheck();
+            };
+
+            if (isDefined(translations)) {
+              /** @type {?} */
+              var res = this.translateService.getParsedResult(translations, key, this.currentParams);
+
+              if (Object(rxjs__WEBPACK_IMPORTED_MODULE_1__["isObservable"])(res)) {
+                res.subscribe(onTranslation);
+              } else {
+                onTranslation(res);
+              }
+            } else {
+              this.translateService.get(key, this.currentParams).subscribe(onTranslation);
+            }
+          }
+        }
+        /**
+         * @param {?} node
+         * @return {?}
+         */
+
+      }, {
+        key: "getContent",
+        value: function getContent(node) {
+          return isDefined(node.textContent) ? node.textContent : node.data;
+        }
+        /**
+         * @param {?} node
+         * @param {?} content
+         * @return {?}
+         */
+
+      }, {
+        key: "setContent",
+        value: function setContent(node, content) {
+          if (isDefined(node.textContent)) {
+            node.textContent = content;
+          } else {
+            node.data = content;
+          }
+        }
+        /**
+         * @return {?}
+         */
+
+      }, {
+        key: "ngOnDestroy",
+        value: function ngOnDestroy() {
+          if (this.onLangChangeSub) {
+            this.onLangChangeSub.unsubscribe();
+          }
+
+          if (this.onDefaultLangChangeSub) {
+            this.onDefaultLangChangeSub.unsubscribe();
+          }
+
+          if (this.onTranslationChangeSub) {
+            this.onTranslationChangeSub.unsubscribe();
+          }
+        }
+      }, {
+        key: "translate",
+        set: function set(key) {
+          if (key) {
+            this.key = key;
+            this.checkNodes();
+          }
+        }
+        /**
+         * @param {?} params
+         * @return {?}
+         */
+
+      }, {
+        key: "translateParams",
+        set: function set(params) {
+          if (!equals(this.currentParams, params)) {
+            this.currentParams = params;
+            this.checkNodes(true);
+          }
+        }
+      }]);
+
+      return TranslateDirective;
+    }();
+
+    TranslateDirective.decorators = [{
+      type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Directive"],
+      args: [{
+        selector: '[translate],[ngx-translate]'
+      }]
+    }];
+    /** @nocollapse */
+
+    TranslateDirective.ctorParameters = function () {
+      return [{
+        type: TranslateService
+      }, {
+        type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["ElementRef"]
+      }, {
+        type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["ChangeDetectorRef"]
+      }];
+    };
+
+    TranslateDirective.propDecorators = {
+      translate: [{
+        type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Input"]
+      }],
+      translateParams: [{
+        type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Input"]
+      }]
+    };
+
+    if (false) {}
+    /**
+     * @fileoverview added by tsickle
+     * @suppress {checkTypes,extraRequire,missingOverride,missingReturn,unusedPrivateMembers,uselessCode} checked by tsc
+     */
+
+
+    var TranslatePipe =
+    /*#__PURE__*/
+    function () {
+      /**
+       * @param {?} translate
+       * @param {?} _ref
+       */
+      function TranslatePipe(translate, _ref) {
+        _classCallCheck(this, TranslatePipe);
+
+        this.translate = translate;
+        this._ref = _ref;
+        this.value = '';
+      }
+      /**
+       * @param {?} key
+       * @param {?=} interpolateParams
+       * @param {?=} translations
+       * @return {?}
+       */
+
+
+      _createClass2(TranslatePipe, [{
+        key: "updateValue",
+        value: function updateValue(key, interpolateParams, translations) {
+          var _this823 = this;
+
+          /** @type {?} */
+          var onTranslation =
+          /**
+          * @param {?} res
+          * @return {?}
+          */
+          function onTranslation(res) {
+            _this823.value = res !== undefined ? res : key;
+            _this823.lastKey = key;
+
+            _this823._ref.markForCheck();
+          };
+
+          if (translations) {
+            /** @type {?} */
+            var res = this.translate.getParsedResult(translations, key, interpolateParams);
+
+            if (Object(rxjs__WEBPACK_IMPORTED_MODULE_1__["isObservable"])(res.subscribe)) {
+              res.subscribe(onTranslation);
+            } else {
+              onTranslation(res);
+            }
+          }
+
+          this.translate.get(key, interpolateParams).subscribe(onTranslation);
+        }
+        /**
+         * @param {?} query
+         * @param {...?} args
+         * @return {?}
+         */
+
+      }, {
+        key: "transform",
+        value: function transform(query) {
+          var _this824 = this;
+
+          if (!query || !query.length) {
+            return query;
+          } // if we ask another time for the same key, return the last value
+
+
+          for (var _len52 = arguments.length, args = new Array(_len52 > 1 ? _len52 - 1 : 0), _key54 = 1; _key54 < _len52; _key54++) {
+            args[_key54 - 1] = arguments[_key54];
+          }
+
+          if (equals(query, this.lastKey) && equals(args, this.lastParams)) {
+            return this.value;
+          }
+          /** @type {?} */
+
+
+          var interpolateParams;
+
+          if (isDefined(args[0]) && args.length) {
+            if (typeof args[0] === 'string' && args[0].length) {
+              // we accept objects written in the template such as {n:1}, {'n':1}, {n:'v'}
+              // which is why we might need to change it to real JSON objects such as {"n":1} or {"n":"v"}
+
+              /** @type {?} */
+              var validArgs = args[0].replace(/(\')?([a-zA-Z0-9_]+)(\')?(\s)?:/g, '"$2":').replace(/:(\s)?(\')(.*?)(\')/g, ':"$3"');
+
+              try {
+                interpolateParams = JSON.parse(validArgs);
+              } catch (e) {
+                throw new SyntaxError("Wrong parameter in TranslatePipe. Expected a valid Object, received: ".concat(args[0]));
+              }
+            } else if (typeof args[0] === 'object' && !Array.isArray(args[0])) {
+              interpolateParams = args[0];
+            }
+          } // store the query, in case it changes
+
+
+          this.lastKey = query; // store the params, in case they change
+
+          this.lastParams = args; // set the value
+
+          this.updateValue(query, interpolateParams); // if there is a subscription to onLangChange, clean it
+
+          this._dispose(); // subscribe to onTranslationChange event, in case the translations change
+
+
+          if (!this.onTranslationChange) {
+            this.onTranslationChange = this.translate.onTranslationChange.subscribe(
+            /**
+            * @param {?} event
+            * @return {?}
+            */
+            function (event) {
+              if (_this824.lastKey && event.lang === _this824.translate.currentLang) {
+                _this824.lastKey = null;
+
+                _this824.updateValue(query, interpolateParams, event.translations);
+              }
+            });
+          } // subscribe to onLangChange event, in case the language changes
+
+
+          if (!this.onLangChange) {
+            this.onLangChange = this.translate.onLangChange.subscribe(
+            /**
+            * @param {?} event
+            * @return {?}
+            */
+            function (event) {
+              if (_this824.lastKey) {
+                _this824.lastKey = null; // we want to make sure it doesn't return the same value until it's been updated
+
+                _this824.updateValue(query, interpolateParams, event.translations);
+              }
+            });
+          } // subscribe to onDefaultLangChange event, in case the default language changes
+
+
+          if (!this.onDefaultLangChange) {
+            this.onDefaultLangChange = this.translate.onDefaultLangChange.subscribe(
+            /**
+            * @return {?}
+            */
+            function () {
+              if (_this824.lastKey) {
+                _this824.lastKey = null; // we want to make sure it doesn't return the same value until it's been updated
+
+                _this824.updateValue(query, interpolateParams);
+              }
+            });
+          }
+
+          return this.value;
+        }
+        /**
+         * Clean any existing subscription to change events
+         * @private
+         * @return {?}
+         */
+
+      }, {
+        key: "_dispose",
+        value: function _dispose() {
+          if (typeof this.onTranslationChange !== 'undefined') {
+            this.onTranslationChange.unsubscribe();
+            this.onTranslationChange = undefined;
+          }
+
+          if (typeof this.onLangChange !== 'undefined') {
+            this.onLangChange.unsubscribe();
+            this.onLangChange = undefined;
+          }
+
+          if (typeof this.onDefaultLangChange !== 'undefined') {
+            this.onDefaultLangChange.unsubscribe();
+            this.onDefaultLangChange = undefined;
+          }
+        }
+        /**
+         * @return {?}
+         */
+
+      }, {
+        key: "ngOnDestroy",
+        value: function ngOnDestroy() {
+          this._dispose();
+        }
+      }]);
+
+      return TranslatePipe;
+    }();
+
+    TranslatePipe.decorators = [{
+      type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Injectable"]
+    }, {
+      type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Pipe"],
+      args: [{
+        name: 'translate',
+        pure: false // required to update the value when the promise is resolved
+
+      }]
+    }];
+    /** @nocollapse */
+
+    TranslatePipe.ctorParameters = function () {
+      return [{
+        type: TranslateService
+      }, {
+        type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["ChangeDetectorRef"]
+      }];
+    };
+
+    if (false) {}
+    /**
+     * @fileoverview added by tsickle
+     * @suppress {checkTypes,extraRequire,missingOverride,missingReturn,unusedPrivateMembers,uselessCode} checked by tsc
+     */
+
+    /**
+     * @record
+     */
+
+
+    function TranslateModuleConfig() {}
+
+    if (false) {}
+
+    var TranslateModule =
+    /*#__PURE__*/
+    function () {
+      function TranslateModule() {
+        _classCallCheck(this, TranslateModule);
+      }
+
+      _createClass2(TranslateModule, null, [{
+        key: "forRoot",
+
+        /**
+         * Use this method in your root module to provide the TranslateService
+         * @param {?=} config
+         * @return {?}
+         */
+        value: function forRoot() {
+          var config = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : {};
+          return {
+            ngModule: TranslateModule,
+            providers: [config.loader || {
+              provide: TranslateLoader,
+              useClass: TranslateFakeLoader
+            }, config.compiler || {
+              provide: TranslateCompiler,
+              useClass: TranslateFakeCompiler
+            }, config.parser || {
+              provide: TranslateParser,
+              useClass: TranslateDefaultParser
+            }, config.missingTranslationHandler || {
+              provide: MissingTranslationHandler,
+              useClass: FakeMissingTranslationHandler
+            }, TranslateStore, {
+              provide: USE_STORE,
+              useValue: config.isolate
+            }, {
+              provide: USE_DEFAULT_LANG,
+              useValue: config.useDefaultLang
+            }, {
+              provide: USE_EXTEND,
+              useValue: config.extend
+            }, {
+              provide: DEFAULT_LANGUAGE,
+              useValue: config.defaultLanguage
+            }, TranslateService]
+          };
+        }
+        /**
+         * Use this method in your other (non root) modules to import the directive/pipe
+         * @param {?=} config
+         * @return {?}
+         */
+
+      }, {
+        key: "forChild",
+        value: function forChild() {
+          var config = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : {};
+          return {
+            ngModule: TranslateModule,
+            providers: [config.loader || {
+              provide: TranslateLoader,
+              useClass: TranslateFakeLoader
+            }, config.compiler || {
+              provide: TranslateCompiler,
+              useClass: TranslateFakeCompiler
+            }, config.parser || {
+              provide: TranslateParser,
+              useClass: TranslateDefaultParser
+            }, config.missingTranslationHandler || {
+              provide: MissingTranslationHandler,
+              useClass: FakeMissingTranslationHandler
+            }, {
+              provide: USE_STORE,
+              useValue: config.isolate
+            }, {
+              provide: USE_DEFAULT_LANG,
+              useValue: config.useDefaultLang
+            }, {
+              provide: USE_EXTEND,
+              useValue: config.extend
+            }, {
+              provide: DEFAULT_LANGUAGE,
+              useValue: config.defaultLanguage
+            }, TranslateService]
+          };
+        }
+      }]);
+
+      return TranslateModule;
+    }();
+
+    TranslateModule.decorators = [{
+      type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["NgModule"],
+      args: [{
+        declarations: [TranslatePipe, TranslateDirective],
+        exports: [TranslatePipe, TranslateDirective]
+      }]
+    }];
+    /**
+     * @fileoverview added by tsickle
+     * @suppress {checkTypes,extraRequire,missingOverride,missingReturn,unusedPrivateMembers,uselessCode} checked by tsc
+     */
+    //# sourceMappingURL=ngx-translate-core.js.map
+
+    /***/
+  },
+
+  /***/
+  "./node_modules/@ngx-translate/http-loader/fesm2015/ngx-translate-http-loader.js":
+  /*!***************************************************************************************!*\
+    !*** ./node_modules/@ngx-translate/http-loader/fesm2015/ngx-translate-http-loader.js ***!
+    \***************************************************************************************/
+
+  /*! exports provided: TranslateHttpLoader */
+
+  /***/
+  function node_modulesNgxTranslateHttpLoaderFesm2015NgxTranslateHttpLoaderJs(module, __webpack_exports__, __webpack_require__) {
+    "use strict";
+
+    __webpack_require__.r(__webpack_exports__);
+    /* harmony export (binding) */
+
+
+    __webpack_require__.d(__webpack_exports__, "TranslateHttpLoader", function () {
+      return TranslateHttpLoader;
+    });
+    /**
+     * @fileoverview added by tsickle
+     * @suppress {checkTypes,extraRequire,missingReturn,uselessCode} checked by tsc
+     */
+
+
+    var TranslateHttpLoader =
+    /*#__PURE__*/
+    function () {
+      /**
+       * @param {?} http
+       * @param {?=} prefix
+       * @param {?=} suffix
+       */
+      function TranslateHttpLoader(http) {
+        var prefix = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : "/assets/i18n/";
+        var suffix = arguments.length > 2 && arguments[2] !== undefined ? arguments[2] : ".json";
+
+        _classCallCheck(this, TranslateHttpLoader);
+
+        this.http = http;
+        this.prefix = prefix;
+        this.suffix = suffix;
+      }
+      /**
+       * Gets the translations from the server
+       * @param {?} lang
+       * @return {?}
+       */
+
+
+      _createClass2(TranslateHttpLoader, [{
+        key: "getTranslation",
+        value: function getTranslation(lang) {
+          return this.http.get("".concat(this.prefix).concat(lang).concat(this.suffix));
+        }
+      }]);
+
+      return TranslateHttpLoader;
+    }();
+    /**
+     * @fileoverview added by tsickle
+     * @suppress {checkTypes,extraRequire,missingReturn,uselessCode} checked by tsc
+     */
+
+    /**
+     * @fileoverview added by tsickle
+     * @suppress {checkTypes,extraRequire,missingReturn,uselessCode} checked by tsc
+     */
+    //# sourceMappingURL=data:application/json;charset=utf-8;base64,eyJ2ZXJzaW9uIjozLCJmaWxlIjoibmd4LXRyYW5zbGF0ZS1odHRwLWxvYWRlci5qcy5tYXAiLCJzb3VyY2VzIjpbIm5nOi8vQG5neC10cmFuc2xhdGUvaHR0cC1sb2FkZXIvbGliL2h0dHAtbG9hZGVyLnRzIl0sInNvdXJjZXNDb250ZW50IjpbImltcG9ydCB7SHR0cENsaWVudH0gZnJvbSBcIkBhbmd1bGFyL2NvbW1vbi9odHRwXCI7XG5pbXBvcnQge1RyYW5zbGF0ZUxvYWRlcn0gZnJvbSBcIkBuZ3gtdHJhbnNsYXRlL2NvcmVcIjtcbmltcG9ydCB7T2JzZXJ2YWJsZX0gZnJvbSAncnhqcyc7XG5cbmV4cG9ydCBjbGFzcyBUcmFuc2xhdGVIdHRwTG9hZGVyIGltcGxlbWVudHMgVHJhbnNsYXRlTG9hZGVyIHtcbiAgY29uc3RydWN0b3IocHJpdmF0ZSBodHRwOiBIdHRwQ2xpZW50LCBwdWJsaWMgcHJlZml4OiBzdHJpbmcgPSBcIi9hc3NldHMvaTE4bi9cIiwgcHVibGljIHN1ZmZpeDogc3RyaW5nID0gXCIuanNvblwiKSB7fVxuXG4gIC8qKlxuICAgKiBHZXRzIHRoZSB0cmFuc2xhdGlvbnMgZnJvbSB0aGUgc2VydmVyXG4gICAqL1xuICBwdWJsaWMgZ2V0VHJhbnNsYXRpb24obGFuZzogc3RyaW5nKTogT2JzZXJ2YWJsZTxPYmplY3Q+IHtcbiAgICByZXR1cm4gdGhpcy5odHRwLmdldChgJHt0aGlzLnByZWZpeH0ke2xhbmd9JHt0aGlzLnN1ZmZpeH1gKTtcbiAgfVxufVxuIl0sIm5hbWVzIjpbXSwibWFwcGluZ3MiOiI7Ozs7QUFJQSxNQUFhLG1CQUFtQjs7Ozs7O0lBQzlCLFlBQW9CLElBQWdCLEVBQVMsU0FBaUIsZUFBZSxFQUFTLFNBQWlCLE9BQU87UUFBMUYsU0FBSSxHQUFKLElBQUksQ0FBWTtRQUFTLFdBQU0sR0FBTixNQUFNLENBQTBCO1FBQVMsV0FBTSxHQUFOLE1BQU0sQ0FBa0I7S0FBSTs7Ozs7O0lBSzNHLGNBQWMsQ0FBQyxJQUFZO1FBQ2hDLE9BQU8sSUFBSSxDQUFDLElBQUksQ0FBQyxHQUFHLENBQUMsR0FBRyxJQUFJLENBQUMsTUFBTSxHQUFHLElBQUksR0FBRyxJQUFJLENBQUMsTUFBTSxFQUFFLENBQUMsQ0FBQztLQUM3RDtDQUNGOzs7Ozs7Ozs7Ozs7OzsifQ==
 
     /***/
 
@@ -251364,6 +259640,986 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
   },
 
   /***/
+  "./node_modules/ng-http-loader/fesm2015/ng-http-loader.js":
+  /*!****************************************************************!*\
+    !*** ./node_modules/ng-http-loader/fesm2015/ng-http-loader.js ***!
+    \****************************************************************/
+
+  /*! exports provided: AbstractLoader, NgHttpLoaderComponent, NgHttpLoaderModule, PendingRequestsInterceptor, PendingRequestsInterceptorProvider, SPINKIT_COMPONENTS, SkChasingDotsComponent, SkCubeGridComponent, SkDoubleBounceComponent, SkRotatingPlaneComponent, SkSpinnerPulseComponent, SkThreeBounceComponent, SkWanderingCubesComponent, SkWaveComponent, Spinkit, SpinnerVisibilityService */
+
+  /***/
+  function node_modulesNgHttpLoaderFesm2015NgHttpLoaderJs(module, __webpack_exports__, __webpack_require__) {
+    "use strict";
+
+    __webpack_require__.r(__webpack_exports__);
+    /* harmony export (binding) */
+
+
+    __webpack_require__.d(__webpack_exports__, "AbstractLoader", function () {
+      return AbstractLoader;
+    });
+    /* harmony export (binding) */
+
+
+    __webpack_require__.d(__webpack_exports__, "NgHttpLoaderComponent", function () {
+      return NgHttpLoaderComponent;
+    });
+    /* harmony export (binding) */
+
+
+    __webpack_require__.d(__webpack_exports__, "NgHttpLoaderModule", function () {
+      return NgHttpLoaderModule;
+    });
+    /* harmony export (binding) */
+
+
+    __webpack_require__.d(__webpack_exports__, "PendingRequestsInterceptor", function () {
+      return PendingRequestsInterceptor;
+    });
+    /* harmony export (binding) */
+
+
+    __webpack_require__.d(__webpack_exports__, "PendingRequestsInterceptorProvider", function () {
+      return PendingRequestsInterceptorProvider;
+    });
+    /* harmony export (binding) */
+
+
+    __webpack_require__.d(__webpack_exports__, "SPINKIT_COMPONENTS", function () {
+      return SPINKIT_COMPONENTS;
+    });
+    /* harmony export (binding) */
+
+
+    __webpack_require__.d(__webpack_exports__, "SkChasingDotsComponent", function () {
+      return SkChasingDotsComponent;
+    });
+    /* harmony export (binding) */
+
+
+    __webpack_require__.d(__webpack_exports__, "SkCubeGridComponent", function () {
+      return SkCubeGridComponent;
+    });
+    /* harmony export (binding) */
+
+
+    __webpack_require__.d(__webpack_exports__, "SkDoubleBounceComponent", function () {
+      return SkDoubleBounceComponent;
+    });
+    /* harmony export (binding) */
+
+
+    __webpack_require__.d(__webpack_exports__, "SkRotatingPlaneComponent", function () {
+      return SkRotatingPlaneComponent;
+    });
+    /* harmony export (binding) */
+
+
+    __webpack_require__.d(__webpack_exports__, "SkSpinnerPulseComponent", function () {
+      return SkSpinnerPulseComponent;
+    });
+    /* harmony export (binding) */
+
+
+    __webpack_require__.d(__webpack_exports__, "SkThreeBounceComponent", function () {
+      return SkThreeBounceComponent;
+    });
+    /* harmony export (binding) */
+
+
+    __webpack_require__.d(__webpack_exports__, "SkWanderingCubesComponent", function () {
+      return SkWanderingCubesComponent;
+    });
+    /* harmony export (binding) */
+
+
+    __webpack_require__.d(__webpack_exports__, "SkWaveComponent", function () {
+      return SkWaveComponent;
+    });
+    /* harmony export (binding) */
+
+
+    __webpack_require__.d(__webpack_exports__, "Spinkit", function () {
+      return Spinkit;
+    });
+    /* harmony export (binding) */
+
+
+    __webpack_require__.d(__webpack_exports__, "SpinnerVisibilityService", function () {
+      return SpinnerVisibilityService;
+    });
+    /* harmony import */
+
+
+    var _angular_core__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(
+    /*! @angular/core */
+    "./node_modules/@angular/core/fesm2015/core.js");
+    /* harmony import */
+
+
+    var rxjs__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(
+    /*! rxjs */
+    "./node_modules/rxjs/_esm2015/index.js");
+    /* harmony import */
+
+
+    var rxjs_operators__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(
+    /*! rxjs/operators */
+    "./node_modules/rxjs/_esm2015/operators/index.js");
+    /* harmony import */
+
+
+    var _angular_common_http__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(
+    /*! @angular/common/http */
+    "./node_modules/@angular/common/fesm2015/http.js");
+    /* harmony import */
+
+
+    var _angular_common__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(
+    /*! @angular/common */
+    "./node_modules/@angular/common/fesm2015/common.js");
+    /**
+     * @fileoverview added by tsickle
+     * @suppress {checkTypes,extraRequire,missingOverride,missingReturn,unusedPrivateMembers,uselessCode} checked by tsc
+     */
+
+    /**
+     * @abstract
+     */
+
+
+    var AbstractLoader = function AbstractLoader() {
+      _classCallCheck(this, AbstractLoader);
+    };
+
+    AbstractLoader.propDecorators = {
+      backgroundColor: [{
+        type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Input"]
+      }]
+    };
+    /**
+     * @fileoverview added by tsickle
+     * @suppress {checkTypes,extraRequire,missingOverride,missingReturn,unusedPrivateMembers,uselessCode} checked by tsc
+     */
+
+    var SkChasingDotsComponent =
+    /*#__PURE__*/
+    function (_AbstractLoader) {
+      _inherits(SkChasingDotsComponent, _AbstractLoader);
+
+      function SkChasingDotsComponent() {
+        _classCallCheck(this, SkChasingDotsComponent);
+
+        return _possibleConstructorReturn(this, _getPrototypeOf2(SkChasingDotsComponent).apply(this, arguments));
+      }
+
+      return SkChasingDotsComponent;
+    }(AbstractLoader);
+
+    SkChasingDotsComponent.decorators = [{
+      type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Component"],
+      args: [{
+        selector: 'sk-chasing-dots',
+        template: "<!--\nCopyright (c) 2015 Tobias Ahlin\n\nPermission is hereby granted, free of charge, to any person obtaining a copy of\nthis software and associated documentation files (the \"Software\"), to deal in\nthe Software without restriction, including without limitation the rights to\nuse, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of\nthe Software, and to permit persons to whom the Software is furnished to do so,\nsubject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS\nFOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR\nCOPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER\nIN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN\nCONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.\n-->\n\n<div class=\"sk-chasing-dots\" [class.colored]=\"!backgroundColor\">\n    <div class=\"sk-child sk-dot1\" [style.background-color]='backgroundColor'></div>\n    <div class=\"sk-child sk-dot2\" [style.background-color]='backgroundColor'></div>\n</div>\n",
+        styles: [".sk-chasing-dots{top:50%;margin:auto;width:40px;height:40px;position:relative;text-align:center;-webkit-animation:2s linear infinite sk-chasingDotsRotate;animation:2s linear infinite sk-chasingDotsRotate}.sk-chasing-dots .sk-child{width:60%;height:60%;display:inline-block;position:absolute;top:0;border-radius:100%;-webkit-animation:2s ease-in-out infinite sk-chasingDotsBounce;animation:2s ease-in-out infinite sk-chasingDotsBounce}.sk-chasing-dots .sk-dot2{top:auto;bottom:0;-webkit-animation-delay:-1s;animation-delay:-1s}@-webkit-keyframes sk-chasingDotsRotate{100%{-webkit-transform:rotate(360deg);transform:rotate(360deg)}}@keyframes sk-chasingDotsRotate{100%{-webkit-transform:rotate(360deg);transform:rotate(360deg)}}@-webkit-keyframes sk-chasingDotsBounce{0%,100%{-webkit-transform:scale(0);transform:scale(0)}50%{-webkit-transform:scale(1);transform:scale(1)}}@keyframes sk-chasingDotsBounce{0%,100%{-webkit-transform:scale(0);transform:scale(0)}50%{-webkit-transform:scale(1);transform:scale(1)}}"]
+      }]
+    }];
+    /**
+     * @fileoverview added by tsickle
+     * @suppress {checkTypes,extraRequire,missingOverride,missingReturn,unusedPrivateMembers,uselessCode} checked by tsc
+     */
+
+    var SkCubeGridComponent =
+    /*#__PURE__*/
+    function (_AbstractLoader2) {
+      _inherits(SkCubeGridComponent, _AbstractLoader2);
+
+      function SkCubeGridComponent() {
+        _classCallCheck(this, SkCubeGridComponent);
+
+        return _possibleConstructorReturn(this, _getPrototypeOf2(SkCubeGridComponent).apply(this, arguments));
+      }
+
+      return SkCubeGridComponent;
+    }(AbstractLoader);
+
+    SkCubeGridComponent.decorators = [{
+      type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Component"],
+      args: [{
+        selector: 'sk-cube-grid',
+        template: "<!--\nCopyright (c) 2015 Tobias Ahlin\n\nPermission is hereby granted, free of charge, to any person obtaining a copy of\nthis software and associated documentation files (the \"Software\"), to deal in\nthe Software without restriction, including without limitation the rights to\nuse, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of\nthe Software, and to permit persons to whom the Software is furnished to do so,\nsubject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS\nFOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR\nCOPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER\nIN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN\nCONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.\n-->\n\n<div class=\"sk-cube-grid\" [class.colored]=\"!backgroundColor\">\n    <div class=\"sk-cube sk-cube1\" [style.background-color]='backgroundColor'></div>\n    <div class=\"sk-cube sk-cube2\" [style.background-color]='backgroundColor'></div>\n    <div class=\"sk-cube sk-cube3\" [style.background-color]='backgroundColor'></div>\n    <div class=\"sk-cube sk-cube4\" [style.background-color]='backgroundColor'></div>\n    <div class=\"sk-cube sk-cube5\" [style.background-color]='backgroundColor'></div>\n    <div class=\"sk-cube sk-cube6\" [style.background-color]='backgroundColor'></div>\n    <div class=\"sk-cube sk-cube7\" [style.background-color]='backgroundColor'></div>\n    <div class=\"sk-cube sk-cube8\" [style.background-color]='backgroundColor'></div>\n    <div class=\"sk-cube sk-cube9\" [style.background-color]='backgroundColor'></div>\n</div>\n",
+        styles: [".sk-cube-grid{position:relative;top:50%;width:40px;height:40px;margin:auto}.sk-cube-grid .sk-cube{width:33.33%;height:33.33%;float:left;-webkit-animation:1.3s ease-in-out infinite sk-cubeGridScaleDelay;animation:1.3s ease-in-out infinite sk-cubeGridScaleDelay}.sk-cube-grid .sk-cube1{-webkit-animation-delay:.2s;animation-delay:.2s}.sk-cube-grid .sk-cube2{-webkit-animation-delay:.3s;animation-delay:.3s}.sk-cube-grid .sk-cube3{-webkit-animation-delay:.4s;animation-delay:.4s}.sk-cube-grid .sk-cube4{-webkit-animation-delay:.1s;animation-delay:.1s}.sk-cube-grid .sk-cube5{-webkit-animation-delay:.2s;animation-delay:.2s}.sk-cube-grid .sk-cube6{-webkit-animation-delay:.3s;animation-delay:.3s}.sk-cube-grid .sk-cube7{-webkit-animation-delay:0s;animation-delay:0s}.sk-cube-grid .sk-cube8{-webkit-animation-delay:.1s;animation-delay:.1s}.sk-cube-grid .sk-cube9{-webkit-animation-delay:.2s;animation-delay:.2s}@-webkit-keyframes sk-cubeGridScaleDelay{0%,100%,70%{-webkit-transform:scale3D(1,1,1);transform:scale3D(1,1,1)}35%{-webkit-transform:scale3D(0,0,1);transform:scale3D(0,0,1)}}@keyframes sk-cubeGridScaleDelay{0%,100%,70%{-webkit-transform:scale3D(1,1,1);transform:scale3D(1,1,1)}35%{-webkit-transform:scale3D(0,0,1);transform:scale3D(0,0,1)}}"]
+      }]
+    }];
+    /**
+     * @fileoverview added by tsickle
+     * @suppress {checkTypes,extraRequire,missingOverride,missingReturn,unusedPrivateMembers,uselessCode} checked by tsc
+     */
+
+    var SkDoubleBounceComponent =
+    /*#__PURE__*/
+    function (_AbstractLoader3) {
+      _inherits(SkDoubleBounceComponent, _AbstractLoader3);
+
+      function SkDoubleBounceComponent() {
+        _classCallCheck(this, SkDoubleBounceComponent);
+
+        return _possibleConstructorReturn(this, _getPrototypeOf2(SkDoubleBounceComponent).apply(this, arguments));
+      }
+
+      return SkDoubleBounceComponent;
+    }(AbstractLoader);
+
+    SkDoubleBounceComponent.decorators = [{
+      type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Component"],
+      args: [{
+        selector: 'sk-double-bounce',
+        template: "<!--\nCopyright (c) 2015 Tobias Ahlin\n\nPermission is hereby granted, free of charge, to any person obtaining a copy of\nthis software and associated documentation files (the \"Software\"), to deal in\nthe Software without restriction, including without limitation the rights to\nuse, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of\nthe Software, and to permit persons to whom the Software is furnished to do so,\nsubject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS\nFOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR\nCOPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER\nIN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN\nCONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.\n-->\n\n<div class=\"sk-double-bounce\" [class.colored]=\"!backgroundColor\">\n    <div class=\"sk-child sk-double-bounce1\" [style.background-color]='backgroundColor'></div>\n    <div class=\"sk-child sk-double-bounce2\" [style.background-color]='backgroundColor'></div>\n</div>\n",
+        styles: [".sk-double-bounce{top:50%;width:40px;height:40px;position:relative;margin:auto}.sk-double-bounce .sk-child{width:100%;height:100%;border-radius:50%;background-color:#333;opacity:.6;position:absolute;top:0;left:0;-webkit-animation:2s ease-in-out infinite sk-doubleBounce;animation:2s ease-in-out infinite sk-doubleBounce}.sk-double-bounce .sk-double-bounce2{-webkit-animation-delay:-1s;animation-delay:-1s}@-webkit-keyframes sk-doubleBounce{0%,100%{-webkit-transform:scale(0);transform:scale(0)}50%{-webkit-transform:scale(1);transform:scale(1)}}@keyframes sk-doubleBounce{0%,100%{-webkit-transform:scale(0);transform:scale(0)}50%{-webkit-transform:scale(1);transform:scale(1)}}"]
+      }]
+    }];
+    /**
+     * @fileoverview added by tsickle
+     * @suppress {checkTypes,extraRequire,missingOverride,missingReturn,unusedPrivateMembers,uselessCode} checked by tsc
+     */
+
+    var SkRotatingPlaneComponent =
+    /*#__PURE__*/
+    function (_AbstractLoader4) {
+      _inherits(SkRotatingPlaneComponent, _AbstractLoader4);
+
+      function SkRotatingPlaneComponent() {
+        _classCallCheck(this, SkRotatingPlaneComponent);
+
+        return _possibleConstructorReturn(this, _getPrototypeOf2(SkRotatingPlaneComponent).apply(this, arguments));
+      }
+
+      return SkRotatingPlaneComponent;
+    }(AbstractLoader);
+
+    SkRotatingPlaneComponent.decorators = [{
+      type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Component"],
+      args: [{
+        selector: 'sk-rotating-plane',
+        template: "<!--\nCopyright (c) 2015 Tobias Ahlin\n\nPermission is hereby granted, free of charge, to any person obtaining a copy of\nthis software and associated documentation files (the \"Software\"), to deal in\nthe Software without restriction, including without limitation the rights to\nuse, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of\nthe Software, and to permit persons to whom the Software is furnished to do so,\nsubject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS\nFOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR\nCOPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER\nIN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN\nCONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.\n-->\n\n<div class=\"sk-rotating-plane colored-parent\" [style.background-color]='backgroundColor'></div>\n",
+        styles: [".sk-rotating-plane{position:relative;top:50%;width:40px;height:40px;margin:auto;-webkit-animation:1.2s ease-in-out infinite sk-rotatePlane;animation:1.2s ease-in-out infinite sk-rotatePlane}@-webkit-keyframes sk-rotatePlane{0%{-webkit-transform:perspective(120px) rotateX(0) rotateY(0);transform:perspective(120px) rotateX(0) rotateY(0)}50%{-webkit-transform:perspective(120px) rotateX(-180.1deg) rotateY(0);transform:perspective(120px) rotateX(-180.1deg) rotateY(0)}100%{-webkit-transform:perspective(120px) rotateX(-180deg) rotateY(-179.9deg);transform:perspective(120px) rotateX(-180deg) rotateY(-179.9deg)}}@keyframes sk-rotatePlane{0%{-webkit-transform:perspective(120px) rotateX(0) rotateY(0);transform:perspective(120px) rotateX(0) rotateY(0)}50%{-webkit-transform:perspective(120px) rotateX(-180.1deg) rotateY(0);transform:perspective(120px) rotateX(-180.1deg) rotateY(0)}100%{-webkit-transform:perspective(120px) rotateX(-180deg) rotateY(-179.9deg);transform:perspective(120px) rotateX(-180deg) rotateY(-179.9deg)}}"]
+      }]
+    }];
+    /**
+     * @fileoverview added by tsickle
+     * @suppress {checkTypes,extraRequire,missingOverride,missingReturn,unusedPrivateMembers,uselessCode} checked by tsc
+     */
+
+    var SkSpinnerPulseComponent =
+    /*#__PURE__*/
+    function (_AbstractLoader5) {
+      _inherits(SkSpinnerPulseComponent, _AbstractLoader5);
+
+      function SkSpinnerPulseComponent() {
+        _classCallCheck(this, SkSpinnerPulseComponent);
+
+        return _possibleConstructorReturn(this, _getPrototypeOf2(SkSpinnerPulseComponent).apply(this, arguments));
+      }
+
+      return SkSpinnerPulseComponent;
+    }(AbstractLoader);
+
+    SkSpinnerPulseComponent.decorators = [{
+      type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Component"],
+      args: [{
+        selector: 'sk-spinner-pulse',
+        template: "<!--\nCopyright (c) 2015 Tobias Ahlin\n\nPermission is hereby granted, free of charge, to any person obtaining a copy of\nthis software and associated documentation files (the \"Software\"), to deal in\nthe Software without restriction, including without limitation the rights to\nuse, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of\nthe Software, and to permit persons to whom the Software is furnished to do so,\nsubject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS\nFOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR\nCOPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER\nIN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN\nCONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.\n-->\n\n<div class=\"sk-spinner sk-spinner-pulse colored-parent\" [style.background-color]='backgroundColor'></div>\n",
+        styles: [".sk-spinner-pulse{position:relative;top:50%;width:40px;height:40px;margin:auto;border-radius:100%;-webkit-animation:1s ease-in-out infinite sk-pulseScaleOut;animation:1s ease-in-out infinite sk-pulseScaleOut}@-webkit-keyframes sk-pulseScaleOut{0%{-webkit-transform:scale(0);transform:scale(0)}100%{-webkit-transform:scale(1);transform:scale(1);opacity:0}}@keyframes sk-pulseScaleOut{0%{-webkit-transform:scale(0);transform:scale(0)}100%{-webkit-transform:scale(1);transform:scale(1);opacity:0}}"]
+      }]
+    }];
+    /**
+     * @fileoverview added by tsickle
+     * @suppress {checkTypes,extraRequire,missingOverride,missingReturn,unusedPrivateMembers,uselessCode} checked by tsc
+     */
+
+    var SkThreeBounceComponent =
+    /*#__PURE__*/
+    function (_AbstractLoader6) {
+      _inherits(SkThreeBounceComponent, _AbstractLoader6);
+
+      function SkThreeBounceComponent() {
+        _classCallCheck(this, SkThreeBounceComponent);
+
+        return _possibleConstructorReturn(this, _getPrototypeOf2(SkThreeBounceComponent).apply(this, arguments));
+      }
+
+      return SkThreeBounceComponent;
+    }(AbstractLoader);
+
+    SkThreeBounceComponent.decorators = [{
+      type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Component"],
+      args: [{
+        selector: 'sk-three-bounce',
+        template: "<!--\nCopyright (c) 2015 Tobias Ahlin\n\nPermission is hereby granted, free of charge, to any person obtaining a copy of\nthis software and associated documentation files (the \"Software\"), to deal in\nthe Software without restriction, including without limitation the rights to\nuse, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of\nthe Software, and to permit persons to whom the Software is furnished to do so,\nsubject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS\nFOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR\nCOPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER\nIN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN\nCONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.\n-->\n\n<div class=\"sk-three-bounce\" [class.colored]=\"!backgroundColor\">\n    <div class=\"sk-child sk-bounce1\" [style.background-color]='backgroundColor'></div>\n    <div class=\"sk-child sk-bounce2\" [style.background-color]='backgroundColor'></div>\n    <div class=\"sk-child sk-bounce3\" [style.background-color]='backgroundColor'></div>\n</div>\n",
+        styles: [".sk-three-bounce{top:50%;position:relative;margin:auto;width:80px;text-align:center}.sk-three-bounce .sk-child{width:20px;height:20px;border-radius:100%;display:inline-block;-webkit-animation:1.4s ease-in-out infinite both sk-three-bounce;animation:1.4s ease-in-out infinite both sk-three-bounce}.sk-three-bounce .sk-bounce1{-webkit-animation-delay:-.32s;animation-delay:-.32s}.sk-three-bounce .sk-bounce2{-webkit-animation-delay:-.16s;animation-delay:-.16s}@-webkit-keyframes sk-three-bounce{0%,100%,80%{-webkit-transform:scale(0);transform:scale(0)}40%{-webkit-transform:scale(1);transform:scale(1)}}@keyframes sk-three-bounce{0%,100%,80%{-webkit-transform:scale(0);transform:scale(0)}40%{-webkit-transform:scale(1);transform:scale(1)}}"]
+      }]
+    }];
+    /**
+     * @fileoverview added by tsickle
+     * @suppress {checkTypes,extraRequire,missingOverride,missingReturn,unusedPrivateMembers,uselessCode} checked by tsc
+     */
+
+    var SkWanderingCubesComponent =
+    /*#__PURE__*/
+    function (_AbstractLoader7) {
+      _inherits(SkWanderingCubesComponent, _AbstractLoader7);
+
+      function SkWanderingCubesComponent() {
+        _classCallCheck(this, SkWanderingCubesComponent);
+
+        return _possibleConstructorReturn(this, _getPrototypeOf2(SkWanderingCubesComponent).apply(this, arguments));
+      }
+
+      return SkWanderingCubesComponent;
+    }(AbstractLoader);
+
+    SkWanderingCubesComponent.decorators = [{
+      type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Component"],
+      args: [{
+        selector: 'sk-wandering-cubes',
+        template: "<!--\nCopyright (c) 2015 Tobias Ahlin\n\nPermission is hereby granted, free of charge, to any person obtaining a copy of\nthis software and associated documentation files (the \"Software\"), to deal in\nthe Software without restriction, including without limitation the rights to\nuse, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of\nthe Software, and to permit persons to whom the Software is furnished to do so,\nsubject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS\nFOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR\nCOPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER\nIN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN\nCONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.\n-->\n\n<div class=\"sk-wandering-cubes\" [class.colored]=\"!backgroundColor\">\n    <div class=\"sk-cube sk-cube1\" [style.background-color]='backgroundColor'></div>\n    <div class=\"sk-cube sk-cube2\" [style.background-color]='backgroundColor'></div>\n</div>\n",
+        styles: [".sk-wandering-cubes{top:50%;margin:auto;width:40px;height:40px;position:relative}.sk-wandering-cubes .sk-cube{width:10px;height:10px;position:absolute;top:0;left:0;-webkit-animation:1.8s ease-in-out -1.8s infinite both sk-wanderingCube;animation:1.8s ease-in-out -1.8s infinite both sk-wanderingCube}.sk-wandering-cubes .sk-cube2{-webkit-animation-delay:-.9s;animation-delay:-.9s}@-webkit-keyframes sk-wanderingCube{0%{-webkit-transform:rotate(0);transform:rotate(0)}25%{-webkit-transform:translateX(30px) rotate(-90deg) scale(.5);transform:translateX(30px) rotate(-90deg) scale(.5)}50%{-webkit-transform:translateX(30px) translateY(30px) rotate(-179deg);transform:translateX(30px) translateY(30px) rotate(-179deg)}50.1%{-webkit-transform:translateX(30px) translateY(30px) rotate(-180deg);transform:translateX(30px) translateY(30px) rotate(-180deg)}75%{-webkit-transform:translateX(0) translateY(30px) rotate(-270deg) scale(.5);transform:translateX(0) translateY(30px) rotate(-270deg) scale(.5)}100%{-webkit-transform:rotate(-360deg);transform:rotate(-360deg)}}@keyframes sk-wanderingCube{0%{-webkit-transform:rotate(0);transform:rotate(0)}25%{-webkit-transform:translateX(30px) rotate(-90deg) scale(.5);transform:translateX(30px) rotate(-90deg) scale(.5)}50%{-webkit-transform:translateX(30px) translateY(30px) rotate(-179deg);transform:translateX(30px) translateY(30px) rotate(-179deg)}50.1%{-webkit-transform:translateX(30px) translateY(30px) rotate(-180deg);transform:translateX(30px) translateY(30px) rotate(-180deg)}75%{-webkit-transform:translateX(0) translateY(30px) rotate(-270deg) scale(.5);transform:translateX(0) translateY(30px) rotate(-270deg) scale(.5)}100%{-webkit-transform:rotate(-360deg);transform:rotate(-360deg)}}"]
+      }]
+    }];
+    /**
+     * @fileoverview added by tsickle
+     * @suppress {checkTypes,extraRequire,missingOverride,missingReturn,unusedPrivateMembers,uselessCode} checked by tsc
+     */
+
+    var SkWaveComponent =
+    /*#__PURE__*/
+    function (_AbstractLoader8) {
+      _inherits(SkWaveComponent, _AbstractLoader8);
+
+      function SkWaveComponent() {
+        _classCallCheck(this, SkWaveComponent);
+
+        return _possibleConstructorReturn(this, _getPrototypeOf2(SkWaveComponent).apply(this, arguments));
+      }
+
+      return SkWaveComponent;
+    }(AbstractLoader);
+
+    SkWaveComponent.decorators = [{
+      type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Component"],
+      args: [{
+        selector: 'sk-wave',
+        template: "<!--\nCopyright (c) 2015 Tobias Ahlin\n\nPermission is hereby granted, free of charge, to any person obtaining a copy of\nthis software and associated documentation files (the \"Software\"), to deal in\nthe Software without restriction, including without limitation the rights to\nuse, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of\nthe Software, and to permit persons to whom the Software is furnished to do so,\nsubject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS\nFOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR\nCOPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER\nIN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN\nCONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.\n-->\n\n<div class=\"sk-wave\" [class.colored]=\"!backgroundColor\">\n    <div class=\"sk-rect sk-rect1\" [style.background-color]='backgroundColor'></div>\n    <div class=\"sk-rect sk-rect2\" [style.background-color]='backgroundColor'></div>\n    <div class=\"sk-rect sk-rect3\" [style.background-color]='backgroundColor'></div>\n    <div class=\"sk-rect sk-rect4\" [style.background-color]='backgroundColor'></div>\n    <div class=\"sk-rect sk-rect5\" [style.background-color]='backgroundColor'></div>\n</div>\n",
+        styles: [".sk-wave{position:relative;top:50%;margin:auto;width:50px;height:40px;text-align:center;font-size:10px}.sk-wave .sk-rect{float:left;margin-right:1px;height:100%;width:6px;display:inline-block;-webkit-animation:1.2s ease-in-out infinite sk-waveStretchDelay;animation:1.2s ease-in-out infinite sk-waveStretchDelay}.sk-wave .sk-rect1{-webkit-animation-delay:-1.2s;animation-delay:-1.2s}.sk-wave .sk-rect2{-webkit-animation-delay:-1.1s;animation-delay:-1.1s}.sk-wave .sk-rect3{-webkit-animation-delay:-1s;animation-delay:-1s}.sk-wave .sk-rect4{-webkit-animation-delay:-.9s;animation-delay:-.9s}.sk-wave .sk-rect5{-webkit-animation-delay:-.8s;animation-delay:-.8s}@-webkit-keyframes sk-waveStretchDelay{0%,100%,40%{-webkit-transform:scaleY(.4);transform:scaleY(.4)}20%{-webkit-transform:scaleY(1);transform:scaleY(1)}}@keyframes sk-waveStretchDelay{0%,100%,40%{-webkit-transform:scaleY(.4);transform:scaleY(.4)}20%{-webkit-transform:scaleY(1);transform:scaleY(1)}}"]
+      }]
+    }];
+    /**
+     * @fileoverview added by tsickle
+     * @suppress {checkTypes,extraRequire,missingOverride,missingReturn,unusedPrivateMembers,uselessCode} checked by tsc
+     */
+
+    var PendingRequestsInterceptor =
+    /*#__PURE__*/
+    function () {
+      function PendingRequestsInterceptor() {
+        _classCallCheck(this, PendingRequestsInterceptor);
+
+        this._pendingRequests = 0;
+        this._pendingRequestsStatus$ = new rxjs__WEBPACK_IMPORTED_MODULE_1__["ReplaySubject"](1);
+        this._filteredUrlPatterns = [];
+        this._filteredMethods = [];
+        this._filteredHeaders = [];
+      }
+      /**
+       * @return {?}
+       */
+
+
+      _createClass2(PendingRequestsInterceptor, [{
+        key: "shouldBypassUrl",
+
+        /**
+         * @private
+         * @param {?} url
+         * @return {?}
+         */
+        value: function shouldBypassUrl(url) {
+          return this._filteredUrlPatterns.some(
+          /**
+          * @param {?} e
+          * @return {?}
+          */
+          function (e) {
+            return e.test(url);
+          });
+        }
+        /**
+         * @private
+         * @param {?} req
+         * @return {?}
+         */
+
+      }, {
+        key: "shouldBypassMethod",
+        value: function shouldBypassMethod(req) {
+          return this._filteredMethods.some(
+          /**
+          * @param {?} e
+          * @return {?}
+          */
+          function (e) {
+            return e.toUpperCase() === req.method.toUpperCase();
+          });
+        }
+        /**
+         * @private
+         * @param {?} req
+         * @return {?}
+         */
+
+      }, {
+        key: "shouldBypassHeader",
+        value: function shouldBypassHeader(req) {
+          return this._filteredHeaders.some(
+          /**
+          * @param {?} e
+          * @return {?}
+          */
+          function (e) {
+            return req.headers.has(e);
+          });
+        }
+        /**
+         * @private
+         * @param {?} req
+         * @return {?}
+         */
+
+      }, {
+        key: "shouldBypass",
+        value: function shouldBypass(req) {
+          return this._forceByPass || this.shouldBypassUrl(req.urlWithParams) || this.shouldBypassMethod(req) || this.shouldBypassHeader(req);
+        }
+        /**
+         * @param {?} req
+         * @param {?} next
+         * @return {?}
+         */
+
+      }, {
+        key: "intercept",
+        value: function intercept(req, next) {
+          var _this825 = this;
+
+          /** @type {?} */
+          var shouldBypass = this.shouldBypass(req);
+
+          if (!shouldBypass) {
+            this._pendingRequests++;
+
+            if (1 === this._pendingRequests) {
+              this._pendingRequestsStatus$.next(true);
+            }
+          }
+
+          return next.handle(req).pipe(Object(rxjs_operators__WEBPACK_IMPORTED_MODULE_2__["finalize"])(
+          /**
+          * @return {?}
+          */
+          function () {
+            if (!shouldBypass) {
+              _this825._pendingRequests--;
+
+              if (0 === _this825._pendingRequests) {
+                _this825._pendingRequestsStatus$.next(false);
+              }
+            }
+          }));
+        }
+      }, {
+        key: "pendingRequestsStatus$",
+        get: function get() {
+          return this._pendingRequestsStatus$.asObservable();
+        }
+        /**
+         * @return {?}
+         */
+
+      }, {
+        key: "pendingRequests",
+        get: function get() {
+          return this._pendingRequests;
+        }
+        /**
+         * @return {?}
+         */
+
+      }, {
+        key: "filteredUrlPatterns",
+        get: function get() {
+          return this._filteredUrlPatterns;
+        }
+        /**
+         * @param {?} httpMethods
+         * @return {?}
+         */
+
+      }, {
+        key: "filteredMethods",
+        set: function set(httpMethods) {
+          this._filteredMethods = httpMethods;
+        }
+        /**
+         * @param {?} value
+         * @return {?}
+         */
+
+      }, {
+        key: "filteredHeaders",
+        set: function set(value) {
+          this._filteredHeaders = value;
+        }
+        /**
+         * @param {?} value
+         * @return {?}
+         */
+
+      }, {
+        key: "forceByPass",
+        set: function set(value) {
+          this._forceByPass = value;
+        }
+      }]);
+
+      return PendingRequestsInterceptor;
+    }();
+
+    PendingRequestsInterceptor.decorators = [{
+      type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Injectable"],
+      args: [{
+        providedIn: 'root'
+      }]
+    }];
+    /** @nocollapse */
+
+    PendingRequestsInterceptor.ngInjectableDef = Object(_angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵdefineInjectable"])({
+      factory: function PendingRequestsInterceptor_Factory() {
+        return new PendingRequestsInterceptor();
+      },
+      token: PendingRequestsInterceptor,
+      providedIn: "root"
+    });
+    /** @type {?} */
+
+    var PendingRequestsInterceptorProvider = [{
+      provide: _angular_common_http__WEBPACK_IMPORTED_MODULE_3__["HTTP_INTERCEPTORS"],
+      useExisting: PendingRequestsInterceptor,
+      multi: true
+    }];
+    /**
+     * @fileoverview added by tsickle
+     * @suppress {checkTypes,extraRequire,missingOverride,missingReturn,unusedPrivateMembers,uselessCode} checked by tsc
+     */
+
+    var SpinnerVisibilityService =
+    /*#__PURE__*/
+    function () {
+      /**
+       * @param {?} pendingRequestsInterceptor
+       */
+      function SpinnerVisibilityService(pendingRequestsInterceptor) {
+        _classCallCheck(this, SpinnerVisibilityService);
+
+        this.pendingRequestsInterceptor = pendingRequestsInterceptor;
+        this._visibility$ = new rxjs__WEBPACK_IMPORTED_MODULE_1__["ReplaySubject"](1);
+      }
+      /**
+       * @return {?}
+       */
+
+
+      _createClass2(SpinnerVisibilityService, [{
+        key: "show",
+
+        /**
+         * @return {?}
+         */
+        value: function show() {
+          this.pendingRequestsInterceptor.forceByPass = true;
+
+          this._visibility$.next(true);
+        }
+        /**
+         * @return {?}
+         */
+
+      }, {
+        key: "hide",
+        value: function hide() {
+          this._visibility$.next(false);
+
+          this.pendingRequestsInterceptor.forceByPass = false;
+        }
+      }, {
+        key: "visibility$",
+        get: function get() {
+          return this._visibility$.asObservable();
+        }
+      }]);
+
+      return SpinnerVisibilityService;
+    }();
+
+    SpinnerVisibilityService.decorators = [{
+      type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Injectable"],
+      args: [{
+        providedIn: 'root'
+      }]
+    }];
+    /** @nocollapse */
+
+    SpinnerVisibilityService.ctorParameters = function () {
+      return [{
+        type: PendingRequestsInterceptor
+      }];
+    };
+    /** @nocollapse */
+
+
+    SpinnerVisibilityService.ngInjectableDef = Object(_angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵdefineInjectable"])({
+      factory: function SpinnerVisibilityService_Factory() {
+        return new SpinnerVisibilityService(Object(_angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵinject"])(PendingRequestsInterceptor));
+      },
+      token: SpinnerVisibilityService,
+      providedIn: "root"
+    });
+    /**
+     * @fileoverview added by tsickle
+     * @suppress {checkTypes,extraRequire,missingOverride,missingReturn,unusedPrivateMembers,uselessCode} checked by tsc
+     */
+
+    /** @type {?} */
+
+    var Spinkit = {
+      skChasingDots: 'sk-chasing-dots',
+      skCubeGrid: 'sk-cube-grid',
+      skDoubleBounce: 'sk-double-bounce',
+      skRotatingPlane: 'sk-rotationg-plane',
+      skSpinnerPulse: 'sk-spinner-pulse',
+      skThreeBounce: 'sk-three-bounce',
+      skWanderingCubes: 'sk-wandering-cubes',
+      skWave: 'sk-wave'
+    };
+    /** @type {?} */
+
+    var SPINKIT_COMPONENTS = [SkCubeGridComponent, SkChasingDotsComponent, SkDoubleBounceComponent, SkRotatingPlaneComponent, SkSpinnerPulseComponent, SkThreeBounceComponent, SkWanderingCubesComponent, SkWaveComponent];
+    /**
+     * @fileoverview added by tsickle
+     * @suppress {checkTypes,extraRequire,missingOverride,missingReturn,unusedPrivateMembers,uselessCode} checked by tsc
+     */
+
+    var NgHttpLoaderComponent =
+    /*#__PURE__*/
+    function () {
+      /**
+       * @param {?} pendingRequestsInterceptor
+       * @param {?} spinnerVisibility
+       */
+      function NgHttpLoaderComponent(pendingRequestsInterceptor, spinnerVisibility) {
+        _classCallCheck(this, NgHttpLoaderComponent);
+
+        this.pendingRequestsInterceptor = pendingRequestsInterceptor;
+        this.spinnerVisibility = spinnerVisibility;
+        this.spinkit = Spinkit;
+        this.visibleUntil = Date.now();
+        this.backdrop = true;
+        this.debounceDelay = 0;
+        this.entryComponent = null;
+        this.extraDuration = 0;
+        this.filteredHeaders = [];
+        this.filteredMethods = [];
+        this.filteredUrlPatterns = [];
+        this.minDuration = 0;
+        this.opacity = '.7';
+        this.spinner = Spinkit.skWave;
+      }
+      /**
+       * @private
+       * @return {?}
+       */
+
+
+      _createClass2(NgHttpLoaderComponent, [{
+        key: "initIsvisibleObservable",
+        value: function initIsvisibleObservable() {
+          var _this826 = this;
+
+          var _Object = Object(rxjs__WEBPACK_IMPORTED_MODULE_1__["partition"])(this.pendingRequestsInterceptor.pendingRequestsStatus$,
+          /**
+          * @param {?} h
+          * @return {?}
+          */
+          function (h) {
+            return h;
+          }),
+              _Object2 = _slicedToArray(_Object, 2),
+              showSpinner$ = _Object2[0],
+              hideSpinner$ = _Object2[1];
+
+          this.isVisible$ = Object(rxjs__WEBPACK_IMPORTED_MODULE_1__["merge"])(this.pendingRequestsInterceptor.pendingRequestsStatus$.pipe(Object(rxjs_operators__WEBPACK_IMPORTED_MODULE_2__["switchMap"])(
+          /**
+          * @return {?}
+          */
+          function () {
+            return showSpinner$.pipe(Object(rxjs_operators__WEBPACK_IMPORTED_MODULE_2__["debounce"])(
+            /**
+            * @return {?}
+            */
+            function () {
+              return Object(rxjs__WEBPACK_IMPORTED_MODULE_1__["timer"])(_this826.debounceDelay);
+            }));
+          })), showSpinner$.pipe(Object(rxjs_operators__WEBPACK_IMPORTED_MODULE_2__["switchMap"])(
+          /**
+          * @return {?}
+          */
+          function () {
+            return hideSpinner$.pipe(Object(rxjs_operators__WEBPACK_IMPORTED_MODULE_2__["debounce"])(
+            /**
+            * @return {?}
+            */
+            function () {
+              return _this826.getVisibilityTimer$();
+            }));
+          })), this.spinnerVisibility.visibility$).pipe(Object(rxjs_operators__WEBPACK_IMPORTED_MODULE_2__["distinctUntilChanged"])(), Object(rxjs_operators__WEBPACK_IMPORTED_MODULE_2__["tap"])(
+          /**
+          * @param {?} h
+          * @return {?}
+          */
+          function (h) {
+            return _this826.updateExpirationDelay(h);
+          }));
+        }
+        /**
+         * @return {?}
+         */
+
+      }, {
+        key: "ngOnInit",
+        value: function ngOnInit() {
+          this.initIsvisibleObservable();
+          this.nullifySpinnerIfEntryComponentIsDefined();
+          this.initFilters();
+        }
+        /**
+         * @private
+         * @return {?}
+         */
+
+      }, {
+        key: "nullifySpinnerIfEntryComponentIsDefined",
+        value: function nullifySpinnerIfEntryComponentIsDefined() {
+          if (this.entryComponent) {
+            this.spinner = null;
+          }
+        }
+        /**
+         * @private
+         * @return {?}
+         */
+
+      }, {
+        key: "initFilters",
+        value: function initFilters() {
+          this.initFilteredUrlPatterns();
+          this.initFilteredMethods();
+          this.initFilteredHeaders();
+        }
+        /**
+         * @private
+         * @return {?}
+         */
+
+      }, {
+        key: "initFilteredUrlPatterns",
+        value: function initFilteredUrlPatterns() {
+          var _this827 = this;
+
+          if (!(this.filteredUrlPatterns instanceof Array)) {
+            throw new TypeError('`filteredUrlPatterns` must be an array.');
+          }
+
+          if (!!this.filteredUrlPatterns.length) {
+            this.filteredUrlPatterns.forEach(
+            /**
+            * @param {?} e
+            * @return {?}
+            */
+            function (e) {
+              return _this827.pendingRequestsInterceptor.filteredUrlPatterns.push(new RegExp(e));
+            });
+          }
+        }
+        /**
+         * @private
+         * @return {?}
+         */
+
+      }, {
+        key: "initFilteredMethods",
+        value: function initFilteredMethods() {
+          if (!(this.filteredMethods instanceof Array)) {
+            throw new TypeError('`filteredMethods` must be an array.');
+          }
+
+          this.pendingRequestsInterceptor.filteredMethods = this.filteredMethods;
+        }
+        /**
+         * @private
+         * @return {?}
+         */
+
+      }, {
+        key: "initFilteredHeaders",
+        value: function initFilteredHeaders() {
+          if (!(this.filteredHeaders instanceof Array)) {
+            throw new TypeError('`filteredHeaders` must be an array.');
+          }
+
+          this.pendingRequestsInterceptor.filteredHeaders = this.filteredHeaders;
+        }
+        /**
+         * @private
+         * @param {?} showSpinner
+         * @return {?}
+         */
+
+      }, {
+        key: "updateExpirationDelay",
+        value: function updateExpirationDelay(showSpinner) {
+          if (showSpinner) {
+            this.visibleUntil = Date.now() + this.minDuration;
+          }
+        }
+        /**
+         * @private
+         * @return {?}
+         */
+
+      }, {
+        key: "getVisibilityTimer$",
+        value: function getVisibilityTimer$() {
+          return Object(rxjs__WEBPACK_IMPORTED_MODULE_1__["timer"])(Math.max(this.extraDuration, this.visibleUntil - Date.now()));
+        }
+      }]);
+
+      return NgHttpLoaderComponent;
+    }();
+
+    NgHttpLoaderComponent.decorators = [{
+      type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Component"],
+      args: [{
+        selector: 'ng-http-loader',
+        template: "<div id=\"spinner\"\n     *ngIf=\"isVisible$ | async\"\n     [class.backdrop]=\"backdrop\"\n     [style.opacity]=\"opacity\">\n\n    <ng-container *ngComponentOutlet=\"entryComponent\"></ng-container>\n\n    <sk-cube-grid\n        *ngIf=\"spinner === spinkit.skCubeGrid\"\n        [backgroundColor]=\"backgroundColor\">\n    </sk-cube-grid>\n\n    <sk-chasing-dots\n        *ngIf=\"spinner === spinkit.skChasingDots\"\n        [backgroundColor]=\"backgroundColor\">\n    </sk-chasing-dots>\n\n    <sk-double-bounce\n        *ngIf=\"spinner === spinkit.skDoubleBounce\"\n        [backgroundColor]=\"backgroundColor\">\n    </sk-double-bounce>\n\n    <sk-rotating-plane\n        *ngIf=\"spinner === spinkit.skRotatingPlane\"\n        [backgroundColor]=\"backgroundColor\">\n    </sk-rotating-plane>\n\n    <sk-spinner-pulse\n        *ngIf=\"spinner === spinkit.skSpinnerPulse\"\n        [backgroundColor]=\"backgroundColor\">\n    </sk-spinner-pulse>\n\n    <sk-three-bounce\n        *ngIf=\"spinner === spinkit.skThreeBounce\"\n        [backgroundColor]=\"backgroundColor\">\n    </sk-three-bounce>\n\n    <sk-wandering-cubes\n        *ngIf=\"spinner === spinkit.skWanderingCubes\"\n        [backgroundColor]=\"backgroundColor\">\n    </sk-wandering-cubes>\n\n    <sk-wave\n        *ngIf=\"spinner === spinkit.skWave\"\n        [backgroundColor]=\"backgroundColor\">\n    </sk-wave>\n\n</div>\n\n",
+        styles: ["#spinner{top:50%;left:50%;-webkit-transform:translate(-50%,-50%);transform:translate(-50%,-50%);position:fixed;z-index:9999}#spinner.backdrop{top:0;left:0;height:100%;width:100%;background-color:#f1f1f1;display:flex;align-items:center;justify-content:center;-webkit-transform:none;transform:none}::ng-deep .colored-parent,::ng-deep .colored>div{background-color:#333}"]
+      }]
+    }];
+    /** @nocollapse */
+
+    NgHttpLoaderComponent.ctorParameters = function () {
+      return [{
+        type: PendingRequestsInterceptor
+      }, {
+        type: SpinnerVisibilityService
+      }];
+    };
+
+    NgHttpLoaderComponent.propDecorators = {
+      backdrop: [{
+        type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Input"]
+      }],
+      backgroundColor: [{
+        type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Input"]
+      }],
+      debounceDelay: [{
+        type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Input"]
+      }],
+      entryComponent: [{
+        type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Input"]
+      }],
+      extraDuration: [{
+        type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Input"]
+      }],
+      filteredHeaders: [{
+        type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Input"]
+      }],
+      filteredMethods: [{
+        type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Input"]
+      }],
+      filteredUrlPatterns: [{
+        type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Input"]
+      }],
+      minDuration: [{
+        type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Input"]
+      }],
+      opacity: [{
+        type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Input"]
+      }],
+      spinner: [{
+        type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["Input"]
+      }]
+    };
+    /**
+     * @fileoverview added by tsickle
+     * @suppress {checkTypes,extraRequire,missingOverride,missingReturn,unusedPrivateMembers,uselessCode} checked by tsc
+     */
+
+    var NgHttpLoaderModule =
+    /*#__PURE__*/
+    function () {
+      function NgHttpLoaderModule() {
+        _classCallCheck(this, NgHttpLoaderModule);
+      }
+
+      _createClass2(NgHttpLoaderModule, null, [{
+        key: "forRoot",
+
+        /**
+         * @return {?}
+         */
+        value: function forRoot() {
+          return {
+            ngModule: NgHttpLoaderModule,
+            providers: [PendingRequestsInterceptorProvider]
+          };
+        }
+      }]);
+
+      return NgHttpLoaderModule;
+    }();
+
+    NgHttpLoaderModule.decorators = [{
+      type: _angular_core__WEBPACK_IMPORTED_MODULE_0__["NgModule"],
+      args: [{
+        declarations: [NgHttpLoaderComponent].concat(SPINKIT_COMPONENTS),
+        imports: [_angular_common__WEBPACK_IMPORTED_MODULE_4__["CommonModule"]],
+        exports: [NgHttpLoaderComponent].concat(SPINKIT_COMPONENTS)
+      }]
+    }];
+    /**
+     * @fileoverview added by tsickle
+     * @suppress {checkTypes,extraRequire,missingOverride,missingReturn,unusedPrivateMembers,uselessCode} checked by tsc
+     */
+
+    /**
+     * @fileoverview added by tsickle
+     * @suppress {checkTypes,extraRequire,missingOverride,missingReturn,unusedPrivateMembers,uselessCode} checked by tsc
+     */
+    //# sourceMappingURL=ng-http-loader.js.map
+
+    /***/
+  },
+
+  /***/
   "./node_modules/ngx-take-until-destroy/fesm2015/ngx-take-until-destroy.js":
   /*!********************************************************************************!*\
     !*** ./node_modules/ngx-take-until-destroy/fesm2015/ngx-take-until-destroy.js ***!
@@ -251670,7 +260926,7 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
     /*#__PURE__*/
     function () {
       function ToastPackage(toastId, config, message, title, toastType, toastRef) {
-        var _this792 = this;
+        var _this828 = this;
 
         _classCallCheck(this, ToastPackage);
 
@@ -251683,9 +260939,9 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
         this._onTap = new rxjs__WEBPACK_IMPORTED_MODULE_3__["Subject"]();
         this._onAction = new rxjs__WEBPACK_IMPORTED_MODULE_3__["Subject"]();
         this.toastRef.afterClosed().subscribe(function () {
-          _this792._onAction.complete();
+          _this828._onAction.complete();
 
-          _this792._onTap.complete();
+          _this828._onTap.complete();
         });
       }
       /** Fired on click */
@@ -251865,15 +261121,15 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
       _inherits(DomPortalHost, _BasePortalHost);
 
       function DomPortalHost(_hostDomElement, _componentFactoryResolver, _appRef) {
-        var _this793;
+        var _this829;
 
         _classCallCheck(this, DomPortalHost);
 
-        _this793 = _possibleConstructorReturn(this, _getPrototypeOf2(DomPortalHost).call(this));
-        _this793._hostDomElement = _hostDomElement;
-        _this793._componentFactoryResolver = _componentFactoryResolver;
-        _this793._appRef = _appRef;
-        return _this793;
+        _this829 = _possibleConstructorReturn(this, _getPrototypeOf2(DomPortalHost).call(this));
+        _this829._hostDomElement = _hostDomElement;
+        _this829._componentFactoryResolver = _componentFactoryResolver;
+        _this829._appRef = _appRef;
+        return _this829;
       }
       /**
        * Attach the given ComponentPortal to DOM element using the ComponentFactoryResolver.
@@ -251884,7 +261140,7 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
       _createClass2(DomPortalHost, [{
         key: "attachComponentPortal",
         value: function attachComponentPortal(portal, newestOnTop) {
-          var _this794 = this;
+          var _this830 = this;
 
           var componentFactory = this._componentFactoryResolver.resolveComponentFactory(portal.component);
 
@@ -251902,7 +261158,7 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
           this._appRef.attachView(componentRef.hostView);
 
           this.setDisposeFn(function () {
-            _this794._appRef.detachView(componentRef.hostView);
+            _this830._appRef.detachView(componentRef.hostView);
 
             componentRef.destroy();
           }); // At this point the component has been instantiated, so we move it to the location in the DOM
@@ -252381,13 +261637,13 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
         key: "clear",
         value: function clear(toastId) {
           // Call every toastRef manualClose function
-          var _iteratorNormalCompletion68 = true;
-          var _didIteratorError68 = false;
-          var _iteratorError68 = undefined;
+          var _iteratorNormalCompletion76 = true;
+          var _didIteratorError76 = false;
+          var _iteratorError76 = undefined;
 
           try {
-            for (var _iterator70 = this.toasts[Symbol.iterator](), _step68; !(_iteratorNormalCompletion68 = (_step68 = _iterator70.next()).done); _iteratorNormalCompletion68 = true) {
-              var toast = _step68.value;
+            for (var _iterator78 = this.toasts[Symbol.iterator](), _step76; !(_iteratorNormalCompletion76 = (_step76 = _iterator78.next()).done); _iteratorNormalCompletion76 = true) {
+              var toast = _step76.value;
 
               if (toastId !== undefined) {
                 if (toast.toastId === toastId) {
@@ -252399,16 +261655,16 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
               }
             }
           } catch (err) {
-            _didIteratorError68 = true;
-            _iteratorError68 = err;
+            _didIteratorError76 = true;
+            _iteratorError76 = err;
           } finally {
             try {
-              if (!_iteratorNormalCompletion68 && _iterator70.return != null) {
-                _iterator70.return();
+              if (!_iteratorNormalCompletion76 && _iterator78.return != null) {
+                _iterator78.return();
               }
             } finally {
-              if (_didIteratorError68) {
-                throw _iteratorError68;
+              if (_didIteratorError76) {
+                throw _iteratorError76;
               }
             }
           }
@@ -252452,13 +261708,13 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
       }, {
         key: "findDuplicate",
         value: function findDuplicate(message, resetOnDuplicate, countDuplicates) {
-          var _iteratorNormalCompletion69 = true;
-          var _didIteratorError69 = false;
-          var _iteratorError69 = undefined;
+          var _iteratorNormalCompletion77 = true;
+          var _didIteratorError77 = false;
+          var _iteratorError77 = undefined;
 
           try {
-            for (var _iterator71 = this.toasts[Symbol.iterator](), _step69; !(_iteratorNormalCompletion69 = (_step69 = _iterator71.next()).done); _iteratorNormalCompletion69 = true) {
-              var toast = _step69.value;
+            for (var _iterator79 = this.toasts[Symbol.iterator](), _step77; !(_iteratorNormalCompletion77 = (_step77 = _iterator79.next()).done); _iteratorNormalCompletion77 = true) {
+              var toast = _step77.value;
 
               if (toast.message === message) {
                 toast.toastRef.onDuplicate(resetOnDuplicate, countDuplicates);
@@ -252466,16 +261722,16 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
               }
             }
           } catch (err) {
-            _didIteratorError69 = true;
-            _iteratorError69 = err;
+            _didIteratorError77 = true;
+            _iteratorError77 = err;
           } finally {
             try {
-              if (!_iteratorNormalCompletion69 && _iterator71.return != null) {
-                _iterator71.return();
+              if (!_iteratorNormalCompletion77 && _iterator79.return != null) {
+                _iterator79.return();
               }
             } finally {
-              if (_didIteratorError69) {
-                throw _iteratorError69;
+              if (_didIteratorError77) {
+                throw _iteratorError77;
               }
             }
           }
@@ -252515,11 +261771,11 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
       }, {
         key: "_preBuildNotification",
         value: function _preBuildNotification(toastType, message, title, config) {
-          var _this795 = this;
+          var _this831 = this;
 
           if (config.onActivateTick) {
             return this.ngZone.run(function () {
-              return _this795._buildNotification(toastType, message, title, config);
+              return _this831._buildNotification(toastType, message, title, config);
             });
           }
 
@@ -252630,7 +261886,7 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
     /*#__PURE__*/
     function () {
       function Toast(toastrService, toastPackage, ngZone) {
-        var _this796 = this;
+        var _this832 = this;
 
         _classCallCheck(this, Toast);
 
@@ -252658,16 +261914,16 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
         this.originalTimeout = toastPackage.config.timeOut;
         this.toastClasses = "".concat(toastPackage.toastType, " ").concat(toastPackage.config.toastClass);
         this.sub = toastPackage.toastRef.afterActivate().subscribe(function () {
-          _this796.activateToast();
+          _this832.activateToast();
         });
         this.sub1 = toastPackage.toastRef.manualClosed().subscribe(function () {
-          _this796.remove();
+          _this832.remove();
         });
         this.sub2 = toastPackage.toastRef.timeoutReset().subscribe(function () {
-          _this796.resetTimeout();
+          _this832.resetTimeout();
         });
         this.sub3 = toastPackage.toastRef.countDuplicate().subscribe(function (count) {
-          _this796.duplicatesCount = count;
+          _this832.duplicatesCount = count;
         });
       }
       /** hides component when waiting to be displayed */
@@ -252690,7 +261946,7 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
       }, {
         key: "activateToast",
         value: function activateToast() {
-          var _this797 = this;
+          var _this833 = this;
 
           this.state = Object.assign({}, this.state, {
             value: 'active'
@@ -252698,13 +261954,13 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
 
           if (!(this.options.disableTimeOut === true || this.options.disableTimeOut === 'timeOut') && this.options.timeOut) {
             this.outsideTimeout(function () {
-              return _this797.remove();
+              return _this833.remove();
             }, this.options.timeOut);
             this.hideTime = new Date().getTime() + this.options.timeOut;
 
             if (this.options.progressBar) {
               this.outsideInterval(function () {
-                return _this797.updateProgress();
+                return _this833.updateProgress();
               }, 10);
             }
           }
@@ -252739,7 +261995,7 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
       }, {
         key: "resetTimeout",
         value: function resetTimeout() {
-          var _this798 = this;
+          var _this834 = this;
 
           clearTimeout(this.timeout);
           clearInterval(this.intervalId);
@@ -252747,7 +262003,7 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
             value: 'active'
           });
           this.outsideTimeout(function () {
-            return _this798.remove();
+            return _this834.remove();
           }, this.originalTimeout);
           this.options.timeOut = this.originalTimeout;
           this.hideTime = new Date().getTime() + (this.options.timeOut || 0);
@@ -252755,7 +262011,7 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
 
           if (this.options.progressBar) {
             this.outsideInterval(function () {
-              return _this798.updateProgress();
+              return _this834.updateProgress();
             }, 10);
           }
         }
@@ -252766,7 +262022,7 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
       }, {
         key: "remove",
         value: function remove() {
-          var _this799 = this;
+          var _this835 = this;
 
           if (this.state.value === 'removed') {
             return;
@@ -252777,7 +262033,7 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
             value: 'removed'
           });
           this.outsideTimeout(function () {
-            return _this799.toastrService.remove(_this799.toastPackage.toastId);
+            return _this835.toastrService.remove(_this835.toastPackage.toastId);
           }, +this.toastPackage.config.easeTime);
         }
       }, {
@@ -252810,14 +262066,14 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
       }, {
         key: "delayedHideToast",
         value: function delayedHideToast() {
-          var _this800 = this;
+          var _this836 = this;
 
           if (this.options.disableTimeOut === true || this.options.disableTimeOut === 'extendedTimeOut' || this.options.extendedTimeOut === 0 || this.state.value === 'removed') {
             return;
           }
 
           this.outsideTimeout(function () {
-            return _this800.remove();
+            return _this836.remove();
           }, this.options.extendedTimeOut);
           this.options.timeOut = this.options.extendedTimeOut;
           this.hideTime = new Date().getTime() + (this.options.timeOut || 0);
@@ -252825,19 +262081,19 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
 
           if (this.options.progressBar) {
             this.outsideInterval(function () {
-              return _this800.updateProgress();
+              return _this836.updateProgress();
             }, 10);
           }
         }
       }, {
         key: "outsideTimeout",
         value: function outsideTimeout(func, timeout) {
-          var _this801 = this;
+          var _this837 = this;
 
           if (this.ngZone) {
             this.ngZone.runOutsideAngular(function () {
-              return _this801.timeout = setTimeout(function () {
-                return _this801.runInsideAngular(func);
+              return _this837.timeout = setTimeout(function () {
+                return _this837.runInsideAngular(func);
               }, timeout);
             });
           } else {
@@ -252849,12 +262105,12 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
       }, {
         key: "outsideInterval",
         value: function outsideInterval(func, timeout) {
-          var _this802 = this;
+          var _this838 = this;
 
           if (this.ngZone) {
             this.ngZone.runOutsideAngular(function () {
-              return _this802.intervalId = setInterval(function () {
-                return _this802.runInsideAngular(func);
+              return _this838.intervalId = setInterval(function () {
+                return _this838.runInsideAngular(func);
               }, timeout);
             });
           } else {
@@ -252989,7 +262245,7 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
     /*#__PURE__*/
     function () {
       function ToastNoAnimation(toastrService, toastPackage, appRef) {
-        var _this803 = this;
+        var _this839 = this;
 
         _classCallCheck(this, ToastNoAnimation);
 
@@ -253011,16 +262267,16 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
         this.originalTimeout = toastPackage.config.timeOut;
         this.toastClasses = "".concat(toastPackage.toastType, " ").concat(toastPackage.config.toastClass);
         this.sub = toastPackage.toastRef.afterActivate().subscribe(function () {
-          _this803.activateToast();
+          _this839.activateToast();
         });
         this.sub1 = toastPackage.toastRef.manualClosed().subscribe(function () {
-          _this803.remove();
+          _this839.remove();
         });
         this.sub2 = toastPackage.toastRef.timeoutReset().subscribe(function () {
-          _this803.resetTimeout();
+          _this839.resetTimeout();
         });
         this.sub3 = toastPackage.toastRef.countDuplicate().subscribe(function (count) {
-          _this803.duplicatesCount = count;
+          _this839.duplicatesCount = count;
         });
       }
       /** hides component when waiting to be displayed */
@@ -253043,19 +262299,19 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
       }, {
         key: "activateToast",
         value: function activateToast() {
-          var _this804 = this;
+          var _this840 = this;
 
           this.state = 'active';
 
           if (!(this.options.disableTimeOut === true || this.options.disableTimeOut === 'timeOut') && this.options.timeOut) {
             this.timeout = setTimeout(function () {
-              _this804.remove();
+              _this840.remove();
             }, this.options.timeOut);
             this.hideTime = new Date().getTime() + this.options.timeOut;
 
             if (this.options.progressBar) {
               this.intervalId = setInterval(function () {
-                return _this804.updateProgress();
+                return _this840.updateProgress();
               }, 10);
             }
           }
@@ -253094,21 +262350,21 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
       }, {
         key: "resetTimeout",
         value: function resetTimeout() {
-          var _this805 = this;
+          var _this841 = this;
 
           clearTimeout(this.timeout);
           clearInterval(this.intervalId);
           this.state = 'active';
           this.options.timeOut = this.originalTimeout;
           this.timeout = setTimeout(function () {
-            return _this805.remove();
+            return _this841.remove();
           }, this.originalTimeout);
           this.hideTime = new Date().getTime() + (this.originalTimeout || 0);
           this.width = -1;
 
           if (this.options.progressBar) {
             this.intervalId = setInterval(function () {
-              return _this805.updateProgress();
+              return _this841.updateProgress();
             }, 10);
           }
         }
@@ -253119,7 +262375,7 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
       }, {
         key: "remove",
         value: function remove() {
-          var _this806 = this;
+          var _this842 = this;
 
           if (this.state === 'removed') {
             return;
@@ -253128,7 +262384,7 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
           clearTimeout(this.timeout);
           this.state = 'removed';
           this.timeout = setTimeout(function () {
-            return _this806.toastrService.remove(_this806.toastPackage.toastId);
+            return _this842.toastrService.remove(_this842.toastPackage.toastId);
           });
         }
       }, {
@@ -253161,14 +262417,14 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
       }, {
         key: "delayedHideToast",
         value: function delayedHideToast() {
-          var _this807 = this;
+          var _this843 = this;
 
           if (this.options.disableTimeOut === true || this.options.disableTimeOut === 'extendedTimeOut' || this.options.extendedTimeOut === 0 || this.state === 'removed') {
             return;
           }
 
           this.timeout = setTimeout(function () {
-            return _this807.remove();
+            return _this843.remove();
           }, this.options.extendedTimeOut);
           this.options.timeOut = this.options.extendedTimeOut;
           this.hideTime = new Date().getTime() + (this.options.timeOut || 0);
@@ -253176,7 +262432,7 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
 
           if (this.options.progressBar) {
             this.intervalId = setInterval(function () {
-              return _this807.updateProgress();
+              return _this843.updateProgress();
             }, 10);
           }
         }
@@ -257994,15 +267250,15 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
       _inherits(AsyncSubject, _Subject__WEBPACK_IMP);
 
       function AsyncSubject() {
-        var _this808;
+        var _this844;
 
         _classCallCheck(this, AsyncSubject);
 
-        _this808 = _possibleConstructorReturn(this, _getPrototypeOf2(AsyncSubject).apply(this, arguments));
-        _this808.value = null;
-        _this808.hasNext = false;
-        _this808.hasCompleted = false;
-        return _this808;
+        _this844 = _possibleConstructorReturn(this, _getPrototypeOf2(AsyncSubject).apply(this, arguments));
+        _this844.value = null;
+        _this844.hasNext = false;
+        _this844.hasCompleted = false;
+        return _this844;
       }
 
       _createClass2(AsyncSubject, [{
@@ -258092,13 +267348,13 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
       _inherits(BehaviorSubject, _Subject__WEBPACK_IMP2);
 
       function BehaviorSubject(_value) {
-        var _this809;
+        var _this845;
 
         _classCallCheck(this, BehaviorSubject);
 
-        _this809 = _possibleConstructorReturn(this, _getPrototypeOf2(BehaviorSubject).call(this));
-        _this809._value = _value;
-        return _this809;
+        _this845 = _possibleConstructorReturn(this, _getPrototypeOf2(BehaviorSubject).call(this));
+        _this845._value = _value;
+        return _this845;
       }
 
       _createClass2(BehaviorSubject, [{
@@ -258174,16 +267430,16 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
       _inherits(InnerSubscriber, _Subscriber__WEBPACK_);
 
       function InnerSubscriber(parent, outerValue, outerIndex) {
-        var _this810;
+        var _this846;
 
         _classCallCheck(this, InnerSubscriber);
 
-        _this810 = _possibleConstructorReturn(this, _getPrototypeOf2(InnerSubscriber).call(this));
-        _this810.parent = parent;
-        _this810.outerValue = outerValue;
-        _this810.outerIndex = outerIndex;
-        _this810.index = 0;
-        return _this810;
+        _this846 = _possibleConstructorReturn(this, _getPrototypeOf2(InnerSubscriber).call(this));
+        _this846.parent = parent;
+        _this846.outerValue = outerValue;
+        _this846.outerIndex = outerIndex;
+        _this846.index = 0;
+        return _this846;
       }
 
       _createClass2(InnerSubscriber, [{
@@ -258479,12 +267735,12 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
       }, {
         key: "forEach",
         value: function forEach(next, promiseCtor) {
-          var _this811 = this;
+          var _this847 = this;
 
           promiseCtor = getPromiseCtor(promiseCtor);
           return new promiseCtor(function (resolve, reject) {
             var subscription;
-            subscription = _this811.subscribe(function (value) {
+            subscription = _this847.subscribe(function (value) {
               try {
                 next(value);
               } catch (err) {
@@ -258511,8 +267767,8 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
       }, {
         key: "pipe",
         value: function pipe() {
-          for (var _len51 = arguments.length, operations = new Array(_len51), _key54 = 0; _key54 < _len51; _key54++) {
-            operations[_key54] = arguments[_key54];
+          for (var _len53 = arguments.length, operations = new Array(_len53), _key55 = 0; _key55 < _len53; _key55++) {
+            operations[_key55] = arguments[_key55];
           }
 
           if (operations.length === 0) {
@@ -258524,13 +267780,13 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
       }, {
         key: "toPromise",
         value: function toPromise(promiseCtor) {
-          var _this812 = this;
+          var _this848 = this;
 
           promiseCtor = getPromiseCtor(promiseCtor);
           return new promiseCtor(function (resolve, reject) {
             var value;
 
-            _this812.subscribe(function (x) {
+            _this848.subscribe(function (x) {
               return value = x;
             }, function (err) {
               return reject(err);
@@ -258735,7 +267991,7 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
       _inherits(ReplaySubject, _Subject__WEBPACK_IMP3);
 
       function ReplaySubject() {
-        var _this813;
+        var _this849;
 
         var bufferSize = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : Number.POSITIVE_INFINITY;
         var windowTime = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : Number.POSITIVE_INFINITY;
@@ -258743,21 +267999,21 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
 
         _classCallCheck(this, ReplaySubject);
 
-        _this813 = _possibleConstructorReturn(this, _getPrototypeOf2(ReplaySubject).call(this));
-        _this813.scheduler = scheduler;
-        _this813._events = [];
-        _this813._infiniteTimeWindow = false;
-        _this813._bufferSize = bufferSize < 1 ? 1 : bufferSize;
-        _this813._windowTime = windowTime < 1 ? 1 : windowTime;
+        _this849 = _possibleConstructorReturn(this, _getPrototypeOf2(ReplaySubject).call(this));
+        _this849.scheduler = scheduler;
+        _this849._events = [];
+        _this849._infiniteTimeWindow = false;
+        _this849._bufferSize = bufferSize < 1 ? 1 : bufferSize;
+        _this849._windowTime = windowTime < 1 ? 1 : windowTime;
 
         if (windowTime === Number.POSITIVE_INFINITY) {
-          _this813._infiniteTimeWindow = true;
-          _this813.next = _this813.nextInfiniteTimeWindow;
+          _this849._infiniteTimeWindow = true;
+          _this849.next = _this849.nextInfiniteTimeWindow;
         } else {
-          _this813.next = _this813.nextTimeWindow;
+          _this849.next = _this849.nextTimeWindow;
         }
 
-        return _this813;
+        return _this849;
       }
 
       _createClass2(ReplaySubject, [{
@@ -258811,8 +268067,8 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
               subscriber.next(_events[i]);
             }
           } else {
-            for (var _i50 = 0; _i50 < len && !subscriber.closed; _i50++) {
-              subscriber.next(_events[_i50].value);
+            for (var _i53 = 0; _i53 < len && !subscriber.closed; _i53++) {
+              subscriber.next(_events[_i53].value);
             }
           }
 
@@ -259000,13 +268256,13 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
       _inherits(SubjectSubscriber, _Subscriber__WEBPACK_3);
 
       function SubjectSubscriber(destination) {
-        var _this814;
+        var _this850;
 
         _classCallCheck(this, SubjectSubscriber);
 
-        _this814 = _possibleConstructorReturn(this, _getPrototypeOf2(SubjectSubscriber).call(this, destination));
-        _this814.destination = destination;
-        return _this814;
+        _this850 = _possibleConstructorReturn(this, _getPrototypeOf2(SubjectSubscriber).call(this, destination));
+        _this850.destination = destination;
+        return _this850;
       }
 
       return SubjectSubscriber;
@@ -259018,17 +268274,17 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
       _inherits(Subject, _Observable__WEBPACK_);
 
       function Subject() {
-        var _this815;
+        var _this851;
 
         _classCallCheck(this, Subject);
 
-        _this815 = _possibleConstructorReturn(this, _getPrototypeOf2(Subject).call(this));
-        _this815.observers = [];
-        _this815.closed = false;
-        _this815.isStopped = false;
-        _this815.hasError = false;
-        _this815.thrownError = null;
-        return _this815;
+        _this851 = _possibleConstructorReturn(this, _getPrototypeOf2(Subject).call(this));
+        _this851.observers = [];
+        _this851.closed = false;
+        _this851.isStopped = false;
+        _this851.hasError = false;
+        _this851.thrownError = null;
+        return _this851;
       }
 
       _createClass2(Subject, [{
@@ -259052,10 +268308,10 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
 
           if (!this.isStopped) {
             var observers = this.observers;
-            var _len52 = observers.length;
+            var _len54 = observers.length;
             var copy = observers.slice();
 
-            for (var i = 0; i < _len52; i++) {
+            for (var i = 0; i < _len54; i++) {
               copy[i].next(value);
             }
           }
@@ -259152,14 +268408,14 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
       _inherits(AnonymousSubject, _Subject);
 
       function AnonymousSubject(destination, source) {
-        var _this816;
+        var _this852;
 
         _classCallCheck(this, AnonymousSubject);
 
-        _this816 = _possibleConstructorReturn(this, _getPrototypeOf2(AnonymousSubject).call(this));
-        _this816.destination = destination;
-        _this816.source = source;
-        return _this816;
+        _this852 = _possibleConstructorReturn(this, _getPrototypeOf2(AnonymousSubject).call(this));
+        _this852.destination = destination;
+        _this852.source = source;
+        return _this852;
       }
 
       _createClass2(AnonymousSubject, [{
@@ -259241,15 +268497,15 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
       _inherits(SubjectSubscription, _Subscription__WEBPAC);
 
       function SubjectSubscription(subject, subscriber) {
-        var _this817;
+        var _this853;
 
         _classCallCheck(this, SubjectSubscription);
 
-        _this817 = _possibleConstructorReturn(this, _getPrototypeOf2(SubjectSubscription).call(this));
-        _this817.subject = subject;
-        _this817.subscriber = subscriber;
-        _this817.closed = false;
-        return _this817;
+        _this853 = _possibleConstructorReturn(this, _getPrototypeOf2(SubjectSubscription).call(this));
+        _this853.subject = subject;
+        _this853.subscriber = subscriber;
+        _this853.closed = false;
+        return _this853;
       }
 
       _createClass2(SubjectSubscription, [{
@@ -259351,47 +268607,47 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
       _inherits(Subscriber, _Subscription__WEBPAC2);
 
       function Subscriber(destinationOrNext, error, complete) {
-        var _this818;
+        var _this854;
 
         _classCallCheck(this, Subscriber);
 
-        _this818 = _possibleConstructorReturn(this, _getPrototypeOf2(Subscriber).call(this));
-        _this818.syncErrorValue = null;
-        _this818.syncErrorThrown = false;
-        _this818.syncErrorThrowable = false;
-        _this818.isStopped = false;
+        _this854 = _possibleConstructorReturn(this, _getPrototypeOf2(Subscriber).call(this));
+        _this854.syncErrorValue = null;
+        _this854.syncErrorThrown = false;
+        _this854.syncErrorThrowable = false;
+        _this854.isStopped = false;
 
         switch (arguments.length) {
           case 0:
-            _this818.destination = _Observer__WEBPACK_IMPORTED_MODULE_1__["empty"];
+            _this854.destination = _Observer__WEBPACK_IMPORTED_MODULE_1__["empty"];
             break;
 
           case 1:
             if (!destinationOrNext) {
-              _this818.destination = _Observer__WEBPACK_IMPORTED_MODULE_1__["empty"];
+              _this854.destination = _Observer__WEBPACK_IMPORTED_MODULE_1__["empty"];
               break;
             }
 
             if (typeof destinationOrNext === 'object') {
               if (destinationOrNext instanceof Subscriber) {
-                _this818.syncErrorThrowable = destinationOrNext.syncErrorThrowable;
-                _this818.destination = destinationOrNext;
-                destinationOrNext.add(_assertThisInitialized(_this818));
+                _this854.syncErrorThrowable = destinationOrNext.syncErrorThrowable;
+                _this854.destination = destinationOrNext;
+                destinationOrNext.add(_assertThisInitialized(_this854));
               } else {
-                _this818.syncErrorThrowable = true;
-                _this818.destination = new SafeSubscriber(_assertThisInitialized(_this818), destinationOrNext);
+                _this854.syncErrorThrowable = true;
+                _this854.destination = new SafeSubscriber(_assertThisInitialized(_this854), destinationOrNext);
               }
 
               break;
             }
 
           default:
-            _this818.syncErrorThrowable = true;
-            _this818.destination = new SafeSubscriber(_assertThisInitialized(_this818), destinationOrNext, error, complete);
+            _this854.syncErrorThrowable = true;
+            _this854.destination = new SafeSubscriber(_assertThisInitialized(_this854), destinationOrNext, error, complete);
             break;
         }
 
-        return _this818;
+        return _this854;
       }
 
       _createClass2(Subscriber, [{
@@ -259481,15 +268737,15 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
       _inherits(SafeSubscriber, _Subscriber);
 
       function SafeSubscriber(_parentSubscriber, observerOrNext, error, complete) {
-        var _this819;
+        var _this855;
 
         _classCallCheck(this, SafeSubscriber);
 
-        _this819 = _possibleConstructorReturn(this, _getPrototypeOf2(SafeSubscriber).call(this));
-        _this819._parentSubscriber = _parentSubscriber;
+        _this855 = _possibleConstructorReturn(this, _getPrototypeOf2(SafeSubscriber).call(this));
+        _this855._parentSubscriber = _parentSubscriber;
         var next;
 
-        var context = _assertThisInitialized(_this819);
+        var context = _assertThisInitialized(_this855);
 
         if (Object(_util_isFunction__WEBPACK_IMPORTED_MODULE_0__["isFunction"])(observerOrNext)) {
           next = observerOrNext;
@@ -259502,18 +268758,18 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
             context = Object.create(observerOrNext);
 
             if (Object(_util_isFunction__WEBPACK_IMPORTED_MODULE_0__["isFunction"])(context.unsubscribe)) {
-              _this819.add(context.unsubscribe.bind(context));
+              _this855.add(context.unsubscribe.bind(context));
             }
 
-            context.unsubscribe = _this819.unsubscribe.bind(_assertThisInitialized(_this819));
+            context.unsubscribe = _this855.unsubscribe.bind(_assertThisInitialized(_this855));
           }
         }
 
-        _this819._context = context;
-        _this819._next = next;
-        _this819._error = error;
-        _this819._complete = complete;
-        return _this819;
+        _this855._context = context;
+        _this855._next = next;
+        _this855._error = error;
+        _this855._complete = complete;
+        return _this855;
       }
 
       _createClass2(SafeSubscriber, [{
@@ -259569,14 +268825,14 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
       }, {
         key: "complete",
         value: function complete() {
-          var _this820 = this;
+          var _this856 = this;
 
           if (!this.isStopped) {
             var _parentSubscriber = this._parentSubscriber;
 
             if (this._complete) {
               var wrappedComplete = function wrappedComplete() {
-                return _this820._complete.call(_this820._context);
+                return _this856._complete.call(_this856._context);
               };
 
               if (!_config__WEBPACK_IMPORTED_MODULE_4__["config"].useDeprecatedSynchronousErrorHandling || !_parentSubscriber.syncErrorThrowable) {
@@ -259727,8 +268983,9 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
             _parentOrParents.remove(this);
           } else if (_parentOrParents !== null) {
             for (var index = 0; index < _parentOrParents.length; ++index) {
-              var parent = _parentOrParents[index];
-              parent.remove(this);
+              var _parent10 = _parentOrParents[index];
+
+              _parent10.remove(this);
             }
           }
 
@@ -259743,9 +269000,9 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
           if (Object(_util_isArray__WEBPACK_IMPORTED_MODULE_0__["isArray"])(_subscriptions)) {
             var _index5 = -1;
 
-            var _len53 = _subscriptions.length;
+            var _len55 = _subscriptions.length;
 
-            while (++_index5 < _len53) {
+            while (++_index5 < _len55) {
               var sub = _subscriptions[_index5];
 
               if (Object(_util_isObject__WEBPACK_IMPORTED_MODULE_1__["isObject"])(sub)) {
@@ -259967,16 +269224,16 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
       _inherits(ConnectableObservable, _Observable__WEBPACK_2);
 
       function ConnectableObservable(source, subjectFactory) {
-        var _this821;
+        var _this857;
 
         _classCallCheck(this, ConnectableObservable);
 
-        _this821 = _possibleConstructorReturn(this, _getPrototypeOf2(ConnectableObservable).call(this));
-        _this821.source = source;
-        _this821.subjectFactory = subjectFactory;
-        _this821._refCount = 0;
-        _this821._isComplete = false;
-        return _this821;
+        _this857 = _possibleConstructorReturn(this, _getPrototypeOf2(ConnectableObservable).call(this));
+        _this857.source = source;
+        _this857.subjectFactory = subjectFactory;
+        _this857._refCount = 0;
+        _this857._isComplete = false;
+        return _this857;
       }
 
       _createClass2(ConnectableObservable, [{
@@ -260066,13 +269323,13 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
       _inherits(ConnectableSubscriber, _Subject__WEBPACK_IMP4);
 
       function ConnectableSubscriber(destination, connectable) {
-        var _this822;
+        var _this858;
 
         _classCallCheck(this, ConnectableSubscriber);
 
-        _this822 = _possibleConstructorReturn(this, _getPrototypeOf2(ConnectableSubscriber).call(this, destination));
-        _this822.connectable = connectable;
-        return _this822;
+        _this858 = _possibleConstructorReturn(this, _getPrototypeOf2(ConnectableSubscriber).call(this, destination));
+        _this858.connectable = connectable;
+        return _this858;
       }
 
       _createClass2(ConnectableSubscriber, [{
@@ -260147,13 +269404,13 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
       _inherits(RefCountSubscriber, _Subscriber__WEBPACK_4);
 
       function RefCountSubscriber(destination, connectable) {
-        var _this823;
+        var _this859;
 
         _classCallCheck(this, RefCountSubscriber);
 
-        _this823 = _possibleConstructorReturn(this, _getPrototypeOf2(RefCountSubscriber).call(this, destination));
-        _this823.connectable = connectable;
-        return _this823;
+        _this859 = _possibleConstructorReturn(this, _getPrototypeOf2(RefCountSubscriber).call(this, destination));
+        _this859.connectable = connectable;
+        return _this859;
       }
 
       _createClass2(RefCountSubscriber, [{
@@ -260242,27 +269499,27 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
       _inherits(SubscribeOnObservable, _Observable__WEBPACK_3);
 
       function SubscribeOnObservable(source) {
-        var _this824;
+        var _this860;
 
         var delayTime = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : 0;
         var scheduler = arguments.length > 2 && arguments[2] !== undefined ? arguments[2] : _scheduler_asap__WEBPACK_IMPORTED_MODULE_1__["asap"];
 
         _classCallCheck(this, SubscribeOnObservable);
 
-        _this824 = _possibleConstructorReturn(this, _getPrototypeOf2(SubscribeOnObservable).call(this));
-        _this824.source = source;
-        _this824.delayTime = delayTime;
-        _this824.scheduler = scheduler;
+        _this860 = _possibleConstructorReturn(this, _getPrototypeOf2(SubscribeOnObservable).call(this));
+        _this860.source = source;
+        _this860.delayTime = delayTime;
+        _this860.scheduler = scheduler;
 
         if (!Object(_util_isNumeric__WEBPACK_IMPORTED_MODULE_2__["isNumeric"])(delayTime) || delayTime < 0) {
-          _this824.delayTime = 0;
+          _this860.delayTime = 0;
         }
 
         if (!scheduler || typeof scheduler.schedule !== 'function') {
-          _this824.scheduler = _scheduler_asap__WEBPACK_IMPORTED_MODULE_1__["asap"];
+          _this860.scheduler = _scheduler_asap__WEBPACK_IMPORTED_MODULE_1__["asap"];
         }
 
-        return _this824;
+        return _this860;
       }
 
       _createClass2(SubscribeOnObservable, [{
@@ -260369,8 +269626,8 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
       }
 
       return function () {
-        for (var _len54 = arguments.length, args = new Array(_len54), _key55 = 0; _key55 < _len54; _key55++) {
-          args[_key55] = arguments[_key55];
+        for (var _len56 = arguments.length, args = new Array(_len56), _key56 = 0; _key56 < _len56; _key56++) {
+          args[_key56] = arguments[_key56];
         }
 
         var context = this;
@@ -260387,8 +269644,8 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
               subject = new _AsyncSubject__WEBPACK_IMPORTED_MODULE_1__["AsyncSubject"]();
 
               var handler = function handler() {
-                for (var _len55 = arguments.length, innerArgs = new Array(_len55), _key56 = 0; _key56 < _len55; _key56++) {
-                  innerArgs[_key56] = arguments[_key56];
+                for (var _len57 = arguments.length, innerArgs = new Array(_len57), _key57 = 0; _key57 < _len57; _key57++) {
+                  innerArgs[_key57] = arguments[_key57];
                 }
 
                 subject.next(innerArgs.length <= 1 ? innerArgs[0] : innerArgs);
@@ -260420,7 +269677,7 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
     }
 
     function dispatch(state) {
-      var _this825 = this;
+      var _this861 = this;
 
       var self = this;
       var args = state.args,
@@ -260435,13 +269692,13 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
         subject = params.subject = new _AsyncSubject__WEBPACK_IMPORTED_MODULE_1__["AsyncSubject"]();
 
         var handler = function handler() {
-          for (var _len56 = arguments.length, innerArgs = new Array(_len56), _key57 = 0; _key57 < _len56; _key57++) {
-            innerArgs[_key57] = arguments[_key57];
+          for (var _len58 = arguments.length, innerArgs = new Array(_len58), _key58 = 0; _key58 < _len58; _key58++) {
+            innerArgs[_key58] = arguments[_key58];
           }
 
           var value = innerArgs.length <= 1 ? innerArgs[0] : innerArgs;
 
-          _this825.add(scheduler.schedule(dispatchNext, 0, {
+          _this861.add(scheduler.schedule(dispatchNext, 0, {
             value: value,
             subject: subject
           }));
@@ -260544,8 +269801,8 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
       }
 
       return function () {
-        for (var _len57 = arguments.length, args = new Array(_len57), _key58 = 0; _key58 < _len57; _key58++) {
-          args[_key58] = arguments[_key58];
+        for (var _len59 = arguments.length, args = new Array(_len59), _key59 = 0; _key59 < _len59; _key59++) {
+          args[_key59] = arguments[_key59];
         }
 
         var params = {
@@ -260564,8 +269821,8 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
               subject = params.subject = new _AsyncSubject__WEBPACK_IMPORTED_MODULE_1__["AsyncSubject"]();
 
               var handler = function handler() {
-                for (var _len58 = arguments.length, innerArgs = new Array(_len58), _key59 = 0; _key59 < _len58; _key59++) {
-                  innerArgs[_key59] = arguments[_key59];
+                for (var _len60 = arguments.length, innerArgs = new Array(_len60), _key60 = 0; _key60 < _len60; _key60++) {
+                  innerArgs[_key60] = arguments[_key60];
                 }
 
                 var err = innerArgs.shift();
@@ -260603,7 +269860,7 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
     }
 
     function dispatch(state) {
-      var _this826 = this;
+      var _this862 = this;
 
       var params = state.params,
           subscriber = state.subscriber,
@@ -260617,21 +269874,21 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
         subject = params.subject = new _AsyncSubject__WEBPACK_IMPORTED_MODULE_1__["AsyncSubject"]();
 
         var handler = function handler() {
-          for (var _len59 = arguments.length, innerArgs = new Array(_len59), _key60 = 0; _key60 < _len59; _key60++) {
-            innerArgs[_key60] = arguments[_key60];
+          for (var _len61 = arguments.length, innerArgs = new Array(_len61), _key61 = 0; _key61 < _len61; _key61++) {
+            innerArgs[_key61] = arguments[_key61];
           }
 
           var err = innerArgs.shift();
 
           if (err) {
-            _this826.add(scheduler.schedule(dispatchError, 0, {
+            _this862.add(scheduler.schedule(dispatchError, 0, {
               err: err,
               subject: subject
             }));
           } else {
             var value = innerArgs.length <= 1 ? innerArgs[0] : innerArgs;
 
-            _this826.add(scheduler.schedule(dispatchNext, 0, {
+            _this862.add(scheduler.schedule(dispatchNext, 0, {
               value: value,
               subject: subject
             }));
@@ -260733,8 +269990,8 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
     var NONE = {};
 
     function combineLatest() {
-      for (var _len60 = arguments.length, observables = new Array(_len60), _key61 = 0; _key61 < _len60; _key61++) {
-        observables[_key61] = arguments[_key61];
+      for (var _len62 = arguments.length, observables = new Array(_len62), _key62 = 0; _key62 < _len62; _key62++) {
+        observables[_key62] = arguments[_key62];
       }
 
       var resultSelector = null;
@@ -260780,16 +270037,16 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
       _inherits(CombineLatestSubscriber, _OuterSubscriber__WEB);
 
       function CombineLatestSubscriber(destination, resultSelector) {
-        var _this827;
+        var _this863;
 
         _classCallCheck(this, CombineLatestSubscriber);
 
-        _this827 = _possibleConstructorReturn(this, _getPrototypeOf2(CombineLatestSubscriber).call(this, destination));
-        _this827.resultSelector = resultSelector;
-        _this827.active = 0;
-        _this827.values = [];
-        _this827.observables = [];
-        return _this827;
+        _this863 = _possibleConstructorReturn(this, _getPrototypeOf2(CombineLatestSubscriber).call(this, destination));
+        _this863.resultSelector = resultSelector;
+        _this863.active = 0;
+        _this863.values = [];
+        _this863.observables = [];
+        return _this863;
       }
 
       _createClass2(CombineLatestSubscriber, [{
@@ -261063,8 +270320,8 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
     "./node_modules/rxjs/_esm2015/internal/observable/from.js");
 
     function forkJoin() {
-      for (var _len61 = arguments.length, sources = new Array(_len61), _key62 = 0; _key62 < _len61; _key62++) {
-        sources[_key62] = arguments[_key62];
+      for (var _len63 = arguments.length, sources = new Array(_len63), _key63 = 0; _key63 < _len63; _key63++) {
+        sources[_key63] = arguments[_key63];
       }
 
       if (sources.length === 1) {
@@ -261106,7 +270363,7 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
         var completed = 0;
         var emitted = 0;
 
-        var _loop11 = function _loop11(i) {
+        var _loop12 = function _loop12(i) {
           var source = Object(_from__WEBPACK_IMPORTED_MODULE_4__["from"])(sources[i]);
           var hasValue = false;
           subscriber.add(source.subscribe({
@@ -261138,7 +270395,7 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
         };
 
         for (var i = 0; i < len; i++) {
-          _loop11(i);
+          _loop12(i);
         }
       });
     } //# sourceMappingURL=forkJoin.js.map
@@ -261349,7 +270606,7 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
           return _source2.removeListener(eventName, handler);
         };
       } else if (sourceObj && sourceObj.length) {
-        for (var i = 0, _len62 = sourceObj.length; i < _len62; i++) {
+        for (var i = 0, _len64 = sourceObj.length; i < _len64; i++) {
           setupSubscription(sourceObj[i], eventName, handler, subscriber, options);
         }
       } else {
@@ -261428,8 +270685,8 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
 
       return new _Observable__WEBPACK_IMPORTED_MODULE_0__["Observable"](function (subscriber) {
         var handler = function handler() {
-          for (var _len63 = arguments.length, e = new Array(_len63), _key63 = 0; _key63 < _len63; _key63++) {
-            e[_key63] = arguments[_key63];
+          for (var _len65 = arguments.length, e = new Array(_len65), _key64 = 0; _key64 < _len65; _key64++) {
+            e[_key64] = arguments[_key64];
           }
 
           return subscriber.next(e.length === 1 ? e[0] : e);
@@ -261806,8 +271063,8 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
       var concurrent = Number.POSITIVE_INFINITY;
       var scheduler = null;
 
-      for (var _len64 = arguments.length, observables = new Array(_len64), _key64 = 0; _key64 < _len64; _key64++) {
-        observables[_key64] = arguments[_key64];
+      for (var _len66 = arguments.length, observables = new Array(_len66), _key65 = 0; _key65 < _len66; _key65++) {
+        observables[_key65] = arguments[_key65];
       }
 
       var last = observables[observables.length - 1];
@@ -261920,8 +271177,8 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
     "./node_modules/rxjs/_esm2015/internal/scheduled/scheduleArray.js");
 
     function of() {
-      for (var _len65 = arguments.length, args = new Array(_len65), _key65 = 0; _key65 < _len65; _key65++) {
-        args[_key65] = arguments[_key65];
+      for (var _len67 = arguments.length, args = new Array(_len67), _key66 = 0; _key66 < _len67; _key66++) {
+        args[_key66] = arguments[_key66];
       }
 
       var scheduler = args[args.length - 1];
@@ -261983,8 +271240,8 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
     "./node_modules/rxjs/_esm2015/internal/observable/empty.js");
 
     function onErrorResumeNext() {
-      for (var _len66 = arguments.length, sources = new Array(_len66), _key66 = 0; _key66 < _len66; _key66++) {
-        sources[_key66] = arguments[_key66];
+      for (var _len68 = arguments.length, sources = new Array(_len68), _key67 = 0; _key67 < _len68; _key67++) {
+        sources[_key67] = arguments[_key67];
       }
 
       if (sources.length === 0) {
@@ -262223,8 +271480,8 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
     "./node_modules/rxjs/_esm2015/internal/util/subscribeToResult.js");
 
     function race() {
-      for (var _len67 = arguments.length, observables = new Array(_len67), _key67 = 0; _key67 < _len67; _key67++) {
-        observables[_key67] = arguments[_key67];
+      for (var _len69 = arguments.length, observables = new Array(_len69), _key68 = 0; _key68 < _len69; _key68++) {
+        observables[_key68] = arguments[_key68];
       }
 
       if (observables.length === 1) {
@@ -262261,15 +271518,15 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
       _inherits(RaceSubscriber, _OuterSubscriber__WEB2);
 
       function RaceSubscriber(destination) {
-        var _this828;
+        var _this864;
 
         _classCallCheck(this, RaceSubscriber);
 
-        _this828 = _possibleConstructorReturn(this, _getPrototypeOf2(RaceSubscriber).call(this, destination));
-        _this828.hasFirst = false;
-        _this828.observables = [];
-        _this828.subscriptions = [];
-        return _this828;
+        _this864 = _possibleConstructorReturn(this, _getPrototypeOf2(RaceSubscriber).call(this, destination));
+        _this864.hasFirst = false;
+        _this864.observables = [];
+        _this864.subscriptions = [];
+        return _this864;
       }
 
       _createClass2(RaceSubscriber, [{
@@ -262466,9 +271723,9 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
       }
     }
 
-    function dispatch(_ref104) {
-      var error = _ref104.error,
-          subscriber = _ref104.subscriber;
+    function dispatch(_ref106) {
+      var error = _ref106.error,
+          subscriber = _ref106.subscriber;
       subscriber.error(error);
     } //# sourceMappingURL=throwError.js.map
 
@@ -262709,8 +271966,8 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
     "./node_modules/rxjs/_esm2015/internal/symbol/iterator.js");
 
     function zip() {
-      for (var _len68 = arguments.length, observables = new Array(_len68), _key68 = 0; _key68 < _len68; _key68++) {
-        observables[_key68] = arguments[_key68];
+      for (var _len70 = arguments.length, observables = new Array(_len70), _key69 = 0; _key69 < _len70; _key69++) {
+        observables[_key69] = arguments[_key69];
       }
 
       var resultSelector = observables[observables.length - 1];
@@ -262747,18 +272004,18 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
       _inherits(ZipSubscriber, _Subscriber__WEBPACK_5);
 
       function ZipSubscriber(destination, resultSelector) {
-        var _this829;
+        var _this865;
 
         var values = arguments.length > 2 && arguments[2] !== undefined ? arguments[2] : Object.create(null);
 
         _classCallCheck(this, ZipSubscriber);
 
-        _this829 = _possibleConstructorReturn(this, _getPrototypeOf2(ZipSubscriber).call(this, destination));
-        _this829.iterators = [];
-        _this829.active = 0;
-        _this829.resultSelector = typeof resultSelector === 'function' ? resultSelector : null;
-        _this829.values = values;
-        return _this829;
+        _this865 = _possibleConstructorReturn(this, _getPrototypeOf2(ZipSubscriber).call(this, destination));
+        _this865.iterators = [];
+        _this865.active = 0;
+        _this865.resultSelector = typeof resultSelector === 'function' ? resultSelector : null;
+        _this865.values = values;
+        return _this865;
       }
 
       _createClass2(ZipSubscriber, [{
@@ -262826,12 +272083,12 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
           var shouldComplete = false;
           var args = [];
 
-          for (var _i51 = 0; _i51 < len; _i51++) {
-            var _iterator72 = iterators[_i51];
+          for (var _i54 = 0; _i54 < len; _i54++) {
+            var _iterator80 = iterators[_i54];
 
-            var result = _iterator72.next();
+            var result = _iterator80.next();
 
-            if (_iterator72.hasCompleted()) {
+            if (_iterator80.hasCompleted()) {
               shouldComplete = true;
             }
 
@@ -262956,17 +272213,17 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
       _inherits(ZipBufferIterator, _OuterSubscriber__WEB3);
 
       function ZipBufferIterator(destination, parent, observable) {
-        var _this830;
+        var _this866;
 
         _classCallCheck(this, ZipBufferIterator);
 
-        _this830 = _possibleConstructorReturn(this, _getPrototypeOf2(ZipBufferIterator).call(this, destination));
-        _this830.parent = parent;
-        _this830.observable = observable;
-        _this830.stillUnsubscribed = true;
-        _this830.buffer = [];
-        _this830.isComplete = false;
-        return _this830;
+        _this866 = _possibleConstructorReturn(this, _getPrototypeOf2(ZipBufferIterator).call(this, destination));
+        _this866.parent = parent;
+        _this866.observable = observable;
+        _this866.stillUnsubscribed = true;
+        _this866.buffer = [];
+        _this866.isComplete = false;
+        return _this866;
       }
 
       _createClass2(ZipBufferIterator, [{
@@ -263094,14 +272351,14 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
       _inherits(AuditSubscriber, _OuterSubscriber__WEB4);
 
       function AuditSubscriber(destination, durationSelector) {
-        var _this831;
+        var _this867;
 
         _classCallCheck(this, AuditSubscriber);
 
-        _this831 = _possibleConstructorReturn(this, _getPrototypeOf2(AuditSubscriber).call(this, destination));
-        _this831.durationSelector = durationSelector;
-        _this831.hasValue = false;
-        return _this831;
+        _this867 = _possibleConstructorReturn(this, _getPrototypeOf2(AuditSubscriber).call(this, destination));
+        _this867.durationSelector = durationSelector;
+        _this867.hasValue = false;
+        return _this867;
       }
 
       _createClass2(AuditSubscriber, [{
@@ -263279,16 +272536,16 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
       _inherits(BufferSubscriber, _OuterSubscriber__WEB5);
 
       function BufferSubscriber(destination, closingNotifier) {
-        var _this832;
+        var _this868;
 
         _classCallCheck(this, BufferSubscriber);
 
-        _this832 = _possibleConstructorReturn(this, _getPrototypeOf2(BufferSubscriber).call(this, destination));
-        _this832.buffer = [];
+        _this868 = _possibleConstructorReturn(this, _getPrototypeOf2(BufferSubscriber).call(this, destination));
+        _this868.buffer = [];
 
-        _this832.add(Object(_util_subscribeToResult__WEBPACK_IMPORTED_MODULE_1__["subscribeToResult"])(_assertThisInitialized(_this832), closingNotifier));
+        _this868.add(Object(_util_subscribeToResult__WEBPACK_IMPORTED_MODULE_1__["subscribeToResult"])(_assertThisInitialized(_this868), closingNotifier));
 
-        return _this832;
+        return _this868;
       }
 
       _createClass2(BufferSubscriber, [{
@@ -263377,14 +272634,14 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
       _inherits(BufferCountSubscriber, _Subscriber__WEBPACK_6);
 
       function BufferCountSubscriber(destination, bufferSize) {
-        var _this833;
+        var _this869;
 
         _classCallCheck(this, BufferCountSubscriber);
 
-        _this833 = _possibleConstructorReturn(this, _getPrototypeOf2(BufferCountSubscriber).call(this, destination));
-        _this833.bufferSize = bufferSize;
-        _this833.buffer = [];
-        return _this833;
+        _this869 = _possibleConstructorReturn(this, _getPrototypeOf2(BufferCountSubscriber).call(this, destination));
+        _this869.bufferSize = bufferSize;
+        _this869.buffer = [];
+        return _this869;
       }
 
       _createClass2(BufferCountSubscriber, [{
@@ -263420,16 +272677,16 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
       _inherits(BufferSkipCountSubscriber, _Subscriber__WEBPACK_7);
 
       function BufferSkipCountSubscriber(destination, bufferSize, startBufferEvery) {
-        var _this834;
+        var _this870;
 
         _classCallCheck(this, BufferSkipCountSubscriber);
 
-        _this834 = _possibleConstructorReturn(this, _getPrototypeOf2(BufferSkipCountSubscriber).call(this, destination));
-        _this834.bufferSize = bufferSize;
-        _this834.startBufferEvery = startBufferEvery;
-        _this834.buffers = [];
-        _this834.count = 0;
-        return _this834;
+        _this870 = _possibleConstructorReturn(this, _getPrototypeOf2(BufferSkipCountSubscriber).call(this, destination));
+        _this870.bufferSize = bufferSize;
+        _this870.startBufferEvery = startBufferEvery;
+        _this870.buffers = [];
+        _this870.count = 0;
+        return _this870;
       }
 
       _createClass2(BufferSkipCountSubscriber, [{
@@ -263578,47 +272835,47 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
       _inherits(BufferTimeSubscriber, _Subscriber__WEBPACK_8);
 
       function BufferTimeSubscriber(destination, bufferTimeSpan, bufferCreationInterval, maxBufferSize, scheduler) {
-        var _this835;
+        var _this871;
 
         _classCallCheck(this, BufferTimeSubscriber);
 
-        _this835 = _possibleConstructorReturn(this, _getPrototypeOf2(BufferTimeSubscriber).call(this, destination));
-        _this835.bufferTimeSpan = bufferTimeSpan;
-        _this835.bufferCreationInterval = bufferCreationInterval;
-        _this835.maxBufferSize = maxBufferSize;
-        _this835.scheduler = scheduler;
-        _this835.contexts = [];
+        _this871 = _possibleConstructorReturn(this, _getPrototypeOf2(BufferTimeSubscriber).call(this, destination));
+        _this871.bufferTimeSpan = bufferTimeSpan;
+        _this871.bufferCreationInterval = bufferCreationInterval;
+        _this871.maxBufferSize = maxBufferSize;
+        _this871.scheduler = scheduler;
+        _this871.contexts = [];
 
-        var context = _this835.openContext();
+        var context = _this871.openContext();
 
-        _this835.timespanOnly = bufferCreationInterval == null || bufferCreationInterval < 0;
+        _this871.timespanOnly = bufferCreationInterval == null || bufferCreationInterval < 0;
 
-        if (_this835.timespanOnly) {
+        if (_this871.timespanOnly) {
           var timeSpanOnlyState = {
-            subscriber: _assertThisInitialized(_this835),
+            subscriber: _assertThisInitialized(_this871),
             context: context,
             bufferTimeSpan: bufferTimeSpan
           };
 
-          _this835.add(context.closeAction = scheduler.schedule(dispatchBufferTimeSpanOnly, bufferTimeSpan, timeSpanOnlyState));
+          _this871.add(context.closeAction = scheduler.schedule(dispatchBufferTimeSpanOnly, bufferTimeSpan, timeSpanOnlyState));
         } else {
           var closeState = {
-            subscriber: _assertThisInitialized(_this835),
+            subscriber: _assertThisInitialized(_this871),
             context: context
           };
           var creationState = {
             bufferTimeSpan: bufferTimeSpan,
             bufferCreationInterval: bufferCreationInterval,
-            subscriber: _assertThisInitialized(_this835),
+            subscriber: _assertThisInitialized(_this871),
             scheduler: scheduler
           };
 
-          _this835.add(context.closeAction = scheduler.schedule(dispatchBufferClose, bufferTimeSpan, closeState));
+          _this871.add(context.closeAction = scheduler.schedule(dispatchBufferClose, bufferTimeSpan, closeState));
 
-          _this835.add(scheduler.schedule(dispatchBufferCreation, bufferCreationInterval, creationState));
+          _this871.add(scheduler.schedule(dispatchBufferCreation, bufferCreationInterval, creationState));
         }
 
-        return _this835;
+        return _this871;
       }
 
       _createClass2(BufferTimeSubscriber, [{
@@ -263820,18 +273077,18 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
       _inherits(BufferToggleSubscriber, _OuterSubscriber__WEB6);
 
       function BufferToggleSubscriber(destination, openings, closingSelector) {
-        var _this836;
+        var _this872;
 
         _classCallCheck(this, BufferToggleSubscriber);
 
-        _this836 = _possibleConstructorReturn(this, _getPrototypeOf2(BufferToggleSubscriber).call(this, destination));
-        _this836.openings = openings;
-        _this836.closingSelector = closingSelector;
-        _this836.contexts = [];
+        _this872 = _possibleConstructorReturn(this, _getPrototypeOf2(BufferToggleSubscriber).call(this, destination));
+        _this872.openings = openings;
+        _this872.closingSelector = closingSelector;
+        _this872.contexts = [];
 
-        _this836.add(Object(_util_subscribeToResult__WEBPACK_IMPORTED_MODULE_1__["subscribeToResult"])(_assertThisInitialized(_this836), openings));
+        _this872.add(Object(_util_subscribeToResult__WEBPACK_IMPORTED_MODULE_1__["subscribeToResult"])(_assertThisInitialized(_this872), openings));
 
-        return _this836;
+        return _this872;
       }
 
       _createClass2(BufferToggleSubscriber, [{
@@ -264014,17 +273271,17 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
       _inherits(BufferWhenSubscriber, _OuterSubscriber__WEB7);
 
       function BufferWhenSubscriber(destination, closingSelector) {
-        var _this837;
+        var _this873;
 
         _classCallCheck(this, BufferWhenSubscriber);
 
-        _this837 = _possibleConstructorReturn(this, _getPrototypeOf2(BufferWhenSubscriber).call(this, destination));
-        _this837.closingSelector = closingSelector;
-        _this837.subscribing = false;
+        _this873 = _possibleConstructorReturn(this, _getPrototypeOf2(BufferWhenSubscriber).call(this, destination));
+        _this873.closingSelector = closingSelector;
+        _this873.subscribing = false;
 
-        _this837.openBuffer();
+        _this873.openBuffer();
 
-        return _this837;
+        return _this873;
       }
 
       _createClass2(BufferWhenSubscriber, [{
@@ -264176,14 +273433,14 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
       _inherits(CatchSubscriber, _OuterSubscriber__WEB8);
 
       function CatchSubscriber(destination, selector, caught) {
-        var _this838;
+        var _this874;
 
         _classCallCheck(this, CatchSubscriber);
 
-        _this838 = _possibleConstructorReturn(this, _getPrototypeOf2(CatchSubscriber).call(this, destination));
-        _this838.selector = selector;
-        _this838.caught = caught;
-        return _this838;
+        _this874 = _possibleConstructorReturn(this, _getPrototypeOf2(CatchSubscriber).call(this, destination));
+        _this874.selector = selector;
+        _this874.caught = caught;
+        return _this874;
       }
 
       _createClass2(CatchSubscriber, [{
@@ -264293,8 +273550,8 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
     var none = {};
 
     function combineLatest() {
-      for (var _len69 = arguments.length, observables = new Array(_len69), _key69 = 0; _key69 < _len69; _key69++) {
-        observables[_key69] = arguments[_key69];
+      for (var _len71 = arguments.length, observables = new Array(_len71), _key70 = 0; _key70 < _len71; _key70++) {
+        observables[_key70] = arguments[_key70];
       }
 
       var project = null;
@@ -264343,8 +273600,8 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
     "./node_modules/rxjs/_esm2015/internal/observable/concat.js");
 
     function concat() {
-      for (var _len70 = arguments.length, observables = new Array(_len70), _key70 = 0; _key70 < _len70; _key70++) {
-        observables[_key70] = arguments[_key70];
+      for (var _len72 = arguments.length, observables = new Array(_len72), _key71 = 0; _key71 < _len72; _key71++) {
+        observables[_key71] = arguments[_key71];
       }
 
       return function (source) {
@@ -264518,16 +273775,16 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
       _inherits(CountSubscriber, _Subscriber__WEBPACK_9);
 
       function CountSubscriber(destination, predicate, source) {
-        var _this839;
+        var _this875;
 
         _classCallCheck(this, CountSubscriber);
 
-        _this839 = _possibleConstructorReturn(this, _getPrototypeOf2(CountSubscriber).call(this, destination));
-        _this839.predicate = predicate;
-        _this839.source = source;
-        _this839.count = 0;
-        _this839.index = 0;
-        return _this839;
+        _this875 = _possibleConstructorReturn(this, _getPrototypeOf2(CountSubscriber).call(this, destination));
+        _this875.predicate = predicate;
+        _this875.source = source;
+        _this875.count = 0;
+        _this875.index = 0;
+        return _this875;
       }
 
       _createClass2(CountSubscriber, [{
@@ -264633,15 +273890,15 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
       _inherits(DebounceSubscriber, _OuterSubscriber__WEB9);
 
       function DebounceSubscriber(destination, durationSelector) {
-        var _this840;
+        var _this876;
 
         _classCallCheck(this, DebounceSubscriber);
 
-        _this840 = _possibleConstructorReturn(this, _getPrototypeOf2(DebounceSubscriber).call(this, destination));
-        _this840.durationSelector = durationSelector;
-        _this840.hasValue = false;
-        _this840.durationSubscription = null;
-        return _this840;
+        _this876 = _possibleConstructorReturn(this, _getPrototypeOf2(DebounceSubscriber).call(this, destination));
+        _this876.durationSelector = durationSelector;
+        _this876.hasValue = false;
+        _this876.durationSubscription = null;
+        return _this876;
       }
 
       _createClass2(DebounceSubscriber, [{
@@ -264784,17 +274041,17 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
       _inherits(DebounceTimeSubscriber, _Subscriber__WEBPACK_10);
 
       function DebounceTimeSubscriber(destination, dueTime, scheduler) {
-        var _this841;
+        var _this877;
 
         _classCallCheck(this, DebounceTimeSubscriber);
 
-        _this841 = _possibleConstructorReturn(this, _getPrototypeOf2(DebounceTimeSubscriber).call(this, destination));
-        _this841.dueTime = dueTime;
-        _this841.scheduler = scheduler;
-        _this841.debouncedSubscription = null;
-        _this841.lastValue = null;
-        _this841.hasValue = false;
-        return _this841;
+        _this877 = _possibleConstructorReturn(this, _getPrototypeOf2(DebounceTimeSubscriber).call(this, destination));
+        _this877.dueTime = dueTime;
+        _this877.scheduler = scheduler;
+        _this877.debouncedSubscription = null;
+        _this877.lastValue = null;
+        _this877.hasValue = false;
+        return _this877;
       }
 
       _createClass2(DebounceTimeSubscriber, [{
@@ -264905,14 +274162,14 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
       _inherits(DefaultIfEmptySubscriber, _Subscriber__WEBPACK_11);
 
       function DefaultIfEmptySubscriber(destination, defaultValue) {
-        var _this842;
+        var _this878;
 
         _classCallCheck(this, DefaultIfEmptySubscriber);
 
-        _this842 = _possibleConstructorReturn(this, _getPrototypeOf2(DefaultIfEmptySubscriber).call(this, destination));
-        _this842.defaultValue = defaultValue;
-        _this842.isEmpty = true;
-        return _this842;
+        _this878 = _possibleConstructorReturn(this, _getPrototypeOf2(DefaultIfEmptySubscriber).call(this, destination));
+        _this878.defaultValue = defaultValue;
+        _this878.isEmpty = true;
+        return _this878;
       }
 
       _createClass2(DefaultIfEmptySubscriber, [{
@@ -265018,17 +274275,17 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
       _inherits(DelaySubscriber, _Subscriber__WEBPACK_12);
 
       function DelaySubscriber(destination, delay, scheduler) {
-        var _this843;
+        var _this879;
 
         _classCallCheck(this, DelaySubscriber);
 
-        _this843 = _possibleConstructorReturn(this, _getPrototypeOf2(DelaySubscriber).call(this, destination));
-        _this843.delay = delay;
-        _this843.scheduler = scheduler;
-        _this843.queue = [];
-        _this843.active = false;
-        _this843.errored = false;
-        return _this843;
+        _this879 = _possibleConstructorReturn(this, _getPrototypeOf2(DelaySubscriber).call(this, destination));
+        _this879.delay = delay;
+        _this879.scheduler = scheduler;
+        _this879.queue = [];
+        _this879.active = false;
+        _this879.errored = false;
+        return _this879;
       }
 
       _createClass2(DelaySubscriber, [{
@@ -265194,16 +274451,16 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
       _inherits(DelayWhenSubscriber, _OuterSubscriber__WEB10);
 
       function DelayWhenSubscriber(destination, delayDurationSelector) {
-        var _this844;
+        var _this880;
 
         _classCallCheck(this, DelayWhenSubscriber);
 
-        _this844 = _possibleConstructorReturn(this, _getPrototypeOf2(DelayWhenSubscriber).call(this, destination));
-        _this844.delayDurationSelector = delayDurationSelector;
-        _this844.completed = false;
-        _this844.delayNotifierSubscriptions = [];
-        _this844.index = 0;
-        return _this844;
+        _this880 = _possibleConstructorReturn(this, _getPrototypeOf2(DelayWhenSubscriber).call(this, destination));
+        _this880.delayDurationSelector = delayDurationSelector;
+        _this880.completed = false;
+        _this880.delayNotifierSubscriptions = [];
+        _this880.index = 0;
+        return _this880;
       }
 
       _createClass2(DelayWhenSubscriber, [{
@@ -265292,14 +274549,14 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
       _inherits(SubscriptionDelayObservable, _Observable__WEBPACK_4);
 
       function SubscriptionDelayObservable(source, subscriptionDelay) {
-        var _this845;
+        var _this881;
 
         _classCallCheck(this, SubscriptionDelayObservable);
 
-        _this845 = _possibleConstructorReturn(this, _getPrototypeOf2(SubscriptionDelayObservable).call(this));
-        _this845.source = source;
-        _this845.subscriptionDelay = subscriptionDelay;
-        return _this845;
+        _this881 = _possibleConstructorReturn(this, _getPrototypeOf2(SubscriptionDelayObservable).call(this));
+        _this881.source = source;
+        _this881.subscriptionDelay = subscriptionDelay;
+        return _this881;
       }
 
       _createClass2(SubscriptionDelayObservable, [{
@@ -265318,15 +274575,15 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
       _inherits(SubscriptionDelaySubscriber, _Subscriber__WEBPACK_13);
 
       function SubscriptionDelaySubscriber(parent, source) {
-        var _this846;
+        var _this882;
 
         _classCallCheck(this, SubscriptionDelaySubscriber);
 
-        _this846 = _possibleConstructorReturn(this, _getPrototypeOf2(SubscriptionDelaySubscriber).call(this));
-        _this846.parent = parent;
-        _this846.source = source;
-        _this846.sourceSubscribed = false;
-        return _this846;
+        _this882 = _possibleConstructorReturn(this, _getPrototypeOf2(SubscriptionDelaySubscriber).call(this));
+        _this882.parent = parent;
+        _this882.source = source;
+        _this882.sourceSubscribed = false;
+        return _this882;
       }
 
       _createClass2(SubscriptionDelaySubscriber, [{
@@ -265508,19 +274765,19 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
       _inherits(DistinctSubscriber, _OuterSubscriber__WEB11);
 
       function DistinctSubscriber(destination, keySelector, flushes) {
-        var _this847;
+        var _this883;
 
         _classCallCheck(this, DistinctSubscriber);
 
-        _this847 = _possibleConstructorReturn(this, _getPrototypeOf2(DistinctSubscriber).call(this, destination));
-        _this847.keySelector = keySelector;
-        _this847.values = new Set();
+        _this883 = _possibleConstructorReturn(this, _getPrototypeOf2(DistinctSubscriber).call(this, destination));
+        _this883.keySelector = keySelector;
+        _this883.values = new Set();
 
         if (flushes) {
-          _this847.add(Object(_util_subscribeToResult__WEBPACK_IMPORTED_MODULE_1__["subscribeToResult"])(_assertThisInitialized(_this847), flushes));
+          _this883.add(Object(_util_subscribeToResult__WEBPACK_IMPORTED_MODULE_1__["subscribeToResult"])(_assertThisInitialized(_this883), flushes));
         }
 
-        return _this847;
+        return _this883;
       }
 
       _createClass2(DistinctSubscriber, [{
@@ -265634,19 +274891,19 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
       _inherits(DistinctUntilChangedSubscriber, _Subscriber__WEBPACK_15);
 
       function DistinctUntilChangedSubscriber(destination, compare, keySelector) {
-        var _this848;
+        var _this884;
 
         _classCallCheck(this, DistinctUntilChangedSubscriber);
 
-        _this848 = _possibleConstructorReturn(this, _getPrototypeOf2(DistinctUntilChangedSubscriber).call(this, destination));
-        _this848.keySelector = keySelector;
-        _this848.hasKey = false;
+        _this884 = _possibleConstructorReturn(this, _getPrototypeOf2(DistinctUntilChangedSubscriber).call(this, destination));
+        _this884.keySelector = keySelector;
+        _this884.hasKey = false;
 
         if (typeof compare === 'function') {
-          _this848.compare = compare;
+          _this884.compare = compare;
         }
 
-        return _this848;
+        return _this884;
       }
 
       _createClass2(DistinctUntilChangedSubscriber, [{
@@ -265831,8 +275088,8 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
     "./node_modules/rxjs/_esm2015/internal/observable/of.js");
 
     function endWith() {
-      for (var _len71 = arguments.length, array = new Array(_len71), _key71 = 0; _key71 < _len71; _key71++) {
-        array[_key71] = arguments[_key71];
+      for (var _len73 = arguments.length, array = new Array(_len73), _key72 = 0; _key72 < _len73; _key72++) {
+        array[_key72] = arguments[_key72];
       }
 
       return function (source) {
@@ -265903,17 +275160,17 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
       _inherits(EverySubscriber, _Subscriber__WEBPACK_16);
 
       function EverySubscriber(destination, predicate, thisArg, source) {
-        var _this849;
+        var _this885;
 
         _classCallCheck(this, EverySubscriber);
 
-        _this849 = _possibleConstructorReturn(this, _getPrototypeOf2(EverySubscriber).call(this, destination));
-        _this849.predicate = predicate;
-        _this849.thisArg = thisArg;
-        _this849.source = source;
-        _this849.index = 0;
-        _this849.thisArg = thisArg || _assertThisInitialized(_this849);
-        return _this849;
+        _this885 = _possibleConstructorReturn(this, _getPrototypeOf2(EverySubscriber).call(this, destination));
+        _this885.predicate = predicate;
+        _this885.thisArg = thisArg;
+        _this885.source = source;
+        _this885.index = 0;
+        _this885.thisArg = thisArg || _assertThisInitialized(_this885);
+        return _this885;
       }
 
       _createClass2(EverySubscriber, [{
@@ -266013,14 +275270,14 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
       _inherits(SwitchFirstSubscriber, _OuterSubscriber__WEB12);
 
       function SwitchFirstSubscriber(destination) {
-        var _this850;
+        var _this886;
 
         _classCallCheck(this, SwitchFirstSubscriber);
 
-        _this850 = _possibleConstructorReturn(this, _getPrototypeOf2(SwitchFirstSubscriber).call(this, destination));
-        _this850.hasCompleted = false;
-        _this850.hasSubscription = false;
-        return _this850;
+        _this886 = _possibleConstructorReturn(this, _getPrototypeOf2(SwitchFirstSubscriber).call(this, destination));
+        _this886.hasCompleted = false;
+        _this886.hasSubscription = false;
+        return _this886;
       }
 
       _createClass2(SwitchFirstSubscriber, [{
@@ -266150,16 +275407,16 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
       _inherits(ExhaustMapSubscriber, _OuterSubscriber__WEB13);
 
       function ExhaustMapSubscriber(destination, project) {
-        var _this851;
+        var _this887;
 
         _classCallCheck(this, ExhaustMapSubscriber);
 
-        _this851 = _possibleConstructorReturn(this, _getPrototypeOf2(ExhaustMapSubscriber).call(this, destination));
-        _this851.project = project;
-        _this851.hasSubscription = false;
-        _this851.hasCompleted = false;
-        _this851.index = 0;
-        return _this851;
+        _this887 = _possibleConstructorReturn(this, _getPrototypeOf2(ExhaustMapSubscriber).call(this, destination));
+        _this887.project = project;
+        _this887.hasSubscription = false;
+        _this887.hasCompleted = false;
+        _this887.index = 0;
+        return _this887;
       }
 
       _createClass2(ExhaustMapSubscriber, [{
@@ -266315,23 +275572,23 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
       _inherits(ExpandSubscriber, _OuterSubscriber__WEB14);
 
       function ExpandSubscriber(destination, project, concurrent, scheduler) {
-        var _this852;
+        var _this888;
 
         _classCallCheck(this, ExpandSubscriber);
 
-        _this852 = _possibleConstructorReturn(this, _getPrototypeOf2(ExpandSubscriber).call(this, destination));
-        _this852.project = project;
-        _this852.concurrent = concurrent;
-        _this852.scheduler = scheduler;
-        _this852.index = 0;
-        _this852.active = 0;
-        _this852.hasCompleted = false;
+        _this888 = _possibleConstructorReturn(this, _getPrototypeOf2(ExpandSubscriber).call(this, destination));
+        _this888.project = project;
+        _this888.concurrent = concurrent;
+        _this888.scheduler = scheduler;
+        _this888.index = 0;
+        _this888.active = 0;
+        _this888.hasCompleted = false;
 
         if (concurrent < Number.POSITIVE_INFINITY) {
-          _this852.buffer = [];
+          _this888.buffer = [];
         }
 
-        return _this852;
+        return _this888;
       }
 
       _createClass2(ExpandSubscriber, [{
@@ -266489,15 +275746,15 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
       _inherits(FilterSubscriber, _Subscriber__WEBPACK_17);
 
       function FilterSubscriber(destination, predicate, thisArg) {
-        var _this853;
+        var _this889;
 
         _classCallCheck(this, FilterSubscriber);
 
-        _this853 = _possibleConstructorReturn(this, _getPrototypeOf2(FilterSubscriber).call(this, destination));
-        _this853.predicate = predicate;
-        _this853.thisArg = thisArg;
-        _this853.count = 0;
-        return _this853;
+        _this889 = _possibleConstructorReturn(this, _getPrototypeOf2(FilterSubscriber).call(this, destination));
+        _this889.predicate = predicate;
+        _this889.thisArg = thisArg;
+        _this889.count = 0;
+        return _this889;
       }
 
       _createClass2(FilterSubscriber, [{
@@ -266588,15 +275845,15 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
       _inherits(FinallySubscriber, _Subscriber__WEBPACK_18);
 
       function FinallySubscriber(destination, callback) {
-        var _this854;
+        var _this890;
 
         _classCallCheck(this, FinallySubscriber);
 
-        _this854 = _possibleConstructorReturn(this, _getPrototypeOf2(FinallySubscriber).call(this, destination));
+        _this890 = _possibleConstructorReturn(this, _getPrototypeOf2(FinallySubscriber).call(this, destination));
 
-        _this854.add(new _Subscription__WEBPACK_IMPORTED_MODULE_1__["Subscription"](callback));
+        _this890.add(new _Subscription__WEBPACK_IMPORTED_MODULE_1__["Subscription"](callback));
 
-        return _this854;
+        return _this890;
       }
 
       return FinallySubscriber;
@@ -266682,17 +275939,17 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
       _inherits(FindValueSubscriber, _Subscriber__WEBPACK_19);
 
       function FindValueSubscriber(destination, predicate, source, yieldIndex, thisArg) {
-        var _this855;
+        var _this891;
 
         _classCallCheck(this, FindValueSubscriber);
 
-        _this855 = _possibleConstructorReturn(this, _getPrototypeOf2(FindValueSubscriber).call(this, destination));
-        _this855.predicate = predicate;
-        _this855.source = source;
-        _this855.yieldIndex = yieldIndex;
-        _this855.thisArg = thisArg;
-        _this855.index = 0;
-        return _this855;
+        _this891 = _possibleConstructorReturn(this, _getPrototypeOf2(FindValueSubscriber).call(this, destination));
+        _this891.predicate = predicate;
+        _this891.source = source;
+        _this891.yieldIndex = yieldIndex;
+        _this891.thisArg = thisArg;
+        _this891.index = 0;
+        return _this891;
       }
 
       _createClass2(FindValueSubscriber, [{
@@ -266925,19 +276182,19 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
       _inherits(GroupBySubscriber, _Subscriber__WEBPACK_20);
 
       function GroupBySubscriber(destination, keySelector, elementSelector, durationSelector, subjectSelector) {
-        var _this856;
+        var _this892;
 
         _classCallCheck(this, GroupBySubscriber);
 
-        _this856 = _possibleConstructorReturn(this, _getPrototypeOf2(GroupBySubscriber).call(this, destination));
-        _this856.keySelector = keySelector;
-        _this856.elementSelector = elementSelector;
-        _this856.durationSelector = durationSelector;
-        _this856.subjectSelector = subjectSelector;
-        _this856.groups = null;
-        _this856.attemptedToUnsubscribe = false;
-        _this856.count = 0;
-        return _this856;
+        _this892 = _possibleConstructorReturn(this, _getPrototypeOf2(GroupBySubscriber).call(this, destination));
+        _this892.keySelector = keySelector;
+        _this892.elementSelector = elementSelector;
+        _this892.durationSelector = durationSelector;
+        _this892.subjectSelector = subjectSelector;
+        _this892.groups = null;
+        _this892.attemptedToUnsubscribe = false;
+        _this892.count = 0;
+        return _this892;
       }
 
       _createClass2(GroupBySubscriber, [{
@@ -267055,15 +276312,15 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
       _inherits(GroupDurationSubscriber, _Subscriber__WEBPACK_21);
 
       function GroupDurationSubscriber(key, group, parent) {
-        var _this857;
+        var _this893;
 
         _classCallCheck(this, GroupDurationSubscriber);
 
-        _this857 = _possibleConstructorReturn(this, _getPrototypeOf2(GroupDurationSubscriber).call(this, group));
-        _this857.key = key;
-        _this857.group = group;
-        _this857.parent = parent;
-        return _this857;
+        _this893 = _possibleConstructorReturn(this, _getPrototypeOf2(GroupDurationSubscriber).call(this, group));
+        _this893.key = key;
+        _this893.group = group;
+        _this893.parent = parent;
+        return _this893;
       }
 
       _createClass2(GroupDurationSubscriber, [{
@@ -267093,15 +276350,15 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
       _inherits(GroupedObservable, _Observable__WEBPACK_5);
 
       function GroupedObservable(key, groupSubject, refCountSubscription) {
-        var _this858;
+        var _this894;
 
         _classCallCheck(this, GroupedObservable);
 
-        _this858 = _possibleConstructorReturn(this, _getPrototypeOf2(GroupedObservable).call(this));
-        _this858.key = key;
-        _this858.groupSubject = groupSubject;
-        _this858.refCountSubscription = refCountSubscription;
-        return _this858;
+        _this894 = _possibleConstructorReturn(this, _getPrototypeOf2(GroupedObservable).call(this));
+        _this894.key = key;
+        _this894.groupSubject = groupSubject;
+        _this894.refCountSubscription = refCountSubscription;
+        return _this894;
       }
 
       _createClass2(GroupedObservable, [{
@@ -267129,14 +276386,14 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
       _inherits(InnerRefCountSubscription, _Subscription__WEBPAC3);
 
       function InnerRefCountSubscription(parent) {
-        var _this859;
+        var _this895;
 
         _classCallCheck(this, InnerRefCountSubscription);
 
-        _this859 = _possibleConstructorReturn(this, _getPrototypeOf2(InnerRefCountSubscription).call(this));
-        _this859.parent = parent;
+        _this895 = _possibleConstructorReturn(this, _getPrototypeOf2(InnerRefCountSubscription).call(this));
+        _this895.parent = parent;
         parent.count++;
-        return _this859;
+        return _this895;
       }
 
       _createClass2(InnerRefCountSubscription, [{
@@ -267460,15 +276717,15 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
       _inherits(MapSubscriber, _Subscriber__WEBPACK_24);
 
       function MapSubscriber(destination, project, thisArg) {
-        var _this860;
+        var _this896;
 
         _classCallCheck(this, MapSubscriber);
 
-        _this860 = _possibleConstructorReturn(this, _getPrototypeOf2(MapSubscriber).call(this, destination));
-        _this860.project = project;
-        _this860.count = 0;
-        _this860.thisArg = thisArg || _assertThisInitialized(_this860);
-        return _this860;
+        _this896 = _possibleConstructorReturn(this, _getPrototypeOf2(MapSubscriber).call(this, destination));
+        _this896.project = project;
+        _this896.count = 0;
+        _this896.thisArg = thisArg || _assertThisInitialized(_this896);
+        return _this896;
       }
 
       _createClass2(MapSubscriber, [{
@@ -267551,13 +276808,13 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
       _inherits(MapToSubscriber, _Subscriber__WEBPACK_25);
 
       function MapToSubscriber(destination, value) {
-        var _this861;
+        var _this897;
 
         _classCallCheck(this, MapToSubscriber);
 
-        _this861 = _possibleConstructorReturn(this, _getPrototypeOf2(MapToSubscriber).call(this, destination));
-        _this861.value = value;
-        return _this861;
+        _this897 = _possibleConstructorReturn(this, _getPrototypeOf2(MapToSubscriber).call(this, destination));
+        _this897.value = value;
+        return _this897;
       }
 
       _createClass2(MapToSubscriber, [{
@@ -267734,8 +276991,8 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
     "./node_modules/rxjs/_esm2015/internal/observable/merge.js");
 
     function merge() {
-      for (var _len72 = arguments.length, observables = new Array(_len72), _key72 = 0; _key72 < _len72; _key72++) {
-        observables[_key72] = arguments[_key72];
+      for (var _len74 = arguments.length, observables = new Array(_len74), _key73 = 0; _key73 < _len74; _key73++) {
+        observables[_key73] = arguments[_key73];
       }
 
       return function (source) {
@@ -267898,20 +277155,20 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
       _inherits(MergeMapSubscriber, _OuterSubscriber__WEB15);
 
       function MergeMapSubscriber(destination, project) {
-        var _this862;
+        var _this898;
 
         var concurrent = arguments.length > 2 && arguments[2] !== undefined ? arguments[2] : Number.POSITIVE_INFINITY;
 
         _classCallCheck(this, MergeMapSubscriber);
 
-        _this862 = _possibleConstructorReturn(this, _getPrototypeOf2(MergeMapSubscriber).call(this, destination));
-        _this862.project = project;
-        _this862.concurrent = concurrent;
-        _this862.hasCompleted = false;
-        _this862.buffer = [];
-        _this862.active = 0;
-        _this862.index = 0;
-        return _this862;
+        _this898 = _possibleConstructorReturn(this, _getPrototypeOf2(MergeMapSubscriber).call(this, destination));
+        _this898.project = project;
+        _this898.concurrent = concurrent;
+        _this898.hasCompleted = false;
+        _this898.buffer = [];
+        _this898.active = 0;
+        _this898.index = 0;
+        return _this898;
       }
 
       _createClass2(MergeMapSubscriber, [{
@@ -268118,20 +277375,20 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
       _inherits(MergeScanSubscriber, _OuterSubscriber__WEB16);
 
       function MergeScanSubscriber(destination, accumulator, acc, concurrent) {
-        var _this863;
+        var _this899;
 
         _classCallCheck(this, MergeScanSubscriber);
 
-        _this863 = _possibleConstructorReturn(this, _getPrototypeOf2(MergeScanSubscriber).call(this, destination));
-        _this863.accumulator = accumulator;
-        _this863.acc = acc;
-        _this863.concurrent = concurrent;
-        _this863.hasValue = false;
-        _this863.hasCompleted = false;
-        _this863.buffer = [];
-        _this863.active = 0;
-        _this863.index = 0;
-        return _this863;
+        _this899 = _possibleConstructorReturn(this, _getPrototypeOf2(MergeScanSubscriber).call(this, destination));
+        _this899.accumulator = accumulator;
+        _this899.acc = acc;
+        _this899.concurrent = concurrent;
+        _this899.hasValue = false;
+        _this899.hasCompleted = false;
+        _this899.buffer = [];
+        _this899.active = 0;
+        _this899.index = 0;
+        return _this899;
       }
 
       _createClass2(MergeScanSubscriber, [{
@@ -268421,16 +277678,16 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
       _inherits(ObserveOnSubscriber, _Subscriber__WEBPACK_27);
 
       function ObserveOnSubscriber(destination, scheduler) {
-        var _this864;
+        var _this900;
 
         var delay = arguments.length > 2 && arguments[2] !== undefined ? arguments[2] : 0;
 
         _classCallCheck(this, ObserveOnSubscriber);
 
-        _this864 = _possibleConstructorReturn(this, _getPrototypeOf2(ObserveOnSubscriber).call(this, destination));
-        _this864.scheduler = scheduler;
-        _this864.delay = delay;
-        return _this864;
+        _this900 = _possibleConstructorReturn(this, _getPrototypeOf2(ObserveOnSubscriber).call(this, destination));
+        _this900.scheduler = scheduler;
+        _this900.delay = delay;
+        return _this900;
       }
 
       _createClass2(ObserveOnSubscriber, [{
@@ -268537,8 +277794,8 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
     "./node_modules/rxjs/_esm2015/internal/util/subscribeToResult.js");
 
     function onErrorResumeNext() {
-      for (var _len73 = arguments.length, nextSources = new Array(_len73), _key73 = 0; _key73 < _len73; _key73++) {
-        nextSources[_key73] = arguments[_key73];
+      for (var _len75 = arguments.length, nextSources = new Array(_len75), _key74 = 0; _key74 < _len75; _key74++) {
+        nextSources[_key74] = arguments[_key74];
       }
 
       if (nextSources.length === 1 && Object(_util_isArray__WEBPACK_IMPORTED_MODULE_1__["isArray"])(nextSources[0])) {
@@ -268551,8 +277808,8 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
     }
 
     function onErrorResumeNextStatic() {
-      for (var _len74 = arguments.length, nextSources = new Array(_len74), _key74 = 0; _key74 < _len74; _key74++) {
-        nextSources[_key74] = arguments[_key74];
+      for (var _len76 = arguments.length, nextSources = new Array(_len76), _key75 = 0; _key75 < _len76; _key75++) {
+        nextSources[_key75] = arguments[_key75];
       }
 
       var source = null;
@@ -268590,14 +277847,14 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
       _inherits(OnErrorResumeNextSubscriber, _OuterSubscriber__WEB17);
 
       function OnErrorResumeNextSubscriber(destination, nextSources) {
-        var _this865;
+        var _this901;
 
         _classCallCheck(this, OnErrorResumeNextSubscriber);
 
-        _this865 = _possibleConstructorReturn(this, _getPrototypeOf2(OnErrorResumeNextSubscriber).call(this, destination));
-        _this865.destination = destination;
-        _this865.nextSources = nextSources;
-        return _this865;
+        _this901 = _possibleConstructorReturn(this, _getPrototypeOf2(OnErrorResumeNextSubscriber).call(this, destination));
+        _this901.destination = destination;
+        _this901.nextSources = nextSources;
+        return _this901;
       }
 
       _createClass2(OnErrorResumeNextSubscriber, [{
@@ -268700,13 +277957,13 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
       _inherits(PairwiseSubscriber, _Subscriber__WEBPACK_28);
 
       function PairwiseSubscriber(destination) {
-        var _this866;
+        var _this902;
 
         _classCallCheck(this, PairwiseSubscriber);
 
-        _this866 = _possibleConstructorReturn(this, _getPrototypeOf2(PairwiseSubscriber).call(this, destination));
-        _this866.hasPrev = false;
-        return _this866;
+        _this902 = _possibleConstructorReturn(this, _getPrototypeOf2(PairwiseSubscriber).call(this, destination));
+        _this902.hasPrev = false;
+        return _this902;
       }
 
       _createClass2(PairwiseSubscriber, [{
@@ -268804,8 +278061,8 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
     "./node_modules/rxjs/_esm2015/internal/operators/map.js");
 
     function pluck() {
-      for (var _len75 = arguments.length, properties = new Array(_len75), _key75 = 0; _key75 < _len75; _key75++) {
-        properties[_key75] = arguments[_key75];
+      for (var _len77 = arguments.length, properties = new Array(_len77), _key76 = 0; _key76 < _len77; _key76++) {
+        properties[_key76] = arguments[_key76];
       }
 
       var length = properties.length;
@@ -269052,8 +278309,8 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
     "./node_modules/rxjs/_esm2015/internal/observable/race.js");
 
     function race() {
-      for (var _len76 = arguments.length, observables = new Array(_len76), _key76 = 0; _key76 < _len76; _key76++) {
-        observables[_key76] = arguments[_key76];
+      for (var _len78 = arguments.length, observables = new Array(_len78), _key77 = 0; _key77 < _len78; _key77++) {
+        observables[_key77] = arguments[_key77];
       }
 
       return function raceOperatorFunction(source) {
@@ -269197,13 +278454,13 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
       _inherits(RefCountSubscriber, _Subscriber__WEBPACK_29);
 
       function RefCountSubscriber(destination, connectable) {
-        var _this867;
+        var _this903;
 
         _classCallCheck(this, RefCountSubscriber);
 
-        _this867 = _possibleConstructorReturn(this, _getPrototypeOf2(RefCountSubscriber).call(this, destination));
-        _this867.connectable = connectable;
-        return _this867;
+        _this903 = _possibleConstructorReturn(this, _getPrototypeOf2(RefCountSubscriber).call(this, destination));
+        _this903.connectable = connectable;
+        return _this903;
       }
 
       _createClass2(RefCountSubscriber, [{
@@ -269319,14 +278576,14 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
       _inherits(RepeatSubscriber, _Subscriber__WEBPACK_30);
 
       function RepeatSubscriber(destination, count, source) {
-        var _this868;
+        var _this904;
 
         _classCallCheck(this, RepeatSubscriber);
 
-        _this868 = _possibleConstructorReturn(this, _getPrototypeOf2(RepeatSubscriber).call(this, destination));
-        _this868.count = count;
-        _this868.source = source;
-        return _this868;
+        _this904 = _possibleConstructorReturn(this, _getPrototypeOf2(RepeatSubscriber).call(this, destination));
+        _this904.count = count;
+        _this904.source = source;
+        return _this904;
       }
 
       _createClass2(RepeatSubscriber, [{
@@ -269423,15 +278680,15 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
       _inherits(RepeatWhenSubscriber, _OuterSubscriber__WEB18);
 
       function RepeatWhenSubscriber(destination, notifier, source) {
-        var _this869;
+        var _this905;
 
         _classCallCheck(this, RepeatWhenSubscriber);
 
-        _this869 = _possibleConstructorReturn(this, _getPrototypeOf2(RepeatWhenSubscriber).call(this, destination));
-        _this869.notifier = notifier;
-        _this869.source = source;
-        _this869.sourceIsBeingSubscribedTo = true;
-        return _this869;
+        _this905 = _possibleConstructorReturn(this, _getPrototypeOf2(RepeatWhenSubscriber).call(this, destination));
+        _this905.notifier = notifier;
+        _this905.source = source;
+        _this905.sourceIsBeingSubscribedTo = true;
+        return _this905;
       }
 
       _createClass2(RepeatWhenSubscriber, [{
@@ -269579,14 +278836,14 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
       _inherits(RetrySubscriber, _Subscriber__WEBPACK_31);
 
       function RetrySubscriber(destination, count, source) {
-        var _this870;
+        var _this906;
 
         _classCallCheck(this, RetrySubscriber);
 
-        _this870 = _possibleConstructorReturn(this, _getPrototypeOf2(RetrySubscriber).call(this, destination));
-        _this870.count = count;
-        _this870.source = source;
-        return _this870;
+        _this906 = _possibleConstructorReturn(this, _getPrototypeOf2(RetrySubscriber).call(this, destination));
+        _this906.count = count;
+        _this906.source = source;
+        return _this906;
       }
 
       _createClass2(RetrySubscriber, [{
@@ -269684,14 +278941,14 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
       _inherits(RetryWhenSubscriber, _OuterSubscriber__WEB19);
 
       function RetryWhenSubscriber(destination, notifier, source) {
-        var _this871;
+        var _this907;
 
         _classCallCheck(this, RetryWhenSubscriber);
 
-        _this871 = _possibleConstructorReturn(this, _getPrototypeOf2(RetryWhenSubscriber).call(this, destination));
-        _this871.notifier = notifier;
-        _this871.source = source;
-        return _this871;
+        _this907 = _possibleConstructorReturn(this, _getPrototypeOf2(RetryWhenSubscriber).call(this, destination));
+        _this907.notifier = notifier;
+        _this907.source = source;
+        return _this907;
       }
 
       _createClass2(RetryWhenSubscriber, [{
@@ -269830,13 +279087,13 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
       _inherits(SampleSubscriber, _OuterSubscriber__WEB20);
 
       function SampleSubscriber() {
-        var _this872;
+        var _this908;
 
         _classCallCheck(this, SampleSubscriber);
 
-        _this872 = _possibleConstructorReturn(this, _getPrototypeOf2(SampleSubscriber).apply(this, arguments));
-        _this872.hasValue = false;
-        return _this872;
+        _this908 = _possibleConstructorReturn(this, _getPrototypeOf2(SampleSubscriber).apply(this, arguments));
+        _this908.hasValue = false;
+        return _this908;
       }
 
       _createClass2(SampleSubscriber, [{
@@ -269937,21 +279194,21 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
       _inherits(SampleTimeSubscriber, _Subscriber__WEBPACK_32);
 
       function SampleTimeSubscriber(destination, period, scheduler) {
-        var _this873;
+        var _this909;
 
         _classCallCheck(this, SampleTimeSubscriber);
 
-        _this873 = _possibleConstructorReturn(this, _getPrototypeOf2(SampleTimeSubscriber).call(this, destination));
-        _this873.period = period;
-        _this873.scheduler = scheduler;
-        _this873.hasValue = false;
+        _this909 = _possibleConstructorReturn(this, _getPrototypeOf2(SampleTimeSubscriber).call(this, destination));
+        _this909.period = period;
+        _this909.scheduler = scheduler;
+        _this909.hasValue = false;
 
-        _this873.add(scheduler.schedule(dispatchNotification, period, {
-          subscriber: _assertThisInitialized(_this873),
+        _this909.add(scheduler.schedule(dispatchNotification, period, {
+          subscriber: _assertThisInitialized(_this909),
           period: period
         }));
 
-        return _this873;
+        return _this909;
       }
 
       _createClass2(SampleTimeSubscriber, [{
@@ -270051,16 +279308,16 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
       _inherits(ScanSubscriber, _Subscriber__WEBPACK_33);
 
       function ScanSubscriber(destination, accumulator, _seed, hasSeed) {
-        var _this874;
+        var _this910;
 
         _classCallCheck(this, ScanSubscriber);
 
-        _this874 = _possibleConstructorReturn(this, _getPrototypeOf2(ScanSubscriber).call(this, destination));
-        _this874.accumulator = accumulator;
-        _this874._seed = _seed;
-        _this874.hasSeed = hasSeed;
-        _this874.index = 0;
-        return _this874;
+        _this910 = _possibleConstructorReturn(this, _getPrototypeOf2(ScanSubscriber).call(this, destination));
+        _this910.accumulator = accumulator;
+        _this910._seed = _seed;
+        _this910.hasSeed = hasSeed;
+        _this910.index = 0;
+        return _this910;
       }
 
       _createClass2(ScanSubscriber, [{
@@ -270176,20 +279433,20 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
       _inherits(SequenceEqualSubscriber, _Subscriber__WEBPACK_34);
 
       function SequenceEqualSubscriber(destination, compareTo, comparator) {
-        var _this875;
+        var _this911;
 
         _classCallCheck(this, SequenceEqualSubscriber);
 
-        _this875 = _possibleConstructorReturn(this, _getPrototypeOf2(SequenceEqualSubscriber).call(this, destination));
-        _this875.compareTo = compareTo;
-        _this875.comparator = comparator;
-        _this875._a = [];
-        _this875._b = [];
-        _this875._oneComplete = false;
+        _this911 = _possibleConstructorReturn(this, _getPrototypeOf2(SequenceEqualSubscriber).call(this, destination));
+        _this911.compareTo = compareTo;
+        _this911.comparator = comparator;
+        _this911._a = [];
+        _this911._b = [];
+        _this911._oneComplete = false;
 
-        _this875.destination.add(compareTo.subscribe(new SequenceEqualCompareToSubscriber(destination, _assertThisInitialized(_this875))));
+        _this911.destination.add(compareTo.subscribe(new SequenceEqualCompareToSubscriber(destination, _assertThisInitialized(_this911))));
 
-        return _this875;
+        return _this911;
       }
 
       _createClass2(SequenceEqualSubscriber, [{
@@ -270277,13 +279534,13 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
       _inherits(SequenceEqualCompareToSubscriber, _Subscriber__WEBPACK_35);
 
       function SequenceEqualCompareToSubscriber(destination, parent) {
-        var _this876;
+        var _this912;
 
         _classCallCheck(this, SequenceEqualCompareToSubscriber);
 
-        _this876 = _possibleConstructorReturn(this, _getPrototypeOf2(SequenceEqualCompareToSubscriber).call(this, destination));
-        _this876.parent = parent;
-        return _this876;
+        _this912 = _possibleConstructorReturn(this, _getPrototypeOf2(SequenceEqualCompareToSubscriber).call(this, destination));
+        _this912.parent = parent;
+        return _this912;
       }
 
       _createClass2(SequenceEqualCompareToSubscriber, [{
@@ -270409,13 +279666,13 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
       };
     }
 
-    function shareReplayOperator(_ref105) {
-      var _ref105$bufferSize = _ref105.bufferSize,
-          bufferSize = _ref105$bufferSize === void 0 ? Number.POSITIVE_INFINITY : _ref105$bufferSize,
-          _ref105$windowTime = _ref105.windowTime,
-          windowTime = _ref105$windowTime === void 0 ? Number.POSITIVE_INFINITY : _ref105$windowTime,
-          useRefCount = _ref105.refCount,
-          scheduler = _ref105.scheduler;
+    function shareReplayOperator(_ref107) {
+      var _ref107$bufferSize = _ref107.bufferSize,
+          bufferSize = _ref107$bufferSize === void 0 ? Number.POSITIVE_INFINITY : _ref107$bufferSize,
+          _ref107$windowTime = _ref107.windowTime,
+          windowTime = _ref107$windowTime === void 0 ? Number.POSITIVE_INFINITY : _ref107$windowTime,
+          useRefCount = _ref107.refCount,
+          scheduler = _ref107.scheduler;
       var subject;
       var refCount = 0;
       var subscription;
@@ -270524,16 +279781,16 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
       _inherits(SingleSubscriber, _Subscriber__WEBPACK_36);
 
       function SingleSubscriber(destination, predicate, source) {
-        var _this877;
+        var _this913;
 
         _classCallCheck(this, SingleSubscriber);
 
-        _this877 = _possibleConstructorReturn(this, _getPrototypeOf2(SingleSubscriber).call(this, destination));
-        _this877.predicate = predicate;
-        _this877.source = source;
-        _this877.seenValue = false;
-        _this877.index = 0;
-        return _this877;
+        _this913 = _possibleConstructorReturn(this, _getPrototypeOf2(SingleSubscriber).call(this, destination));
+        _this913.predicate = predicate;
+        _this913.source = source;
+        _this913.seenValue = false;
+        _this913.index = 0;
+        return _this913;
       }
 
       _createClass2(SingleSubscriber, [{
@@ -270646,14 +279903,14 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
       _inherits(SkipSubscriber, _Subscriber__WEBPACK_37);
 
       function SkipSubscriber(destination, total) {
-        var _this878;
+        var _this914;
 
         _classCallCheck(this, SkipSubscriber);
 
-        _this878 = _possibleConstructorReturn(this, _getPrototypeOf2(SkipSubscriber).call(this, destination));
-        _this878.total = total;
-        _this878.count = 0;
-        return _this878;
+        _this914 = _possibleConstructorReturn(this, _getPrototypeOf2(SkipSubscriber).call(this, destination));
+        _this914.total = total;
+        _this914.count = 0;
+        return _this914;
       }
 
       _createClass2(SkipSubscriber, [{
@@ -270743,15 +280000,15 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
       _inherits(SkipLastSubscriber, _Subscriber__WEBPACK_38);
 
       function SkipLastSubscriber(destination, _skipCount) {
-        var _this879;
+        var _this915;
 
         _classCallCheck(this, SkipLastSubscriber);
 
-        _this879 = _possibleConstructorReturn(this, _getPrototypeOf2(SkipLastSubscriber).call(this, destination));
-        _this879._skipCount = _skipCount;
-        _this879._count = 0;
-        _this879._ring = new Array(_skipCount);
-        return _this879;
+        _this915 = _possibleConstructorReturn(this, _getPrototypeOf2(SkipLastSubscriber).call(this, destination));
+        _this915._skipCount = _skipCount;
+        _this915._count = 0;
+        _this915._ring = new Array(_skipCount);
+        return _this915;
       }
 
       _createClass2(SkipLastSubscriber, [{
@@ -270848,19 +280105,19 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
       _inherits(SkipUntilSubscriber, _OuterSubscriber__WEB21);
 
       function SkipUntilSubscriber(destination, notifier) {
-        var _this880;
+        var _this916;
 
         _classCallCheck(this, SkipUntilSubscriber);
 
-        _this880 = _possibleConstructorReturn(this, _getPrototypeOf2(SkipUntilSubscriber).call(this, destination));
-        _this880.hasValue = false;
-        var innerSubscriber = new _InnerSubscriber__WEBPACK_IMPORTED_MODULE_1__["InnerSubscriber"](_assertThisInitialized(_this880), undefined, undefined);
+        _this916 = _possibleConstructorReturn(this, _getPrototypeOf2(SkipUntilSubscriber).call(this, destination));
+        _this916.hasValue = false;
+        var innerSubscriber = new _InnerSubscriber__WEBPACK_IMPORTED_MODULE_1__["InnerSubscriber"](_assertThisInitialized(_this916), undefined, undefined);
 
-        _this880.add(innerSubscriber);
+        _this916.add(innerSubscriber);
 
-        _this880.innerSubscription = innerSubscriber;
-        Object(_util_subscribeToResult__WEBPACK_IMPORTED_MODULE_2__["subscribeToResult"])(_assertThisInitialized(_this880), notifier, undefined, undefined, innerSubscriber);
-        return _this880;
+        _this916.innerSubscription = innerSubscriber;
+        Object(_util_subscribeToResult__WEBPACK_IMPORTED_MODULE_2__["subscribeToResult"])(_assertThisInitialized(_this916), notifier, undefined, undefined, innerSubscriber);
+        return _this916;
       }
 
       _createClass2(SkipUntilSubscriber, [{
@@ -270948,15 +280205,15 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
       _inherits(SkipWhileSubscriber, _Subscriber__WEBPACK_39);
 
       function SkipWhileSubscriber(destination, predicate) {
-        var _this881;
+        var _this917;
 
         _classCallCheck(this, SkipWhileSubscriber);
 
-        _this881 = _possibleConstructorReturn(this, _getPrototypeOf2(SkipWhileSubscriber).call(this, destination));
-        _this881.predicate = predicate;
-        _this881.skipping = true;
-        _this881.index = 0;
-        return _this881;
+        _this917 = _possibleConstructorReturn(this, _getPrototypeOf2(SkipWhileSubscriber).call(this, destination));
+        _this917.predicate = predicate;
+        _this917.skipping = true;
+        _this917.index = 0;
+        return _this917;
       }
 
       _createClass2(SkipWhileSubscriber, [{
@@ -271024,8 +280281,8 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
     "./node_modules/rxjs/_esm2015/internal/util/isScheduler.js");
 
     function startWith() {
-      for (var _len77 = arguments.length, array = new Array(_len77), _key77 = 0; _key77 < _len77; _key77++) {
-        array[_key77] = arguments[_key77];
+      for (var _len79 = arguments.length, array = new Array(_len79), _key78 = 0; _key78 < _len79; _key78++) {
+        array[_key78] = arguments[_key78];
       }
 
       var scheduler = array[array.length - 1];
@@ -271234,14 +280491,14 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
       _inherits(SwitchMapSubscriber, _OuterSubscriber__WEB22);
 
       function SwitchMapSubscriber(destination, project) {
-        var _this882;
+        var _this918;
 
         _classCallCheck(this, SwitchMapSubscriber);
 
-        _this882 = _possibleConstructorReturn(this, _getPrototypeOf2(SwitchMapSubscriber).call(this, destination));
-        _this882.project = project;
-        _this882.index = 0;
-        return _this882;
+        _this918 = _possibleConstructorReturn(this, _getPrototypeOf2(SwitchMapSubscriber).call(this, destination));
+        _this918.project = project;
+        _this918.index = 0;
+        return _this918;
       }
 
       _createClass2(SwitchMapSubscriber, [{
@@ -271429,14 +280686,14 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
       _inherits(TakeSubscriber, _Subscriber__WEBPACK_40);
 
       function TakeSubscriber(destination, total) {
-        var _this883;
+        var _this919;
 
         _classCallCheck(this, TakeSubscriber);
 
-        _this883 = _possibleConstructorReturn(this, _getPrototypeOf2(TakeSubscriber).call(this, destination));
-        _this883.total = total;
-        _this883.count = 0;
-        return _this883;
+        _this919 = _possibleConstructorReturn(this, _getPrototypeOf2(TakeSubscriber).call(this, destination));
+        _this919.total = total;
+        _this919.count = 0;
+        return _this919;
       }
 
       _createClass2(TakeSubscriber, [{
@@ -271540,15 +280797,15 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
       _inherits(TakeLastSubscriber, _Subscriber__WEBPACK_41);
 
       function TakeLastSubscriber(destination, total) {
-        var _this884;
+        var _this920;
 
         _classCallCheck(this, TakeLastSubscriber);
 
-        _this884 = _possibleConstructorReturn(this, _getPrototypeOf2(TakeLastSubscriber).call(this, destination));
-        _this884.total = total;
-        _this884.ring = new Array();
-        _this884.count = 0;
-        return _this884;
+        _this920 = _possibleConstructorReturn(this, _getPrototypeOf2(TakeLastSubscriber).call(this, destination));
+        _this920.total = total;
+        _this920.ring = new Array();
+        _this920.count = 0;
+        return _this920;
       }
 
       _createClass2(TakeLastSubscriber, [{
@@ -271663,13 +280920,13 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
       _inherits(TakeUntilSubscriber, _OuterSubscriber__WEB23);
 
       function TakeUntilSubscriber(destination) {
-        var _this885;
+        var _this921;
 
         _classCallCheck(this, TakeUntilSubscriber);
 
-        _this885 = _possibleConstructorReturn(this, _getPrototypeOf2(TakeUntilSubscriber).call(this, destination));
-        _this885.seenValue = false;
-        return _this885;
+        _this921 = _possibleConstructorReturn(this, _getPrototypeOf2(TakeUntilSubscriber).call(this, destination));
+        _this921.seenValue = false;
+        return _this921;
       }
 
       _createClass2(TakeUntilSubscriber, [{
@@ -271749,15 +281006,15 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
       _inherits(TakeWhileSubscriber, _Subscriber__WEBPACK_42);
 
       function TakeWhileSubscriber(destination, predicate, inclusive) {
-        var _this886;
+        var _this922;
 
         _classCallCheck(this, TakeWhileSubscriber);
 
-        _this886 = _possibleConstructorReturn(this, _getPrototypeOf2(TakeWhileSubscriber).call(this, destination));
-        _this886.predicate = predicate;
-        _this886.inclusive = inclusive;
-        _this886.index = 0;
-        return _this886;
+        _this922 = _possibleConstructorReturn(this, _getPrototypeOf2(TakeWhileSubscriber).call(this, destination));
+        _this922.predicate = predicate;
+        _this922.inclusive = inclusive;
+        _this922.index = 0;
+        return _this922;
       }
 
       _createClass2(TakeWhileSubscriber, [{
@@ -271870,28 +281127,28 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
       _inherits(TapSubscriber, _Subscriber__WEBPACK_43);
 
       function TapSubscriber(destination, observerOrNext, error, complete) {
-        var _this887;
+        var _this923;
 
         _classCallCheck(this, TapSubscriber);
 
-        _this887 = _possibleConstructorReturn(this, _getPrototypeOf2(TapSubscriber).call(this, destination));
-        _this887._tapNext = _util_noop__WEBPACK_IMPORTED_MODULE_1__["noop"];
-        _this887._tapError = _util_noop__WEBPACK_IMPORTED_MODULE_1__["noop"];
-        _this887._tapComplete = _util_noop__WEBPACK_IMPORTED_MODULE_1__["noop"];
-        _this887._tapError = error || _util_noop__WEBPACK_IMPORTED_MODULE_1__["noop"];
-        _this887._tapComplete = complete || _util_noop__WEBPACK_IMPORTED_MODULE_1__["noop"];
+        _this923 = _possibleConstructorReturn(this, _getPrototypeOf2(TapSubscriber).call(this, destination));
+        _this923._tapNext = _util_noop__WEBPACK_IMPORTED_MODULE_1__["noop"];
+        _this923._tapError = _util_noop__WEBPACK_IMPORTED_MODULE_1__["noop"];
+        _this923._tapComplete = _util_noop__WEBPACK_IMPORTED_MODULE_1__["noop"];
+        _this923._tapError = error || _util_noop__WEBPACK_IMPORTED_MODULE_1__["noop"];
+        _this923._tapComplete = complete || _util_noop__WEBPACK_IMPORTED_MODULE_1__["noop"];
 
         if (Object(_util_isFunction__WEBPACK_IMPORTED_MODULE_2__["isFunction"])(observerOrNext)) {
-          _this887._context = _assertThisInitialized(_this887);
-          _this887._tapNext = observerOrNext;
+          _this923._context = _assertThisInitialized(_this923);
+          _this923._tapNext = observerOrNext;
         } else if (observerOrNext) {
-          _this887._context = observerOrNext;
-          _this887._tapNext = observerOrNext.next || _util_noop__WEBPACK_IMPORTED_MODULE_1__["noop"];
-          _this887._tapError = observerOrNext.error || _util_noop__WEBPACK_IMPORTED_MODULE_1__["noop"];
-          _this887._tapComplete = observerOrNext.complete || _util_noop__WEBPACK_IMPORTED_MODULE_1__["noop"];
+          _this923._context = observerOrNext;
+          _this923._tapNext = observerOrNext.next || _util_noop__WEBPACK_IMPORTED_MODULE_1__["noop"];
+          _this923._tapError = observerOrNext.error || _util_noop__WEBPACK_IMPORTED_MODULE_1__["noop"];
+          _this923._tapComplete = observerOrNext.complete || _util_noop__WEBPACK_IMPORTED_MODULE_1__["noop"];
         }
 
-        return _this887;
+        return _this923;
       }
 
       _createClass2(TapSubscriber, [{
@@ -272016,17 +281273,17 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
       _inherits(ThrottleSubscriber, _OuterSubscriber__WEB24);
 
       function ThrottleSubscriber(destination, durationSelector, _leading, _trailing) {
-        var _this888;
+        var _this924;
 
         _classCallCheck(this, ThrottleSubscriber);
 
-        _this888 = _possibleConstructorReturn(this, _getPrototypeOf2(ThrottleSubscriber).call(this, destination));
-        _this888.destination = destination;
-        _this888.durationSelector = durationSelector;
-        _this888._leading = _leading;
-        _this888._trailing = _trailing;
-        _this888._hasValue = false;
-        return _this888;
+        _this924 = _possibleConstructorReturn(this, _getPrototypeOf2(ThrottleSubscriber).call(this, destination));
+        _this924.destination = destination;
+        _this924.durationSelector = durationSelector;
+        _this924._leading = _leading;
+        _this924._trailing = _trailing;
+        _this924._hasValue = false;
+        return _this924;
       }
 
       _createClass2(ThrottleSubscriber, [{
@@ -272185,18 +281442,18 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
       _inherits(ThrottleTimeSubscriber, _Subscriber__WEBPACK_44);
 
       function ThrottleTimeSubscriber(destination, duration, scheduler, leading, trailing) {
-        var _this889;
+        var _this925;
 
         _classCallCheck(this, ThrottleTimeSubscriber);
 
-        _this889 = _possibleConstructorReturn(this, _getPrototypeOf2(ThrottleTimeSubscriber).call(this, destination));
-        _this889.duration = duration;
-        _this889.scheduler = scheduler;
-        _this889.leading = leading;
-        _this889.trailing = trailing;
-        _this889._hasTrailingValue = false;
-        _this889._trailingValue = null;
-        return _this889;
+        _this925 = _possibleConstructorReturn(this, _getPrototypeOf2(ThrottleTimeSubscriber).call(this, destination));
+        _this925.duration = duration;
+        _this925.scheduler = scheduler;
+        _this925.leading = leading;
+        _this925.trailing = trailing;
+        _this925._hasTrailingValue = false;
+        _this925._trailingValue = null;
+        return _this925;
       }
 
       _createClass2(ThrottleTimeSubscriber, [{
@@ -272325,14 +281582,14 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
       _inherits(ThrowIfEmptySubscriber, _Subscriber__WEBPACK_45);
 
       function ThrowIfEmptySubscriber(destination, errorFactory) {
-        var _this890;
+        var _this926;
 
         _classCallCheck(this, ThrowIfEmptySubscriber);
 
-        _this890 = _possibleConstructorReturn(this, _getPrototypeOf2(ThrowIfEmptySubscriber).call(this, destination));
-        _this890.errorFactory = errorFactory;
-        _this890.hasValue = false;
-        return _this890;
+        _this926 = _possibleConstructorReturn(this, _getPrototypeOf2(ThrowIfEmptySubscriber).call(this, destination));
+        _this926.errorFactory = errorFactory;
+        _this926.hasValue = false;
+        return _this926;
       }
 
       _createClass2(ThrowIfEmptySubscriber, [{
@@ -272425,8 +281682,8 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
       var scheduler = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : _scheduler_async__WEBPACK_IMPORTED_MODULE_0__["async"];
       return function (source) {
         return Object(_observable_defer__WEBPACK_IMPORTED_MODULE_2__["defer"])(function () {
-          return source.pipe(Object(_scan__WEBPACK_IMPORTED_MODULE_1__["scan"])(function (_ref106, value) {
-            var current = _ref106.current;
+          return source.pipe(Object(_scan__WEBPACK_IMPORTED_MODULE_1__["scan"])(function (_ref108, value) {
+            var current = _ref108.current;
             return {
               value: value,
               current: scheduler.now(),
@@ -272436,10 +281693,10 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
             current: scheduler.now(),
             value: undefined,
             last: undefined
-          }), Object(_map__WEBPACK_IMPORTED_MODULE_3__["map"])(function (_ref107) {
-            var current = _ref107.current,
-                last = _ref107.last,
-                value = _ref107.value;
+          }), Object(_map__WEBPACK_IMPORTED_MODULE_3__["map"])(function (_ref109) {
+            var current = _ref109.current,
+                last = _ref109.last,
+                value = _ref109.value;
             return new TimeInterval(value, current - last);
           }));
         });
@@ -272591,20 +281848,20 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
       _inherits(TimeoutWithSubscriber, _OuterSubscriber__WEB25);
 
       function TimeoutWithSubscriber(destination, absoluteTimeout, waitFor, withObservable, scheduler) {
-        var _this891;
+        var _this927;
 
         _classCallCheck(this, TimeoutWithSubscriber);
 
-        _this891 = _possibleConstructorReturn(this, _getPrototypeOf2(TimeoutWithSubscriber).call(this, destination));
-        _this891.absoluteTimeout = absoluteTimeout;
-        _this891.waitFor = waitFor;
-        _this891.withObservable = withObservable;
-        _this891.scheduler = scheduler;
-        _this891.action = null;
+        _this927 = _possibleConstructorReturn(this, _getPrototypeOf2(TimeoutWithSubscriber).call(this, destination));
+        _this927.absoluteTimeout = absoluteTimeout;
+        _this927.waitFor = waitFor;
+        _this927.withObservable = withObservable;
+        _this927.scheduler = scheduler;
+        _this927.action = null;
 
-        _this891.scheduleTimeout();
+        _this927.scheduleTimeout();
 
-        return _this891;
+        return _this927;
       }
 
       _createClass2(TimeoutWithSubscriber, [{
@@ -272827,14 +282084,14 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
       _inherits(WindowSubscriber, _OuterSubscriber__WEB26);
 
       function WindowSubscriber(destination) {
-        var _this892;
+        var _this928;
 
         _classCallCheck(this, WindowSubscriber);
 
-        _this892 = _possibleConstructorReturn(this, _getPrototypeOf2(WindowSubscriber).call(this, destination));
-        _this892.window = new _Subject__WEBPACK_IMPORTED_MODULE_0__["Subject"]();
-        destination.next(_this892.window);
-        return _this892;
+        _this928 = _possibleConstructorReturn(this, _getPrototypeOf2(WindowSubscriber).call(this, destination));
+        _this928.window = new _Subject__WEBPACK_IMPORTED_MODULE_0__["Subject"]();
+        destination.next(_this928.window);
+        return _this928;
       }
 
       _createClass2(WindowSubscriber, [{
@@ -272961,18 +282218,18 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
       _inherits(WindowCountSubscriber, _Subscriber__WEBPACK_46);
 
       function WindowCountSubscriber(destination, windowSize, startWindowEvery) {
-        var _this893;
+        var _this929;
 
         _classCallCheck(this, WindowCountSubscriber);
 
-        _this893 = _possibleConstructorReturn(this, _getPrototypeOf2(WindowCountSubscriber).call(this, destination));
-        _this893.destination = destination;
-        _this893.windowSize = windowSize;
-        _this893.startWindowEvery = startWindowEvery;
-        _this893.windows = [new _Subject__WEBPACK_IMPORTED_MODULE_1__["Subject"]()];
-        _this893.count = 0;
-        destination.next(_this893.windows[0]);
-        return _this893;
+        _this929 = _possibleConstructorReturn(this, _getPrototypeOf2(WindowCountSubscriber).call(this, destination));
+        _this929.destination = destination;
+        _this929.windowSize = windowSize;
+        _this929.startWindowEvery = startWindowEvery;
+        _this929.windows = [new _Subject__WEBPACK_IMPORTED_MODULE_1__["Subject"]()];
+        _this929.count = 0;
+        destination.next(_this929.windows[0]);
+        return _this929;
       }
 
       _createClass2(WindowCountSubscriber, [{
@@ -273146,13 +282403,13 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
       _inherits(CountedSubject, _Subject__WEBPACK_IMP5);
 
       function CountedSubject() {
-        var _this894;
+        var _this930;
 
         _classCallCheck(this, CountedSubject);
 
-        _this894 = _possibleConstructorReturn(this, _getPrototypeOf2(CountedSubject).apply(this, arguments));
-        _this894._numberOfNextedValues = 0;
-        return _this894;
+        _this930 = _possibleConstructorReturn(this, _getPrototypeOf2(CountedSubject).apply(this, arguments));
+        _this930._numberOfNextedValues = 0;
+        return _this930;
       }
 
       _createClass2(CountedSubject, [{
@@ -273178,47 +282435,47 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
       _inherits(WindowTimeSubscriber, _Subscriber__WEBPACK_47);
 
       function WindowTimeSubscriber(destination, windowTimeSpan, windowCreationInterval, maxWindowSize, scheduler) {
-        var _this895;
+        var _this931;
 
         _classCallCheck(this, WindowTimeSubscriber);
 
-        _this895 = _possibleConstructorReturn(this, _getPrototypeOf2(WindowTimeSubscriber).call(this, destination));
-        _this895.destination = destination;
-        _this895.windowTimeSpan = windowTimeSpan;
-        _this895.windowCreationInterval = windowCreationInterval;
-        _this895.maxWindowSize = maxWindowSize;
-        _this895.scheduler = scheduler;
-        _this895.windows = [];
+        _this931 = _possibleConstructorReturn(this, _getPrototypeOf2(WindowTimeSubscriber).call(this, destination));
+        _this931.destination = destination;
+        _this931.windowTimeSpan = windowTimeSpan;
+        _this931.windowCreationInterval = windowCreationInterval;
+        _this931.maxWindowSize = maxWindowSize;
+        _this931.scheduler = scheduler;
+        _this931.windows = [];
 
-        var window = _this895.openWindow();
+        var window = _this931.openWindow();
 
         if (windowCreationInterval !== null && windowCreationInterval >= 0) {
           var closeState = {
-            subscriber: _assertThisInitialized(_this895),
+            subscriber: _assertThisInitialized(_this931),
             window: window,
             context: null
           };
           var creationState = {
             windowTimeSpan: windowTimeSpan,
             windowCreationInterval: windowCreationInterval,
-            subscriber: _assertThisInitialized(_this895),
+            subscriber: _assertThisInitialized(_this931),
             scheduler: scheduler
           };
 
-          _this895.add(scheduler.schedule(dispatchWindowClose, windowTimeSpan, closeState));
+          _this931.add(scheduler.schedule(dispatchWindowClose, windowTimeSpan, closeState));
 
-          _this895.add(scheduler.schedule(dispatchWindowCreation, windowCreationInterval, creationState));
+          _this931.add(scheduler.schedule(dispatchWindowCreation, windowCreationInterval, creationState));
         } else {
           var timeSpanOnlyState = {
-            subscriber: _assertThisInitialized(_this895),
+            subscriber: _assertThisInitialized(_this931),
             window: window,
             windowTimeSpan: windowTimeSpan
           };
 
-          _this895.add(scheduler.schedule(dispatchWindowTimeSpanOnly, windowTimeSpan, timeSpanOnlyState));
+          _this931.add(scheduler.schedule(dispatchWindowTimeSpanOnly, windowTimeSpan, timeSpanOnlyState));
         }
 
-        return _this895;
+        return _this931;
       }
 
       _createClass2(WindowTimeSubscriber, [{
@@ -273412,18 +282669,18 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
       _inherits(WindowToggleSubscriber, _OuterSubscriber__WEB27);
 
       function WindowToggleSubscriber(destination, openings, closingSelector) {
-        var _this896;
+        var _this932;
 
         _classCallCheck(this, WindowToggleSubscriber);
 
-        _this896 = _possibleConstructorReturn(this, _getPrototypeOf2(WindowToggleSubscriber).call(this, destination));
-        _this896.openings = openings;
-        _this896.closingSelector = closingSelector;
-        _this896.contexts = [];
+        _this932 = _possibleConstructorReturn(this, _getPrototypeOf2(WindowToggleSubscriber).call(this, destination));
+        _this932.openings = openings;
+        _this932.closingSelector = closingSelector;
+        _this932.contexts = [];
 
-        _this896.add(_this896.openSubscription = Object(_util_subscribeToResult__WEBPACK_IMPORTED_MODULE_3__["subscribeToResult"])(_assertThisInitialized(_this896), openings, openings));
+        _this932.add(_this932.openSubscription = Object(_util_subscribeToResult__WEBPACK_IMPORTED_MODULE_3__["subscribeToResult"])(_assertThisInitialized(_this932), openings, openings));
 
-        return _this896;
+        return _this932;
       }
 
       _createClass2(WindowToggleSubscriber, [{
@@ -273432,9 +282689,9 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
           var contexts = this.contexts;
 
           if (contexts) {
-            var _len78 = contexts.length;
+            var _len80 = contexts.length;
 
-            for (var i = 0; i < _len78; i++) {
+            for (var i = 0; i < _len80; i++) {
               contexts[i].window.next(value);
             }
           }
@@ -273446,10 +282703,10 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
           this.contexts = null;
 
           if (contexts) {
-            var _len79 = contexts.length;
+            var _len81 = contexts.length;
             var index = -1;
 
-            while (++index < _len79) {
+            while (++index < _len81) {
               var context = contexts[index];
               context.window.error(err);
               context.subscription.unsubscribe();
@@ -273465,10 +282722,10 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
           this.contexts = null;
 
           if (contexts) {
-            var _len80 = contexts.length;
+            var _len82 = contexts.length;
             var index = -1;
 
-            while (++index < _len80) {
+            while (++index < _len82) {
               var context = contexts[index];
               context.window.complete();
               context.subscription.unsubscribe();
@@ -273484,10 +282741,10 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
           this.contexts = null;
 
           if (contexts) {
-            var _len81 = contexts.length;
+            var _len83 = contexts.length;
             var index = -1;
 
-            while (++index < _len81) {
+            while (++index < _len83) {
               var context = contexts[index];
               context.window.unsubscribe();
               context.subscription.unsubscribe();
@@ -273634,17 +282891,17 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
       _inherits(WindowSubscriber, _OuterSubscriber__WEB28);
 
       function WindowSubscriber(destination, closingSelector) {
-        var _this897;
+        var _this933;
 
         _classCallCheck(this, WindowSubscriber);
 
-        _this897 = _possibleConstructorReturn(this, _getPrototypeOf2(WindowSubscriber).call(this, destination));
-        _this897.destination = destination;
-        _this897.closingSelector = closingSelector;
+        _this933 = _possibleConstructorReturn(this, _getPrototypeOf2(WindowSubscriber).call(this, destination));
+        _this933.destination = destination;
+        _this933.closingSelector = closingSelector;
 
-        _this897.openWindow();
+        _this933.openWindow();
 
-        return _this897;
+        return _this933;
       }
 
       _createClass2(WindowSubscriber, [{
@@ -273761,8 +283018,8 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
     "./node_modules/rxjs/_esm2015/internal/util/subscribeToResult.js");
 
     function withLatestFrom() {
-      for (var _len82 = arguments.length, args = new Array(_len82), _key78 = 0; _key78 < _len82; _key78++) {
-        args[_key78] = arguments[_key78];
+      for (var _len84 = arguments.length, args = new Array(_len84), _key79 = 0; _key79 < _len84; _key79++) {
+        args[_key79] = arguments[_key79];
       }
 
       return function (source) {
@@ -273803,28 +283060,28 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
       _inherits(WithLatestFromSubscriber, _OuterSubscriber__WEB29);
 
       function WithLatestFromSubscriber(destination, observables, project) {
-        var _this898;
+        var _this934;
 
         _classCallCheck(this, WithLatestFromSubscriber);
 
-        _this898 = _possibleConstructorReturn(this, _getPrototypeOf2(WithLatestFromSubscriber).call(this, destination));
-        _this898.observables = observables;
-        _this898.project = project;
-        _this898.toRespond = [];
+        _this934 = _possibleConstructorReturn(this, _getPrototypeOf2(WithLatestFromSubscriber).call(this, destination));
+        _this934.observables = observables;
+        _this934.project = project;
+        _this934.toRespond = [];
         var len = observables.length;
-        _this898.values = new Array(len);
+        _this934.values = new Array(len);
 
         for (var i = 0; i < len; i++) {
-          _this898.toRespond.push(i);
+          _this934.toRespond.push(i);
         }
 
-        for (var _i52 = 0; _i52 < len; _i52++) {
-          var observable = observables[_i52];
+        for (var _i55 = 0; _i55 < len; _i55++) {
+          var observable = observables[_i55];
 
-          _this898.add(Object(_util_subscribeToResult__WEBPACK_IMPORTED_MODULE_1__["subscribeToResult"])(_assertThisInitialized(_this898), observable, observable, _i52));
+          _this934.add(Object(_util_subscribeToResult__WEBPACK_IMPORTED_MODULE_1__["subscribeToResult"])(_assertThisInitialized(_this934), observable, observable, _i55));
         }
 
-        return _this898;
+        return _this934;
       }
 
       _createClass2(WithLatestFromSubscriber, [{
@@ -273907,8 +283164,8 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
     "./node_modules/rxjs/_esm2015/internal/observable/zip.js");
 
     function zip() {
-      for (var _len83 = arguments.length, observables = new Array(_len83), _key79 = 0; _key79 < _len83; _key79++) {
-        observables[_key79] = arguments[_key79];
+      for (var _len85 = arguments.length, observables = new Array(_len85), _key80 = 0; _key80 < _len85; _key80++) {
+        observables[_key80] = arguments[_key80];
       }
 
       return function zipOperatorFunction(source) {
@@ -274397,14 +283654,14 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
       _inherits(AnimationFrameAction, _AsyncAction__WEBPACK);
 
       function AnimationFrameAction(scheduler, work) {
-        var _this899;
+        var _this935;
 
         _classCallCheck(this, AnimationFrameAction);
 
-        _this899 = _possibleConstructorReturn(this, _getPrototypeOf2(AnimationFrameAction).call(this, scheduler, work));
-        _this899.scheduler = scheduler;
-        _this899.work = work;
-        return _this899;
+        _this935 = _possibleConstructorReturn(this, _getPrototypeOf2(AnimationFrameAction).call(this, scheduler, work));
+        _this935.scheduler = scheduler;
+        _this935.work = work;
+        return _this935;
       }
 
       _createClass2(AnimationFrameAction, [{
@@ -274557,14 +283814,14 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
       _inherits(AsapAction, _AsyncAction__WEBPACK2);
 
       function AsapAction(scheduler, work) {
-        var _this900;
+        var _this936;
 
         _classCallCheck(this, AsapAction);
 
-        _this900 = _possibleConstructorReturn(this, _getPrototypeOf2(AsapAction).call(this, scheduler, work));
-        _this900.scheduler = scheduler;
-        _this900.work = work;
-        return _this900;
+        _this936 = _possibleConstructorReturn(this, _getPrototypeOf2(AsapAction).call(this, scheduler, work));
+        _this936.scheduler = scheduler;
+        _this936.work = work;
+        return _this936;
       }
 
       _createClass2(AsapAction, [{
@@ -274710,15 +283967,15 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
       _inherits(AsyncAction, _Action__WEBPACK_IMPO);
 
       function AsyncAction(scheduler, work) {
-        var _this901;
+        var _this937;
 
         _classCallCheck(this, AsyncAction);
 
-        _this901 = _possibleConstructorReturn(this, _getPrototypeOf2(AsyncAction).call(this, scheduler, work));
-        _this901.scheduler = scheduler;
-        _this901.work = work;
-        _this901.pending = false;
-        return _this901;
+        _this937 = _possibleConstructorReturn(this, _getPrototypeOf2(AsyncAction).call(this, scheduler, work));
+        _this937.scheduler = scheduler;
+        _this937.work = work;
+        _this937.pending = false;
+        return _this937;
       }
 
       _createClass2(AsyncAction, [{
@@ -274859,23 +284116,23 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
       _inherits(AsyncScheduler, _Scheduler__WEBPACK_I);
 
       function AsyncScheduler(SchedulerAction) {
-        var _this902;
+        var _this938;
 
         var now = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : _Scheduler__WEBPACK_IMPORTED_MODULE_0__["Scheduler"].now;
 
         _classCallCheck(this, AsyncScheduler);
 
-        _this902 = _possibleConstructorReturn(this, _getPrototypeOf2(AsyncScheduler).call(this, SchedulerAction, function () {
-          if (AsyncScheduler.delegate && AsyncScheduler.delegate !== _assertThisInitialized(_this902)) {
+        _this938 = _possibleConstructorReturn(this, _getPrototypeOf2(AsyncScheduler).call(this, SchedulerAction, function () {
+          if (AsyncScheduler.delegate && AsyncScheduler.delegate !== _assertThisInitialized(_this938)) {
             return AsyncScheduler.delegate.now();
           } else {
             return now();
           }
         }));
-        _this902.actions = [];
-        _this902.active = false;
-        _this902.scheduled = undefined;
-        return _this902;
+        _this938.actions = [];
+        _this938.active = false;
+        _this938.scheduled = undefined;
+        return _this938;
       }
 
       _createClass2(AsyncScheduler, [{
@@ -274960,14 +284217,14 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
       _inherits(QueueAction, _AsyncAction__WEBPACK3);
 
       function QueueAction(scheduler, work) {
-        var _this903;
+        var _this939;
 
         _classCallCheck(this, QueueAction);
 
-        _this903 = _possibleConstructorReturn(this, _getPrototypeOf2(QueueAction).call(this, scheduler, work));
-        _this903.scheduler = scheduler;
-        _this903.work = work;
-        return _this903;
+        _this939 = _possibleConstructorReturn(this, _getPrototypeOf2(QueueAction).call(this, scheduler, work));
+        _this939.scheduler = scheduler;
+        _this939.work = work;
+        return _this939;
       }
 
       _createClass2(QueueAction, [{
@@ -275097,20 +284354,20 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
       _inherits(VirtualTimeScheduler, _AsyncScheduler__WEBP4);
 
       function VirtualTimeScheduler() {
-        var _this904;
+        var _this940;
 
         var SchedulerAction = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : VirtualAction;
         var maxFrames = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : Number.POSITIVE_INFINITY;
 
         _classCallCheck(this, VirtualTimeScheduler);
 
-        _this904 = _possibleConstructorReturn(this, _getPrototypeOf2(VirtualTimeScheduler).call(this, SchedulerAction, function () {
-          return _this904.frame;
+        _this940 = _possibleConstructorReturn(this, _getPrototypeOf2(VirtualTimeScheduler).call(this, SchedulerAction, function () {
+          return _this940.frame;
         }));
-        _this904.maxFrames = maxFrames;
-        _this904.frame = 0;
-        _this904.index = -1;
-        return _this904;
+        _this940.maxFrames = maxFrames;
+        _this940.frame = 0;
+        _this940.index = -1;
+        return _this940;
       }
 
       _createClass2(VirtualTimeScheduler, [{
@@ -275150,19 +284407,19 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
       _inherits(VirtualAction, _AsyncAction__WEBPACK4);
 
       function VirtualAction(scheduler, work) {
-        var _this905;
+        var _this941;
 
         var index = arguments.length > 2 && arguments[2] !== undefined ? arguments[2] : scheduler.index += 1;
 
         _classCallCheck(this, VirtualAction);
 
-        _this905 = _possibleConstructorReturn(this, _getPrototypeOf2(VirtualAction).call(this, scheduler, work));
-        _this905.scheduler = scheduler;
-        _this905.work = work;
-        _this905.index = index;
-        _this905.active = true;
-        _this905.index = scheduler.index = index;
-        return _this905;
+        _this941 = _possibleConstructorReturn(this, _getPrototypeOf2(VirtualAction).call(this, scheduler, work));
+        _this941.scheduler = scheduler;
+        _this941.work = work;
+        _this941.index = index;
+        _this941.active = true;
+        _this941.index = scheduler.index = index;
+        return _this941;
       }
 
       _createClass2(VirtualAction, [{
@@ -276255,8 +285512,8 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
     "./node_modules/rxjs/_esm2015/internal/util/noop.js");
 
     function pipe() {
-      for (var _len84 = arguments.length, fns = new Array(_len84), _key80 = 0; _key80 < _len84; _key80++) {
-        fns[_key80] = arguments[_key80];
+      for (var _len86 = arguments.length, fns = new Array(_len86), _key81 = 0; _key81 < _len86; _key81++) {
+        fns[_key81] = arguments[_key81];
       }
 
       return pipeFromArray(fns);
@@ -276398,7 +285655,7 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
 
     var subscribeToArray = function subscribeToArray(array) {
       return function (subscriber) {
-        for (var i = 0, _len85 = array.length; i < _len85 && !subscriber.closed; i++) {
+        for (var i = 0, _len87 = array.length; i < _len87 && !subscriber.closed; i++) {
           subscriber.next(array[i]);
         }
 
@@ -282088,16 +291345,16 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
     };
 
     function value(valueToResolve) {
-      for (var _len86 = arguments.length, args = new Array(_len86 > 1 ? _len86 - 1 : 0), _key81 = 1; _key81 < _len86; _key81++) {
-        args[_key81 - 1] = arguments[_key81];
+      for (var _len88 = arguments.length, args = new Array(_len88 > 1 ? _len88 - 1 : 0), _key82 = 1; _key82 < _len88; _key82++) {
+        args[_key82 - 1] = arguments[_key82];
       }
 
       return (0, _isFunction.default)(valueToResolve) ? valueToResolve.apply(void 0, args) : valueToResolve;
     }
 
-    function mergeExtensions(_ref108) {
-      var extend = _ref108.extend,
-          theme = _objectWithoutProperties(_ref108, ["extend"]);
+    function mergeExtensions(_ref110) {
+      var extend = _ref110.extend,
+          theme = _objectWithoutProperties(_ref110, ["extend"]);
 
       return (0, _mergeWith.default)(theme, extend, function (themeValue, extensions) {
         if (!(0, _isFunction.default)(themeValue) && !(0, _isFunction.default)(extensions)) {
@@ -282459,8 +291716,8 @@ function _classCallCheck(instance, Constructor) { if (!(instance instanceof Cons
           disc: 'disc',
           decimal: 'decimal'
         },
-        margin: function margin(theme, _ref109) {
-          var negative = _ref109.negative;
+        margin: function margin(theme, _ref111) {
+          var negative = _ref111.negative;
           return _objectSpread({
             auto: 'auto'
           }, theme('spacing'), {}, negative(theme('spacing')));
