@@ -5,7 +5,7 @@ import { scaleIn400ms } from '../../../../@vex/animations/scale-in.animation';
 import { fadeInRight400ms } from '../../../../@vex/animations/fade-in-right.animation';
 import icDoneAll from '@iconify/icons-ic/twotone-done-all';
 import icPlus from '@iconify/icons-ic/baseline-add';
-import { IA, Classe, TypeIA, Target, SpellAction, ConditionalAction } from '../../../../webModel/IA';
+import { IA, Classe, TypeIA, Target, SpellAction, ConditionalAction, ConditionalType, OperatorType } from '../../../../webModel/IA';
 import { IaService } from '../../../services/ia.service';
 import { SortCra, SortFeca, SortOsamodas, SortEnutrof, SortSram, SortXelor, SortEcaflip, SortEniripsa, SortIop, SortSadida, SortSacrieur, SortPandawa } from '../../../../webModel/Enum/SpellBreed';
 import { Key } from 'protractor';
@@ -14,6 +14,9 @@ import { DialogAddConditionComponent } from './dialog-add-condition/dialog-add-c
 import { MatDialog, MatMenuTrigger } from '@angular/material';
 import { TranslateService } from '@ngx-translate/core';
 import icDelete from '@iconify/icons-fa-solid/trash';
+import { Store } from '@ngrx/store';
+import * as fromia from 'src/app/app-reducers/ia/reducers';
+import { IaActions } from 'src/app/app-reducers/ia/actions';
 
 @Component({
     selector: 'app-create-ia',
@@ -63,7 +66,7 @@ export class CreateIaComponent {
     }
   }
     /** create-ia ctor */
-  constructor(private iaService: IaService, private translateService: TranslateService, public dialog: MatDialog) {
+  constructor(private iaService: IaService, private translateService: TranslateService, public dialog: MatDialog, private storeIa: Store<fromia.State>) {
 
   }
 
@@ -101,6 +104,10 @@ export class CreateIaComponent {
   createIAInService() {
     this.iaService.ia = this.iaToCreate;
   }
+  classChanged(classe) {
+          this.iaService.ia.actions = [];
+  }
+
 
   getSpellImage(id) {
     return 'assets/img/spell/' + id + '.svg';
@@ -148,7 +155,9 @@ getSymbol(value){
   } 
 
   CreateIA() {
-    console.log(this.iaService.ia);
+    let createdIa = this.iaService.ia ;
+    console.log(createdIa);
+    this.storeIa.dispatch(IaActions.createIa({ createdIa: JSON.parse(JSON.stringify(createdIa)) }));
   }
 
 
